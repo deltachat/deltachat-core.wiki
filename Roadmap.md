@@ -14,4 +14,8 @@ After Version 1.0:
 
 * Picture viewer: Fix bad resolution, paginate
 
+* iOS version - who can do this?
+
+* ...
+
 
