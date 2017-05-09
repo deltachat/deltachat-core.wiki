@@ -1,9 +1,17 @@
 # Roadmap
 
-[ ] E2E-Encryption based upon AutoCrypt
+* E2E-Encryption based upon AutoCrypt
 
-[ ] Fix more bugs 
+* Fix the largest showstopper connection-bugs (are there any ;-)
 
-[ ] Release Version 1.0
+* Release Version 1.0
 
 No other featured are planned before Version 1.0
+
+After Version 1.0:
+
+* Read receipts
+
+* Picture viewer: Fix bad resolution, paginate
+
+
