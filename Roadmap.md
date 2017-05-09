@@ -2,7 +2,7 @@
 
 * E2E-Encryption based upon AutoCrypt
 
-* Fix the largest showstopper connection-bugs (are there any ;-)
+* Fix the largest showstopper connection-bugs (if are there any ;-)
 
 * Release Version 1.0 (May 2017, if possible)
 
