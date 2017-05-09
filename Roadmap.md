@@ -6,7 +6,7 @@
 
 * Release Version 1.0 (May 2017, if possible)
 
-No other featured are planned before Version 1.0
+No other featured are planned before Version 1.0.
 
 After Version 1.0:
 
