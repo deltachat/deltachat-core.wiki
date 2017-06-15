@@ -6,7 +6,7 @@
 
 * Fix the largest showstopper connection-bugs (if are there any ;-)
 
-* Release Version 1.0 on F-Droid and on Google Play (May 2017, if possible)
+* Release Version 1.0 on F-Droid and on Google Play
 
 No other featured are planned before Version 1.0.
 
