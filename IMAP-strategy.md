@@ -5,7 +5,7 @@
 
 - [x]  Periodically scan all folders (except spam) to get chat messages that might have been moved by other (client) filters etc, and to collect known addresses.
 
-- [ ] make the folders that are never scanned configurable, to allow provider adjustments that preventing adding spam addresses etc. into the known addresses.
+- [ ] make the folders that are never scanned configurable, to allow provider adjustments that prevent adding spam addresses etc. into the known addresses.
 
 
 
