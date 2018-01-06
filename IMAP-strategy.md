@@ -15,4 +15,4 @@
 
 - [ ] ...Else, If all non-DC active SIEVE filters are processed later, (if there are not-ignored folders) only do a daily scan to update known contacts. (Or create watches?)
 
-- [ ] Have a custom-imap-folder-ignore-list (e.g. for forwarded messages, support topics, server specific spam folder etc.), to prevent adding their addresses to the known contacts.
+- [ ] Have a custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, server specific spam folder etc.), to prevent adding their addresses to the known contacts.
