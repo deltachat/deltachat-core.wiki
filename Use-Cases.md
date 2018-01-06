@@ -5,7 +5,7 @@ independent configuration options
 - [ ] 1) show browse-able (...) Email Log (formerly contact requests) in chat list
 - [ ] 2) consider unknown senders for chats (not only known contacts)
 - [ ] 3) automatically open (browse-able) chats (instead of serial prompting)
-- [ ] 4) ignore long (email) messages (max. message length preset to 400) => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter).
+- [ ] 4) ignore lengthy (email) messages (default max. chat message length to 400) => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter).
 - [ ] 5) notify only about "new and unread" messages (Instead of any new message), even if already read on by other user/client (disabled by default, to avoid unreliable notifications for users that still have some parallel POP client configured.)
 
 general features
@@ -25,14 +25,15 @@ Example use-Cases and their configurations
 
 **chat only** (share account with classic email clients (MUAs) WITHOUT disturbing each other)
 * disable 1) browse-able Email Log (MUA sphere)
-* optionally enable 4) ignore long (email) messages
+* optionally enable 4) ignore lengthy (email) messages
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
 
 
 **sender specific chat/email**  (prompt and (sender specific) rules determine thread handling)
+* optionally enable 4) ignore lengthy (email) messages with a max. chat message length of zero, to only chat with specific contacts
 - [x] sender specific rules to never assume a chat (overrides general settings),
 - [ ] sender specific rules to always open a chat (overrides general settings)
-- [ ] custom-imap-folder-ignore-list (e.g. forwarded messages, support topics, etc.)
+- [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
 * optionally enable 1) browse-able Email Log (specific deny rules direct new emails/messages there instead of prompting)
 * disable 4) ignore long (email) messages
 
