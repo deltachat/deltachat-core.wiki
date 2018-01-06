@@ -3,18 +3,12 @@
 
 - [ ] Watch the chats folder, in order to make it work with above filter rule.
 
-- [x]  Periodically scan all folders (except spam) to get chat messages that might have been moved by other (client) filters etc, and to collect known addresses.
+- [ ] custom-imap-folder-ignore-list (e.g. forwarded messages, support topics, server specific spam folder etc.), to prevent adding spam addresses etc. to the known contacts.
 
-- [ ] make the folders that are never scanned configurable, to allow provider adjustments that prevent adding spam addresses etc. into the known addresses.
+- [ ] If above (SIEVE) filter rule is not active fall back to...
 
+- [x] ...watch the INBOX folder and let DC move the found chat messages into the chat folder, to at least move them away, even if double notifications in non-chat clients can not be avoided with this.
 
-
-- [ ] If above (SIEVE) filter rule is not active...
-
-- [x] Watch the INBOX folder and let DC move the found chat messages into the chat folder, to at least move them away even if notifications in non-chat clients can not be avoided.
-
-
-
-- [ ] If the "Chat: " subject filter is not first in the list of filters to be processed notify the user about the filter order, that some chat messages won't get picked up instantly, and fall back to periodical scanning of (not ignored) folders.
+- [ ] If the "Chat: " subject filter is not first in the list of filters to be processed, notify the user about the wrong filter order, that some chat messages won't get picked up instantly, and fall back to periodical scanning of (not ignored) folders.
 
 
