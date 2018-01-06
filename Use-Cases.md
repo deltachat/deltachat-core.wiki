@@ -6,11 +6,11 @@ independent configuration options
 - [ ] 2) consider unknown senders for chats (not only known contacts)
 - [ ] 3) automatically open (browse-able) chats (instead of serial prompting)
 - [ ] 4) ignore long (email) messages (max. message length preset to 400) => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter).
-- [ ] 5) notify only about "new and unread" messages (Instead of any new message even if already read on by other user/client) (disabled by default, to avoid unreliable notifications for users that still have some parallel POP client configured.)
+- [ ] 5) notify only about "new and unread" messages (Instead of any new message), even if already read on by other user/client (disabled by default, to avoid unreliable notifications for users that still have some parallel POP client configured.)
 
 general features
 - [ ] option to move email messages that appear in a chat by mistake back to the "(...) Email Log"
-
+- [ ] option to dismiss a message as spam (https://github.com/deltachat/deltachat-android/issues/240)
 ----
 Example use-Cases and their configurations
 
