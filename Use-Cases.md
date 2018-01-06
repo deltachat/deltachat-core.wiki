@@ -35,8 +35,8 @@ Example use-Cases and their configurations
 **specific usages**
 - [x] always open chat if a known sender wrote using delta chat
 - [ ] always open chat if a known sender used a subject beginning with "Chat: " (case insensitive)
-- [ ] Allow *known contacts* to send a message beginning with an "ALERT" or "ALARM" subject (case insesitive) to  override muting (but not the per contact muting?). To allow paging for really important messages but being able to block.
-- [ ] Allow the sender to suppress alerting the receiver for sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:"?
+- [ ] Allow *known contacts* to send a message beginning with an "ALERT" or "ALARM" subject (case insesitive) to  override general muting (but not the per contact and whole system muting?). To allow paging for really important messages but being able to block.
+- [ ] Allow the sender to suppress paging the receiver when sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:"?
   
 ----
 Usage Variants
