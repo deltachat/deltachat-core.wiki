@@ -32,9 +32,9 @@ Example use-Cases and their configurations
 * optionally enable 1) browse-able Email Log (specific deny rules direct new emails/messages there instead of prompting)
 * disable 4) ignore long (email) messages
 
-**specific usages**
-- [x] always open chat if a known sender wrote using delta chat
-- [ ] always open chat if a known sender used a subject beginning with "Chat: " (case insensitive)
+**specific messages**
+- [x] prompt/open chat if a known sender wrote using delta chat (override for sender specific "never assume a chat")
+- [ ] prompt/open chat if a known sender used a subject beginning with "Chat: " (case insensitive) (override for sender specific "never assume a chat")
 - [ ] Allow *known contacts* to send a message beginning with an "ALERT" or "ALARM" subject (case insesitive) to  override general muting (but not the per contact and whole system muting?). To allow paging for really important messages but being able to block.
 - [ ] Allow the sender to suppress paging the receiver when sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:"?
   
