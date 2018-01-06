@@ -11,8 +11,8 @@
 
 - [x] ...watch the INBOX folder and let DC move the found chat messages into the chat folder, to at least move them away, even if double notifications in non-chat clients can not be avoided with this.
 
-- [ ] If the "Chat: " subject filter is active, but not first in the list of filters to be processed, notify the user about the false filter order, that some chat messages won't get picked up instantly, and fall back to short periodical scanning (30 min?) of (not ignored) folders to get chat messages and update known contact (Or create watches?)...
+- [ ] If the "Chat: " subject filter is active, but not first in the list of filters to be processed, notify the user about the false filter order, that some chat messages won't get picked up instantly, and (if there are not-ignored folders) fall back to short periodical scanning (30 min?) to get chat messages and update known contact (Or create watches?)...
 
-- [ ] ...Else, If all non-DC active SIEVE filters are processed later, only do a daily scan to update known contacts. (Or create watches?)
+- [ ] ...Else, If all non-DC active SIEVE filters are processed later, (if there are not-ignored folders) only do a daily scan to update known contacts. (Or create watches?)
 
 - [ ] Have a custom-imap-folder-ignore-list (e.g. for forwarded messages, support topics, server specific spam folder etc.), to prevent adding their addresses to the known contacts.
