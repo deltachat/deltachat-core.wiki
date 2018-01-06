@@ -9,14 +9,12 @@
 
 
 
-If above filter rule is not active...
+- [ ] If above filter rule is not active...
 
 - [x] Watch the INBOX folder and let DC move the found chat messages into the chat folder, to at least move them away even if notifications in non-chat clients can not be avoided.
 
 
 
-If the "Chat: " subject filter is not first in the list of filters to be processed... 
-
-- [ ] notify the user about the filter order, and that some messages won't get picked up instantly.
+- [ ] If the "Chat: " subject filter is not first in the list of filters to be processed notify the user about the filter order, that some chat messages won't get picked up instantly, and fall back to periodical scanning of (not ignored) folders.
 
 
