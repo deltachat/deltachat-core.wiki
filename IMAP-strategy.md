@@ -9,7 +9,7 @@
 
 
 
-- [ ] If above filter rule is not active...
+- [ ] If above (SIEVE) filter rule is not active...
 
 - [x] Watch the INBOX folder and let DC move the found chat messages into the chat folder, to at least move them away even if notifications in non-chat clients can not be avoided.
 
