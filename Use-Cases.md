@@ -1,28 +1,39 @@
-Typical use cases, variants and related settings that delta chat might ideally support right out of the box.
+Settings for delta chat and the typical use cases:
+(Here, the selection only shows implementation status.)
 
+independent options
+- [ ] 1) show browse-able "Non-Chat Messages?" (contact request) in chat list
+- [ ] 2) prompt for unknown senders (not only for known contacts)
+- [ ] 3) automatically open chats (instead of silent prompting) enables sender specific notification and sound settings
+- [ ] 4) ignore long (email) messages (max. message length preset to 400) => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter).
+- [ ] 5) notify only about "new and unread" messages (Instead of any new message even if already read on by other user/client) (might be disabled by default to avoid unreliable notifications for users that still use some pre-existing POP client configuration.)
 
 
 ----
 Use-Cases
 **chat and email** (handle both email and chat, full MUA mode)
-* needs to show, promt (and optionally notify) on all new (non-spam) messages (not just known contacts)
-* have no-chat-detection inbox/contact requests on main screen (chat list)
+* enable 1) browse-able "Non-Chat Messages?"
+* enable 2) prompt for unknown senders
 
 
 **chat only** (share account with classic email clients (MUAs) without disturbing each other)
-* disable prompting for emails (long messages)
-* hide/disable inbox/contact requests (MUA sphere)
-* needs a SIEVE filter set up on IMAP server moving "Chat:" messages into the chat folder instead of the inbox and watching the chat folder, to avoid disturbing MUAs. This might also make sense as a general default for all use-cases, to avoid double notifications for messages.
+* disable 1) browse-able "Non-Chat Messages?" (MUA sphere)
+* enable 4) ignore long (email) messages
+- [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
 
 
-**intermittent/configured chat/email**  (prompt and (sender specific) rules determine thread handling)
-* also prompt on long (email) messages, if no specific rule is defined yet
-* keep inbox/contact requests accessible/browsable (rules can direct new emails/messages there)
+**sender specific chat/email**  (prompt and (sender specific) rules determine thread handling)
+- [x] sender specific rules to always deny chat (override the other settings)
+- [ ] sender specific rules to always open a chat (override the other settings)
+- [ ] custom-imap-folder-ignore-list (e.g. forwarded messages, support topics, etc.)
+* enable 1) browse-able "Non-Chat Messages?" (specific deny rules direct new emails/messages there instead of prompting)
+* disable 4) ignore long (email) messages
+
 
 ----
-Variants
+Usage Variants
 **multi-user** (email account is shared and status changed to "read" by other users, or POP clients)
-* notify user on new messages (already read by others) instead of only "new and unread" (might be the default to avoid unreliable notifications for users that still use some pre-existing POP client configuration.
+* enable 5) notify only about "new and unread" messages
 
 
 
