@@ -1,4 +1,4 @@
-Things required in delta chat to support typical use cases:
+Things required in delta chat to support the typical use cases:
 (Here, the selection only shows implementation status.)
 
 independent configuration options
