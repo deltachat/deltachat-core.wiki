@@ -1,5 +1,5 @@
 
-- [ ] Upload a (SIEVE) filter rule to the IMAP server that immediately moves "Chat: " (and "Re: Chat: "? and DC originating) messages into the chat folder to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and mobile users getting notified not only by delta chat but also the email client).
+- [ ] Upload a (SIEVE) filter rule to the IMAP server that immediately moves "Chat: " (and "Re: Chat: "?) messages into the chat folder to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and mobile users getting notified not only by delta chat but also the email client).
 
 - [ ] Scan all (not ignored) folders ONCE, to populate the known contacts.
 
