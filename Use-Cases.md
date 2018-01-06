@@ -11,6 +11,10 @@ independent configuration options
 general features
 - [ ] option to move email messages that appear in a chat by mistake back to the "(...) Email Log"
 - [ ] option to dismiss a message as spam (https://github.com/deltachat/deltachat-android/issues/240)
+
+special rules
+(see below)
+
 ----
 Example use-Cases and their configurations
 
