@@ -6,7 +6,7 @@ independent configuration options
 - [ ] 2) consider unknown senders for chats (not only known contacts)
 - [ ] 3) automatically open (browse-able) chats (instead of serial prompting)
 - [ ] 4) ignore long (email) messages (max. message length preset to 400) => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter).
-- [ ] 5) notify only about "new and unread" messages (Instead of any new message even if already read on by other user/client) (might be disabled by default to avoid unreliable notifications for users that still use some pre-existing POP client configuration.)
+- [ ] 5) notify only about "new and unread" messages (Instead of any new message even if already read on by other user/client) (disabled by default, to avoid unreliable notifications for users that still have some parallel POP client configured.)
 
 general features
 - [ ] option to move email messages that appear in a chat by mistake back to the "(...) Email Log"
@@ -32,16 +32,16 @@ Example use-Cases and their configurations
 * optionally enable 1) browse-able Email Log (specific deny rules direct new emails/messages there instead of prompting)
 * disable 4) ignore long (email) messages
 
-**message specific overrides**
-- [x] always open chat if known sender wrote using delta chat
-- [ ] always open chat if known sender used a subject beginning with "Chat: " (case insensitive)
+**specific usages**
+- [x] always open chat if a known sender wrote using delta chat
+- [ ] always open chat if a known sender used a subject beginning with "Chat: " (case insensitive)
 - [ ] Allow *known contacts* to send a message beginning with an "ALERT" or "ALARM" subject (case insesitive) to  override muting (but not the per contact muting?). To allow paging for really important messages but being able to block.
 - [ ] Allow the sender to suppress alerting the receiver for sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:"?
   
 ----
 Usage Variants
 
-**multi-user** (email account is shared and status changed to "read" by other users, or POP clients)
+**multi-user** (email account is shared and message status gets changed to "read" by other users, or POP clients)
 * enable 5) notify only about "new and unread" messages
 
 
@@ -49,4 +49,4 @@ Usage Variants
 -----
 Corresponding issue https://github.com/deltachat/deltachat-android/issues/229
 
-See https://github.com/deltachat/deltachat-android/issues/49#issuecomment-335565565 and the following discussion for possible rules and UI ideas that provide the facts to users.
+https://github.com/deltachat/deltachat-android/issues/49#issuecomment-335565565 Original discussion for possible rules and UI ideas that provide the facts to users.
