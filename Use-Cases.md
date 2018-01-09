@@ -23,31 +23,33 @@ introduce some rules that don't need any user configurations (checkboxes below)
 ----
 Example use-Cases and their configurations
 
-**chat and email** (handle both email and chat, full MUA mode)
+**handle all messages, chat or email** (full MUA mode)
 * enable 1) browse-able Email Log, or 3) always open browse-able chats
 * enable 2) consider unknown senders
 
 
-**chat only** (share account with classic email clients (MUAs) WITHOUT disturbing each other)
-* disable 1) browse-able Email Log (MUA sphere)
-* optionally enable 2.1) consider all email chat compliant messages, to not have to look for new chat requests on low-spam email accounts
-* optionally enable 4) ignore lengthy (email) messages
+**handle chats only** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
+* disable 1) browse-able Email Log (once understood and not looking much for new chat requests anymore, handled by MUA sphere)
+* optionally enable 2.1) consider all email chat compliant messages, to not have to look for new chat requests in the email log (on low-spam email accounts)
+* optionally enable 4) ignore lengthy (email) messages
 
 
-**sender specific chat/email**  (prompt and (sender specific) rules determine thread handling)
-* optionally enable 4) ignore lengthy (email) messages with a max. chat message length of zero, to only chat with specific contacts (whitelisting), or keep disabled (blacklisting)
+
+**sender specific chat/email handling**  (prompt user and save rules to determine thread handling)
+* optionally enable 4) ignore lengthy (email) messages with a max. chat message length of zero, to only chat with specific contacts (whitelisting), or keep 4) disabled (blacklisting)
+* optionally enable 2) consider unknown senders to really get prompted for a rule about every sender
 - [x] sender specific rules to never assume a chat (overrides general settings),
 - [ ] sender specific rules to always open a chat (overrides general settings)
 - [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
-* optionally enable 1) browse-able Email Log (specific deny rules direct new emails/messages there instead of prompting)
+* probably disable 1) browse-able Email Log (not much interesting when black/whitelisting)
 
 
 **specific messages**
-- [ ] always prompt/open chat if a **known** sender wrote a email chat compliant message (allows overriding  sender specific "never assume a chat for new emails" by sender actually using a chat messenger)
+- [ ] always prompt/open chat if a **known** sender wrote a email chat standard compliant message (allows overriding  sender specific "never assume a chat for new emails" by sender actually using a chat messenger)
 - [ ] prompt/open chat if a known sender used a subject beginning with "Chat: " (case insensitive) (override for sender specific "never assume a chat")
-- [ ] Allow *known contacts* to send a message beginning with an "ALERT" or "ALARM" subject (case insesitive) to  override general muting (but not the per contact and whole system muting?). To allow paging for really important messages but being able to block.
-- [ ] Allow the sender to suppress paging the receiver when sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:"?
+- [ ] Allow *known contacts* to send a message beginning with an "ALERT" or "ALARM" subject (case insensitive) to  override general muting (but not the per contact and whole system muting?). To allow paging for really important messages but being able to block.
+- [ ] Allow the sender to suppress paging the receiver when sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:", "Whisper:" ?
   
 ----
 Usage Variants
