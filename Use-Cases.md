@@ -8,13 +8,15 @@ independent configuration options
 - [ ] 3) automatically open (browse-able) chats (instead of serial prompting)
 - [ ] 4) ignore lengthy (email) messages (default max. chat message length to 400) => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter).
 - [ ] 5) notify only about "new and unread" messages (Instead of any new message), even if already read on by other user/client (disabled by default, to avoid unreliable notifications for users that still have some parallel POP client configured.)
+- [ ] 6) notify only about unread new messages (ignore new but already read elsewhere)
 
 general features
 - [ ] option to move email messages that appear in a chat by mistake back to the "(...) Email Log"
 - [ ] option to dismiss a message as spam (https://github.com/deltachat/deltachat-android/issues/240)
 
 special rules
-(see below)
+
+(introduce some rules that don't need any user configurations, checkboxes below)
 
 ----
 Example use-Cases and their configurations
@@ -48,7 +50,7 @@ Example use-Cases and their configurations
 Usage Variants
 
 **multi-user** (email account is shared and message status gets changed to "read" by other users, or POP clients)
-* enable 5) notify only about "new and unread" messages
+* enable 5) notify only about unread new messages
 
 
 
