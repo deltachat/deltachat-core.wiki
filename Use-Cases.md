@@ -7,7 +7,7 @@ Current default usage: The user needs to continuously look through the Email Log
 independent configuration options
 - [ ] 1) Show browse-able (...) Email Log (formerly contact requests) in chat list. (Show by default with option to hide?)
 - [ ] 2) Consider (prompt/open chat for) unknown senders (not only known contacts).
-- [ ] 2.1) Consider (prompt/open chat for) all **email chat compliant message** (even from unknown senders). A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests.
+- [ ] 2.1) Consider (prompt/open chat for) all **email chat compliant messages** (even from unknown senders). A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests.
 - [ ] 3) Always open (browse-able) chats (instead of serial prompting).
 - [ ] 4) Ignore lengthy (email) messages (have max. chat message length field default to 450 char?). => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter), to be handled in MUA.
 - [ ] 5) Notify only about **unread** new messages (ignore new but already read elsewhere). Disabled by default, to avoid unreliable notifications for users that still have some parallel POP client configured.
@@ -30,7 +30,7 @@ Example use-Cases and their configurations
 
 **chat only** (share account with classic email clients (MUAs) WITHOUT disturbing each other)
 * disable 1) browse-able Email Log (MUA sphere)
-* optionally enable 2.1) consider all email chat compliant messages, to not have to look for new chat requests with low-spam accounts
+* optionally enable 2.1) consider all email chat compliant messages, to not have to look for new chat requests on low-spam email accounts
 * optionally enable 4) ignore lengthy (email) messages
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
 
