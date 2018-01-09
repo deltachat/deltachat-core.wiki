@@ -3,7 +3,7 @@
 (Here, the selection only shows the implementation status.)
 
 independent configuration options
-- [ ] 1) show browse-able (...) Email Log (formerly contact requests) in chat list
+- [ ] 1) show browse-able (...) Email Log (formerly contact requests) in chat list (show by default with option to hide?)
 - [ ] 2) consider unknown senders for chats (not only known contacts)
 - [ ] 3) automatically open (browse-able) chats (instead of serial prompting)
 - [ ] 4) ignore lengthy (email) messages (default max. chat message length to 400) => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter).
