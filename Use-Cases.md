@@ -1,6 +1,8 @@
 **Missing options that block delta chat usability for typical use cases.**
 
-(Here, the selection only shows the implementation status.)
+Current default usage: The user needs to continuously look through the Email Log to catch chat attempts by **unknown** contacts. And for **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
+
+(The following checkboxes are to track the implementation status.)
 
 independent configuration options
 - [ ] 1) show browse-able (...) Email Log (formerly contact requests) in chat list (show by default with option to hide?)
