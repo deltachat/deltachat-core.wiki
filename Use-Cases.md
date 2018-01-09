@@ -1,5 +1,6 @@
-Things required in delta chat to support the typical use cases:
-(Here, the selection only shows implementation status.)
+**Missing Options that block the delta chat usability for the typical use cases.**
+
+(Here, the selection only shows the implementation status.)
 
 independent configuration options
 - [ ] 1) show browse-able (...) Email Log (formerly contact requests) in chat list
