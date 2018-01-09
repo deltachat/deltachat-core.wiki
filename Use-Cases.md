@@ -1,4 +1,4 @@
-**Missing options that block the delta chat usability for the typical use cases.**
+**Missing options that block delta chat usability for typical use cases.**
 
 (Here, the selection only shows the implementation status.)
 
