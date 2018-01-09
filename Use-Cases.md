@@ -5,7 +5,7 @@
 independent configuration options
 - [ ] 1) show browse-able (...) Email Log (formerly contact requests) in chat list (show by default with option to hide?)
 - [ ] 2) consider (prompt/open chat for) unknown senders (not only known contacts)
-- [ ] 2.1) consider (prompt/open chat for) **unknown** sender that wrote an email chat compliant message (allows to have chats without having to always look through the Email Log for new contact requests)
+- [ ] 2.1) consider (prompt/open chat for) **unknown** sender that wrote an email chat compliant message (convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests)
 - [ ] 3) always open (browse-able) chats (instead of serial prompting)
 - [ ] 4) ignore lengthy (email) messages (default max. chat message length to 400) => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter), to be handled in MUA.
 - [ ] 5) notify only about **unread** new messages (ignore new but already read elsewhere), even if already read on/by other user/client (disabled by default, to avoid unreliable notifications for users that still have some parallel POP client configured.)
