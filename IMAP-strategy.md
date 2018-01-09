@@ -1,4 +1,4 @@
-**Strategy to interact reliably with IMAP servers with possibly other parallel DC/MUA clients.**
+**Strategy to interact reliably with IMAP servers and possibly other parallel DC/MUA clients.**
 
 - [ ] If not present, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is online) to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client).
 
