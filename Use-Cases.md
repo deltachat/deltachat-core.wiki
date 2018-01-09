@@ -18,7 +18,7 @@ general features
 
 special rules
 
-(introduce some rules that don't need any user configurations, checkboxes below)
+introduce some rules that don't need any user configurations (checkboxes below)
 
 ----
 Example use-Cases and their configurations
