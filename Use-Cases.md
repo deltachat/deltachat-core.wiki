@@ -5,7 +5,7 @@
 independent configuration options
 - [ ] 1) show browse-able (...) Email Log (formerly contact requests) in chat list (show by default with option to hide?)
 - [ ] 2) consider unknown senders for chats (not only known contacts)
-- [ ] 3) automatically open (browse-able) chats (instead of serial prompting)
+- [ ] 3) always open (browse-able) chats (instead of serial prompting)
 - [ ] 4) ignore lengthy (email) messages (default max. chat message length to 400) => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter).
 - [ ] 5) notify only about **unread** new messages (ignore new but already read elsewhere), even if already read on/by other user/client (disabled by default, to avoid unreliable notifications for users that still have some parallel POP client configured.)
 
@@ -21,7 +21,7 @@ special rules
 Example use-Cases and their configurations
 
 **chat and email** (handle both email and chat, full MUA mode)
-* enable 1) browse-able Email Log, or 3) automatically open browse-able chats
+* enable 1) browse-able Email Log, or 3) always open browse-able chats
 * enable 2) consider unknown senders
 
 
