@@ -32,12 +32,12 @@ Example use-Cases and their configurations
 
 
 **sender specific chat/email**  (prompt and (sender specific) rules determine thread handling)
-* optionally enable 4) ignore lengthy (email) messages with a max. chat message length of zero, to only chat with specific contacts
+* optionally enable 4) ignore lengthy (email) messages with a max. chat message length of zero, to only chat with specific contacts (whitelisting), or keep disabled (blacklisting)
 - [x] sender specific rules to never assume a chat (overrides general settings),
 - [ ] sender specific rules to always open a chat (overrides general settings)
 - [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
 * optionally enable 1) browse-able Email Log (specific deny rules direct new emails/messages there instead of prompting)
-* disable 4) ignore long (email) messages
+
 
 **specific messages**
 - [x] prompt/open chat if a known sender wrote using delta chat (override for sender specific "never assume a chat")
