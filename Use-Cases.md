@@ -6,11 +6,11 @@ Current default usage: The user needs to continuously look through the Email Log
 
 independent configuration options
 - [ ] 1) Show browse-able (...) Email Log (formerly contact requests) in chat list. (Show by default with option to hide?)
-- [ ] 2) Consider (prompt/open chat for) unknown senders (not only known contacts).
-- [ ] 2.1) Consider (prompt/open chat for) all **email chat compliant messages** (even from unknown senders). A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests.
-- [ ] 3) Always open (browse-able) chats (instead of serial prompting).
-- [ ] 4) Ignore lengthy (email) messages (have max. chat message length field default to 450 char?). => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter), to be handled in MUA.
-- [ ] 5) Notify only about **unread** new messages (ignore new but already read elsewhere). Disabled by default, to avoid unreliable notifications for users that still have some parallel POP client configured.
+- [ ] 2) Consider (prompt/open chat for) unknown senders (not only known contacts). Default: off
+- [ ] 2.1) Consider (prompt/open chat for) all **email chat compliant messages** (even from unknown senders). A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used)
+- [ ] 3) Always open (browse-able) chats (instead of serial prompting without an overview about pending chat attempts). Default: depends on ease of chat deletion (add an "X" to quickly delete a chat as long as it only contains a single incoming message? and ask for rule on deletion/first answering of chat? and drop the separate prompting and this config option again?)
+- [ ] 4) Ignore lengthy (email) messages (have max. chat message length field default to 450 char? not counting attachments). => Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter), to be handled in MUA. Default: off (allow moving massages back to email log easily)
+- [ ] 5) Multi Device Chatting: Notify only about **unread** new messages (ignore new but already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured, and may be enabled when operating multiple chatting devices)
 
 general features
 - [ ] option to move email messages that appear in a chat by mistake back to the "(...) Email Log"
@@ -30,7 +30,7 @@ Example use-Cases and their configurations
 
 **handle chats only** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
-* disable 1) browse-able Email Log (once understood and not looking much for new chat requests anymore, handled by MUA sphere)
+* disable 1) browse-able Email Log (once understood and not looking much for new chat requests anymore, since it is handled in MUA sphere)
 * optionally enable 2.1) consider all email chat compliant messages, to not have to look for new chat requests in the email log (on low-spam email accounts)
 * optionally enable 4) ignore lengthy (email) messages
 
