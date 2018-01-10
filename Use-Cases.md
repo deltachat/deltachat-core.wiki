@@ -1,6 +1,6 @@
 **Missing options that block delta chat usability for typical use cases.**
 
-Current default usage: The user needs to continuously look through the Email Log to catch chat attempts by **unknown** contacts. And for **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
+Current default usage: The user needs to follow the Email Log to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
 
 (The following checkboxes are to track the implementation status.)
 
@@ -8,7 +8,7 @@ independent configuration options
 - [ ] 1) Show browse-able "(...) E-Mail Log" (formerly contact requests) in chat list. Needed to find chat attempts from not yet known senders. (Show by default with option to hide?)
 - [ ] 2) Consider (prompt/open chat for) unknown senders (not only known contacts). Default: off
 - [ ] 2.1) Consider (prompt/open chat for) all **email chat compliant messages** (even from unknown senders). A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used)
-- [ ] 3) Always open (browse-able) chats (instead of serial prompting without an overview about pending chat attempts). Default: depends on ease of chat deletion (add an "X" to quickly delete a chat as long as it only contains a single incoming message? and ask for rule on deletion/first answering of chat? and drop the separate prompting and this config option again?)
+- [ ] 3) Always open (browse-able) chats (instead of serial prompting without an overview about pending chat attempts). Default: depends on ease of chat deletion (alternatively add an "X" to chats as long as they only contains a single incoming message for quickly deletion of these chat attemps? and on deletion ask about deny/spam, on first answering of chat ask about allow rule? and drop the separate prompting and this config option again?)
 - [ ] 4) (not a requirement) Ignore lengthy email messages (have max. chat message length field default to 1000 chars? not counting attachments). => To be handled in MUA: Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter), only show an envelope icon in chat? Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance. Default: on? (anyway, allow to easily move messages back to email log)
 - [ ] 5) Multi Device Chatting: Notify only about **unread** new messages (ignore new but already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured, and may be enabled when operating multiple chatting devices)
 
