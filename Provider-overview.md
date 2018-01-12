@@ -1,6 +1,3 @@
-
-# Provider overview
-
 The following table shows some typical providers and how they work together with Delta Chat.
 
 The table is **far away from being complete.** If your favourite provider is
