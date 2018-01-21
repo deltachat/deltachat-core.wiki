@@ -9,7 +9,7 @@ table then :)
 Provider        | Required Preparations                     | Required credentials beyond email & password (not auto-configured)              | Countries| Worked on  | Comments 
 ----------------|----------------------------------|---------------------------|----------|------------|----------------------------------------
 bluewin.ch      |                                  |                           | ch       |            |
-all-inkl.com    |                              |           | de       | 2017-12    | hosts user-domains
+all-inkl.com    |                              |           | de       | 2017-12    | webhoster for user-domains
 gmx.net         | ?                                |           | de       | 2017-06    |
 mailbox.org     |                              |           | de       | 2017-06    |
 posteo.de       |                              |           | de       | 2017-06    |
