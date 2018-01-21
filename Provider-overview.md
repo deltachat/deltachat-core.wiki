@@ -6,20 +6,20 @@ would be very helpful for other users if you add the missing information to the
 table then :)
 
 
-Provider        | Preparations                     | Credentials               | Countries| Worked on  | Comments 
+Provider        | Required Preparations                     | Required configs beyond email/password (not auto-conigured)              | Countries| Worked on  | Comments 
 ----------------|----------------------------------|---------------------------|----------|------------|----------------------------------------
 bluewin.ch      |                                  |                           | ch       |            |
-all-inkl.com    | none                             | e-mail, password          | de       | 2017-12    | hosts user-domains
+all-inkl.com    |                              |           | de       | 2017-12    | hosts user-domains
 gmx.net         | ?                                | e-mail, password          | de       | 2017-06    |
-mailbox.org     | none                             | e-mail, password          | de       | 2017-06    |
-posteo.de       | none                             | e-mail, password          | de       | 2017-06    |
-strato.de       | none                             | e-mail, pw, imap.strato.de| de       | 2017-02    | hosts user-domains
+mailbox.org     |                              | e-mail, password          | de       | 2017-06    |
+posteo.de       |                              | e-mail, password          | de       | 2017-06    |
+strato.de       |                              | e-mail, pw, imap.strato.de| de       | 2017-02    | hosts user-domains
 t-online.de     |                                  |                           | de       |            |
 web.de          | ?                                | e-mail, password          | de       | 2017-06    |
-disroot.org     | none                             | e-mail, password          | nl       | 2017-06    |
+disroot.org     |                              | e-mail, password          | nl       | 2017-06    |
 ziggo.nl        |                                  |                           | nl       |            |
-yandex.ru       | none                             | e-mail, password          | ru (ua)  | 2017-12    |
-mail.ru         | none                             | e-mail, password          | ru (ua)  | 2017-12    | also vk.com
+yandex.ru       |                              | e-mail, password          | ru (ua)  | 2017-12    |
+mail.ru         |                              | e-mail, password          | ru (ua)  | 2017-12    | also vk.com
 ukr.net         |                                  |                           | ua       |            |
 i.ua            |                                  |                           | ua       |            |
 aol.com         | send one mail via web, captcha   | e-mail, password          | us       | 2017-12    | bound-to-phone
@@ -27,12 +27,12 @@ comcast.net     |                                  |                           |
 freenet.de      |                                  |                           | us       |            |
 gmail.com       | enable IMAP and less secure apps | e-mail, password          | us       | 2017-06    | chats-folder does not work
 icloud.com      |                                  |                           | us       |            |
-outlook.com     | none                             | e-mail, pw, special flags | us       |            | also hotmail.com, [flag details](https://github.com/deltachat/deltachat-android/issues/168#issuecomment-350532936)
+outlook.com     |                              | e-mail, pw, special flags | us       |            | also hotmail.com, [flag details](https://github.com/deltachat/deltachat-android/issues/168#issuecomment-350532936)
 riseup.net      |                                  |                           | us       |            | 
 rogers.com      |                                  |                           | us       |            |
 verizon.net     |                                  |                           | us       |            |
 yahoo.com       | enable less secure apps          | e-mail, password          | us       | 2017-12    | bound-to-phone, no IMAP-IDLE
-zoho.com        | none                             | e-mail, password          | us, India| 2017-09    |
+zoho.com        |                              | e-mail, password          | us, India| 2017-09    |
 
 _Legend:_  
 _Provider:_     name/website of the e-mail-service-provider  
