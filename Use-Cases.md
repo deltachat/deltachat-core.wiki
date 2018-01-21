@@ -8,7 +8,7 @@ independent configuration options
 - [ ] 1) Show browse-able "(...) E-Mail Log" (formerly contact requests) in chat list. Required to find chat attempts from not yet known senders. (Show by default with option to hide?)
 
    Chats for unknown contacts?:
-- [ ] 2) Prompt/open chat for **all** messages. Default: off
+- [ ] 2.0) Prompt/open chat for **all** messages. Default: off
 - [ ] 2.1) Prompt/open chat for **all email-chat compliant messages**. A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used)
 - [ ] 3) Always open (browse-able) chats (instead of serial prompting without an overview about pending chat attempts). Default: depends on ease of chat deletion:
 
@@ -29,7 +29,7 @@ Example use-Cases and their configurations
 
 **handle all messages, chat or email** (full MUA mode)
 * enable 1) browse-able Email Log, or 3) always open browse-able chats
-* enable 2) consider unknown senders
+* enable 2.0) consider unknown senders
 
 
 **handle chats only** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
@@ -42,7 +42,7 @@ Example use-Cases and their configurations
 
 **sender specific chat/email handling**  (prompt user and save rules to determine thread handling)
 * optionally enable 4) ignore lengthy (email) messages with a max. chat message length of zero, to only chat with specific contacts (whitelisting), or keep 4) disabled (blacklisting)
-* optionally enable 2) consider unknown senders to really get prompted for a rule about every sender
+* optionally enable 2.0) consider unknown senders to really get prompted for a rule about every sender
 - [x] sender specific rules to never assume a chat (overrides general settings),
 - [ ] sender specific rules to always open a chat (overrides general settings)
 - [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
