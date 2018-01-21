@@ -6,7 +6,7 @@ would be very helpful for other users if you add the missing information to the
 table then :)
 
 
-Provider        | Required Preparations                     | Required configs beyond email & password (not auto-configured)              | Countries| Worked on  | Comments 
+Provider        | Required Preparations                     | Required credentials beyond email & password (not auto-configured)              | Countries| Worked on  | Comments 
 ----------------|----------------------------------|---------------------------|----------|------------|----------------------------------------
 bluewin.ch      |                                  |                           | ch       |            |
 all-inkl.com    |                              |           | de       | 2017-12    | hosts user-domains
