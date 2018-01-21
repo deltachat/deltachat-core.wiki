@@ -6,8 +6,8 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
 
 independent configuration options
 - [ ] 1) Show browse-able "(...) E-Mail Log" (formerly contact requests) in chat list. Needed to find chat attempts from not yet known senders. (Show by default with option to hide?)
-- [ ] 2) Consider (prompt/open chat for) unknown senders (not only known contacts). Default: off
-- [ ] 2.1) Consider (prompt/open chat for) all **email chat compliant messages** (even from unknown senders). A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used)
+- [ ] 2) Prompt/open chat for **all* unknown senders (not only known contacts). Default: off
+- [ ] 2.1) Prompt/open chat for **all email-chat compliant messages** (even from unknown senders). A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used)
 - [ ] 3) Always open (browse-able) chats (instead of serial prompting without an overview about pending chat attempts). Default: depends on ease of chat deletion:
 
   This option could be made obsolete (default to always open) by: Adding an "X" button to never-opened chats (within the list), and also somewhere within not-yet-answered chats, for quick deletion of these chat attempts. Then on deletion ask about always-deny/this-is-spam, and on first answering of chat ask about allow rules? Then the separate prompting mechanism and this config option 3) could be dropped completely again?)
