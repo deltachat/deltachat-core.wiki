@@ -6,7 +6,7 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
 
 independent configuration options
 - [ ] 1) Show browse-able "(...) E-Mail Log" (formerly contact requests) in chat list. Needed to find chat attempts from not yet known senders. (Show by default with option to hide?)
-- [ ] 2) Prompt/open chat for **all* unknown senders (not only known contacts). Default: off
+- [ ] 2) Prompt/open chat for **all** unknown senders (not only known contacts). Default: off
 - [ ] 2.1) Prompt/open chat for **all email-chat compliant messages** (even from unknown senders). A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used)
 - [ ] 3) Always open (browse-able) chats (instead of serial prompting without an overview about pending chat attempts). Default: depends on ease of chat deletion:
 
