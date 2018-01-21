@@ -14,7 +14,7 @@ gmx.net         | ?                                |           | de       | 2017
 mailbox.org     |                              |           | de       | 2017-06    |
 posteo.de       |                              |           | de       | 2017-06    |
 strato.de       |                              | imap.strato.de| de       | 2017-02    | hosts user-domains
-t-online.de     |                                  |                           | de       |            |
+t-online.de     |                                  |                           | de       |  chat folder can not be created (allowed only below INBOX)          |
 web.de          | ?                                |           | de       | 2017-06    |
 disroot.org     |                              |           | nl       | 2017-06    |
 ziggo.nl        |                                  |                           | nl       |            |
