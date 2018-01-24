@@ -2,7 +2,7 @@
 
 Current default usage: The user needs to follow the Email Log to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
 
-(The following checkboxes are to track the implementation status.)
+(The following checkboxes are only there to track the implementation status.)
 
 independent configuration options
 - [ ] 1) Show browse-able "(...) E-Mail Log" (formerly contact requests) in chat list. Required to find chat attempts from not yet known senders. (Show by default, below the chat list scroll box, if there are unread messages.)
