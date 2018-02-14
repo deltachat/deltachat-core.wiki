@@ -28,25 +28,25 @@ introduce some rules that don't need any user configurations (checkboxes below)
 Example use-Cases and their configurations
 
 **handle all messages, chat and email** with deltachat (full MUA mode)
-* enable 1) browse-able Email Log, or 3) always open browse-able chats
-* enable 2.0) consider unknown senders
+* enable 1) "browse-able Email Log", or 3) always open browse-able chats
+* enable 2.0) "consider unknown senders"
 
 
 **handle only chats** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
-* optionally disable 1) browse-able Email Log (once the user understands it, has a complete, limited list of chats, and is not looking for new chat requests anymore, since all emails are handled in the MUA)
-* optionally enable 2.1) consider all email chat compliant messages, to not have to look for new chat requests in the email log (on low-spam email accounts)
-* optionally enable 4) ignore lengthy (email) messages
+* optionally disable 1) "browse-able Email Log" (once the user understands it, has a complete, limited list of chats, and is not looking for new chat requests anymore, since all emails are handled in the MUA)
+* optionally enable 2.1) "consider all email chat compliant messages", to not have to look for new chat requests in the email log (on low-spam email accounts)
+* optionally enable 4) "ignore lengthy (email) messages"
 
 
 
 **sender specific chat/email handling**  (prompt user and save rules to determine thread handling)
-* optionally enable 4) ignore lengthy (email) messages with a max. chat message length of zero, to only chat with specific contacts (whitelisting), or keep 4) disabled (blacklisting)
-* optionally enable 2.0) consider unknown senders to really get prompted for a rule about every sender
+* optionally enable 4) "ignore lengthy (email) messages" with a max. chat message length of zero, to only chat with specific contacts (whitelisting), or keep 4) disabled (blacklisting)
+* optionally enable 2.0) "consider unknown senders" to get prompted for a rule for every sender
 - [x] sender specific rules to never assume a chat (overrides general settings),
 - [ ] sender specific rules to always open a chat (overrides general settings)
 - [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
-* probably disable 1) browse-able Email Log (not much interesting when black/whitelisting)
+* probably disable 1) "browse-able Email Log" (not much interesting when black/whitelisting)
 
 
 **specific messages**
@@ -59,7 +59,7 @@ Example use-Cases and their configurations
 Usage Variants
 
 **multi-user** (email account is shared and message status gets changed to "read" by other users, or POP clients)
-* enable 5) notify only about **unread** new messages
+* enable 5) "notify only about **unread** new messages"
 
 
 
