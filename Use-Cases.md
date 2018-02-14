@@ -32,7 +32,7 @@ Example use-Cases and their configurations
 * enable 2.0) consider unknown senders
 
 
-**handle chats only** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
+**handle only chats** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
 * disable 1) browse-able Email Log (once understood and not looking much for new chat requests anymore, since it is handled in MUA sphere)
 * optionally enable 2.1) consider all email chat compliant messages, to not have to look for new chat requests in the email log (on low-spam email accounts)
