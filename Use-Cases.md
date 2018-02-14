@@ -28,7 +28,7 @@ introduce some rules that don't need any user configurations (checkboxes below)
 Example use-Cases and their configurations
 
 **handle all messages, chat and email** with deltachat (full MUA mode)
-* enable 1) "browse-able Email Log", or 3) always open browse-able chats
+* enable 1) "browse-able Email Log", or 3) "always open browse-able chats"
 * enable 2.0) "consider unknown senders"
 
 
