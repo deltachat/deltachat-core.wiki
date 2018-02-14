@@ -14,4 +14,4 @@
 
 - [ ] ...Else (all chat messages get into chat folder), scan INBOX after **adequately long** periods, just to update known contacts, and if there are non-DC SIEVE filters rules processed after DC's rules, and there are not-ignored folders, also scan them. (Or create watches for all not-ignored folders?)
 
-- [ ] Have a custom-imap-folder-ignore-list (e.g. to ignore folders that contain forwarded messages, support topics, server specific spam folder etc.), to prevent adding their addresses to the known contacts.
+- [ ] Have a custom-imap-folder-ignore-list (e.g. to ignore folders that contain forwarded messages, support topics, server specific spam folder etc.), to allow preventing that their addresses are added to the known (chat) contacts.
