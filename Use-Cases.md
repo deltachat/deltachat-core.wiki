@@ -34,7 +34,7 @@ Example use-Cases and their configurations
 
 **handle only chats** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
-* disable 1) browse-able Email Log (once understood and not looking much for new chat requests anymore, since it is handled in MUA sphere)
+* optionally disable 1) browse-able Email Log (once the user understands it, has a complete, limited list of chats, and is not looking for new chat requests anymore, since all emails are handled in the MUA)
 * optionally enable 2.1) consider all email chat compliant messages, to not have to look for new chat requests in the email log (on low-spam email accounts)
 * optionally enable 4) ignore lengthy (email) messages
 
