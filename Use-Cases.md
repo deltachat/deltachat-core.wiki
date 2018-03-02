@@ -4,7 +4,7 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
 
 (The following checkboxes are only there to track the implementation status.)
 
-independent configuration options
+**independent configuration options**
 - [ ] 1) Show "(...) E-Mail Log" (formerly contact requests) in chat list. Required to find chat attempts from not yet known senders. Default: show (Below the chat list scroll box (like a footer) on the main screen. Notification sound disabled by default.)
 
   (2) Chats with unknown contacts:
@@ -17,11 +17,11 @@ independent configuration options
 - [ ] 4) (not a requirement for V1.0) Ignore lengthy email messages (whitelisting). Also have max. chat message length field default to 1000 chars? not counting attachments. => Delegate messages to be handled in other MUA: Don't ask/open chat and don't move message to chat folder (also adjust SIEVE filter), only show an envelope icon in existing chats? Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance. Default: on if email log is hidden (assumes parallel MUA)? (Anyway, allow to easily move email messages that falsely entered a chats back to email log.)
 - [ ] 5) Single-user multi-device chatting: Notify only about **unread** new messages (ignore new but already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured, and may be enabled when operating multiple chatting devices)
 
-general features
+**general features**
 - [ ] option to move email messages that appear in a chat by mistake back to the "(...) Email Log"
 - [ ] option to dismiss a message as spam (https://github.com/deltachat/deltachat-android/issues/240)
 
-special rules
+**special rules**
 
 introduce some rules that don't need any user configurations (checkboxes below)
 
