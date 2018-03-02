@@ -30,7 +30,7 @@ Example use-Cases and their configurations
 
 **handle all messages, chat and email** with deltachat (full MUA mode)
 * enable 1) "browse-able Email Log", or 3) "always open browse-able chats"
-* enable 2.0) "consider unknown senders"
+* enable 2.0) "open chat for **all** messages"
 
 
 **handle only chats** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
