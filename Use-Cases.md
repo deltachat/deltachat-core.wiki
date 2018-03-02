@@ -5,14 +5,15 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
 (The following checkboxes are only there to track the implementation status.)
 
 independent configuration options
-- [ ] 1) Show browse-able "(...) E-Mail Log" (formerly contact requests) in chat list. Required to find chat attempts from not yet known senders. (Show by default, below the chat list scroll box (like a footer) on the main screen, if there are unread messages.)
+- [ ] 1) Show "(...) E-Mail Log" (formerly contact requests) in chat list. Required to find chat attempts from not yet known senders. (Show by default, below the chat list scroll box (like a footer) on the main screen, if there are unread messages.)
 
   (2) Chats with unknown contacts:
 - [ ] 2.0) Prompt/open chat for **all** messages. Default: off
 - [ ] 2.1) Prompt/open chat for **all email-chat compliant messages**. A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used)
 - [ ] 3) Always open (browse-able) chats (instead of serial prompting without an overview about pending chat attempts). Default: depends on ease of chat deletion:
 
-  This option could be made obsolete (being always open) by: Adding an "X" button to all not-yet-answered chats (within the chat list), and also somewhere within not-yet-answered chats, for quick deletion of these chat attempts. Then on deletion ask about always-deny/this-is-spam. And on first answering in chat, ask about allow rules? Then the separate prompting mechanism and this config option 3) could be dropped again completely?)
+  This option could be made obsolete (always open) by: Adding an "X" button to all not-yet-answered chats in the chat list, and also somewhere within not-yet-answered chats, for quick deletion of these chat attempts. Then on deletion, ask about always-deny/this-is-spam. And on first answering/open a chat (from the email log), ask about allow rules? Then the separate prompting mechanism and this config option 3) could be dropped again completely?
+
 - [ ] 4) (not a requirement for V1.0) Ignore lengthy email messages (have max. chat message length field default to 1000 chars? not counting attachments). => To be handled in MUA: Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter), only show an envelope icon in chat? Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance. Default: on if email log is hidden (assumes parallel MUA)? (anyway, allow to easily move email messages in chats back to email log)
 - [ ] 5) Single-user multi-device chatting: Notify only about **unread** new messages (ignore new but already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured, and may be enabled when operating multiple chatting devices)
 
@@ -43,10 +44,10 @@ Example use-Cases and their configurations
 **sender specific chat/email handling**  (prompt user and save rules to determine thread handling)
 * optionally enable 4) "ignore lengthy (email) messages" with a max. chat message length of zero, to only chat with specific contacts (whitelisting), or keep 4) disabled (blacklisting)
 * optionally enable 2.0) "consider unknown senders" to get prompted for a rule for every sender
-- [x] sender specific rules to never assume a chat (overrides general settings),
+- [x] sender specific rules to never open a chat (overrides general settings),
 - [ ] sender specific rules to always open a chat (overrides general settings)
 - [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
-* probably disable 1) "browse-able Email Log" (not much interesting when black/whitelisting)
+* prossibly disable 1) "show (...) Email Log" (following it may not be much interesting after done black/whitelisting)
 
 
 **specific messages**
