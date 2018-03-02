@@ -43,11 +43,11 @@ Example use-Cases and their configurations
 
 **sender specific chat/email handling**  (prompt user and save rules to determine thread handling)
 * optionally enable 4) "ignore lengthy email messages (whitelisting)" with a max. chat message length of zero, to only chat with specific contacts (unconditional whitelisting), or keep 4) disabled (blacklisting)
-* optionally enable 2.0) "consider unknown senders" to get prompted for a rule for every sender
-- [x] sender specific rules to never open a chat (overrides general settings),
-- [ ] sender specific rules to always open a chat (overrides general settings)
+* When blacklisting, optionally enable 2.0) "open chat for **all** messages" to get prompted for a rule for every sender.
+- [x] sender specific rules to never open a chat (black-outs, overrides general settings),
+- [ ] sender specific rules to always open a chat (white-ins, overrides general settings)
 - [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
-* prossibly disable 1) "show (...) Email Log" (following it may not be much interesting after done black/whitelisting)
+* prossibly disable 1) "show (...) Email Log" (following the log may not be interesting if opening a chat for all not-blacklisted senders, or after being done with whitelisting)
 
 
 **specific messages**
