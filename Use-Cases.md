@@ -14,7 +14,7 @@ independent configuration options
 
   This option could be made obsolete (always open) by: Adding an "X" button to all not-yet-answered chats in the chat list, and also somewhere within not-yet-answered chats, for quick deletion of these chat attempts. Then on deletion, ask about always-deny/this-is-spam. And on first answering/open a chat (from the email log), ask about allow rules? Then the separate prompting mechanism and this config option 3) could be dropped again completely?
 
-- [ ] 4) (not a requirement for V1.0) Ignore lengthy email messages (have max. chat message length field default to 1000 chars? not counting attachments). => To be handled in MUA: Don't ask to open chat and don't move message to chat folder (also adjust SIEVE filter), only show an envelope icon in chat? Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance. Default: on if email log is hidden (assumes parallel MUA)? (anyway, allow to easily move email messages in chats back to email log)
+- [ ] 4) (not a requirement for V1.0) Ignore lengthy email messages (whitelisting). Also have max. chat message length field default to 1000 chars? not counting attachments. => Delegate messages to be handled in other MUA: Don't ask/open chat and don't move message to chat folder (also adjust SIEVE filter), only show an envelope icon in existing chats? Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance. Default: on if email log is hidden (assumes parallel MUA)? (Anyway, allow to easily move email messages that falsely entered a chats back to email log.)
 - [ ] 5) Single-user multi-device chatting: Notify only about **unread** new messages (ignore new but already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured, and may be enabled when operating multiple chatting devices)
 
 general features
@@ -37,12 +37,12 @@ Example use-Cases and their configurations
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
 * optionally disable 1) "browse-able Email Log" (once the user understands it, has a complete, limited list of chats, and is not looking for new chat requests anymore, since all emails are handled in the MUA)
 * optionally enable 2.1) "consider all email chat compliant messages", to not have to look for new chat requests in the email log (on low-spam email accounts)
-* optionally enable 4) "ignore lengthy (email) messages"
+* optionally enable 4) "ignore lengthy email messages (whitelisting)"
 
 
 
 **sender specific chat/email handling**  (prompt user and save rules to determine thread handling)
-* optionally enable 4) "ignore lengthy (email) messages" with a max. chat message length of zero, to only chat with specific contacts (whitelisting), or keep 4) disabled (blacklisting)
+* optionally enable 4) "ignore lengthy email messages (whitelisting)" with a max. chat message length of zero, to only chat with specific contacts (unconditional whitelisting), or keep 4) disabled (blacklisting)
 * optionally enable 2.0) "consider unknown senders" to get prompted for a rule for every sender
 - [x] sender specific rules to never open a chat (overrides general settings),
 - [ ] sender specific rules to always open a chat (overrides general settings)
