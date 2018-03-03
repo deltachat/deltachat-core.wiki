@@ -25,7 +25,7 @@ i.ua            |                                  |                           |
 aol.com         | send one mail via web, captcha   |           | us       | 2017-12    | bound-to-phone
 comcast.net     |                                  |                           | us       |            |
 freenet.de      |                                  |                           | us       |            |
-gmail.com       | enable IMAP and less secure apps, [filter workaround](https://github.com/deltachat/deltachat-android/issues/80#issuecomment-315891149) |           | us       | 2017-06    | chats-folder does not work
+gmail.com       | enable IMAP and less secure apps |           | us       | 2017-06    | chats-folder does not work
 icloud.com      |                                  |                           | us       |            |
 outlook.com     |                              | special flags | us       |            | also hotmail.com, [flag details](https://github.com/deltachat/deltachat-android/issues/168#issuecomment-350532936)
 riseup.net      |                                  |                           | us       |            | 
