@@ -2,7 +2,7 @@
 
 ### setup (first start of new release)
 
-- [ ] If the new chat folder name (`E-Chat` or `IMAPchat`?) does not exist neither in the root nor under `INBOX<separator>` try creating the folder in the root folder, if creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
+- [ ] If the new chat folder (`E-Chat` or `IMAPchat`?) does not exist neither in the root nor under `INBOX<separator>` try creating the folder in the root folder, if creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
 - [ ] If the old folder name `Chat` exists, move the messages from the old chat folder into the new folder and delete the old folder.
 
