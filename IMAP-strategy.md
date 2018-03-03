@@ -16,9 +16,9 @@
 
 ### polling
 
-- [ ] If the DC's SIEVE filter is active, and not first in the list of filters to be processed (chat messages might get delivered into other folders) and (if there are other not-ignored folders), notify the user about the false filter order, that some chat messages might get moved elsewhere, DC needs to do polling, and not notice messages instantly, and fall back to **short periodical scanning** (5..30 min?) to get all chat messages and to update the known contacts (Or better create watches for all not-ignored folders?)...
+- [ ] If the DC's SIEVE filter is active, and not first in the list of filters to be processed (chat messages might get delivered into other folders) and (if there are other not-ignored folders), notify the user "about the false filter order, that some chat messages might get moved elsewhere, DC needs to do polling, and not notice messages instantly", and fall back to **short periodical scanning** (5..30 min?) to get all chat messages and to update the known contacts (Or better create watches for all not-ignored folders?)...
 
-- [ ] ...Else (all chat messages get into chat folder), repeat scanning INBOX only after **adequately long periods** (6h ?), just to update the known contacts. And if there are non-DC SIEVE filter rules present after DC's filter rules, and there are not-ignored folders, also scan those. (Or better create watches for all not-ignored folders?)
+- [ ] ...Else (all chat messages get deliveres right into the chat folder), repeat scanning the INBOX only after **adequately long periods** (6h ?), just to update the known contacts. And only if there are non-DC SIEVE filter rules present after DC's filter rules, and there are not-ignored folders, also scan those. (Or better create watches for all not-ignored folders?)
 
 ### user customization
 
