@@ -4,6 +4,8 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
 
 (The following checkboxes are only there to track the implementation status.)
 
+### Missing options
+
 **independent configuration options**
 - [ ] 1) Show "(...) E-Mail Log" (formerly contact requests) in chat list. Required to find chat attempts from not yet known senders. Default: show (Below the chat list scroll box (like a footer) on the main screen. Notification sound disabled by default.)
 
@@ -25,8 +27,8 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
 
 introduce some rules that don't need any user configurations (checkboxes below)
 
-----
-Example use-Cases and their configurations
+
+### Example use-Cases and their configurations
 
 **handle all messages, chat and email** with deltachat (full MUA mode)
 * enable 1) "browse-able Email Log", or 3) "always open browse-able chats"
