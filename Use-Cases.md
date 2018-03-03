@@ -1,5 +1,7 @@
 **Missing options that block delta chat usability for typical use cases.**
 
+Corresponding issue: https://github.com/deltachat/deltachat-android/issues/229
+
 Current default usage: The user needs to follow the Email Log to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
 
 (The following checkboxes are only there to track the implementation status.)
@@ -66,7 +68,4 @@ Usage Variants
 
 Keep it disabled (default) when account is shared with other users, or POP clients, that that may change status to read, to avoid not getting notified if another email client already set the status to "read".
 
------
-Corresponding issue https://github.com/deltachat/deltachat-android/issues/229
 
-https://github.com/deltachat/deltachat-android/issues/49#issuecomment-335565565 Original discussion for possible rules and UI ideas that provide the facts to users.
