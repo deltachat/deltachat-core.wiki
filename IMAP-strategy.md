@@ -1,5 +1,8 @@
 **Strategy to conduct reliable, non-disturbing chats through IMAP server accounts that may at the same time be used by multiple other chat or email clients (parallel MUAs).**
 
+
+Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
+
 ### setup (first start of new release)
 
 - [ ] If the new chat folder (`E-Chat` or `IMAPchat`?) does not exist neither in the root nor under `INBOX<separator>` try creating the folder in the root folder, if creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
