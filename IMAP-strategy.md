@@ -1,4 +1,4 @@
-**Strategy for reliable, parallel chat messaging through IMAP servers that may be shared with other chat or email clients (MUAs).**
+**Strategy to allow reliable, parallel chat messaging through IMAP servers that may be shared with other chat or email clients (MUAs).**
 
 - [ ] If not present, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is online) to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client).
 
