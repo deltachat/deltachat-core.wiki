@@ -10,8 +10,8 @@
 
 - [x] ...watch the INBOX folder and let DC itself move the found chat messages into the chat folder, to at least move them away, even if double notifications in non-chat clients can not be avoided with this.
 
-- [ ] If the DC's SIEVE filter is active, and not first in the list of filters to be processed (chat messages might get into other folders), notify the user about the false filter order, that some chat messages might get moved elsewhere and not be noticed by DC instantly, and (if there are not-ignored folders) fall back to short periodical scanning (30 min?) to get chat messages and update known contacts (Or create watches for all not-ignored folders?)...
+- [ ] If the DC's SIEVE filter is active, and not first in the list of filters to be processed (chat messages might get delivered into other folders) and (if there are other not-ignored folders), notify the user about the false filter order, that some chat messages might get moved elsewhere, DC needs to do polling, and not notice messages instantly, and fall back to **short periodical scanning** (5..30 min?) to get all chat messages and to update the known contacts (Or better create watches for all not-ignored folders?)...
 
-- [ ] ...Else (all chat messages get into chat folder), scan INBOX after **adequately long** periods, just to update known contacts, and if there are non-DC SIEVE filters rules processed after DC's rules, and there are not-ignored folders, also scan them. (Or create watches for all not-ignored folders?)
+- [ ] ...Else (all chat messages get into chat folder), repeat scanning INBOX only after **adequately long periods** (6h ?), just to update the known contacts. And if there are non-DC SIEVE filter rules present after DC's filter rules, and there are not-ignored folders, also scan those. (Or better create watches for all not-ignored folders?)
 
-- [ ] Have a custom-imap-folder-ignore-list (e.g. to ignore folders that contain forwarded messages, support topics, server specific spam folder etc.), to allow preventing that their addresses are added to the known (chat) contacts.
+- [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain forwarded messages, support topics, server specific spam folders etc.), to allow preventing that their addresses are added to the known (chat) contacts.
