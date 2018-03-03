@@ -1,6 +1,13 @@
 **Strategy to conduct reliable, non-disturbing chats through IMAP server accounts that may at the same time be used by multiple other chat or email clients (parallel MUAs).**
 
-### re-inits (startup / network re-connect)
+### setup (first start of new release)
+
+- [ ] If the new chat folder name (E-Chat?) does not exist neither in the root nor under INBOX, try creating the `E-Chat` folder in the root folder, if creation fails try `INBOX<separator>E-Chat`. (https://github.com/deltachat/deltachat-core/issues/47)
+
+- [ ] If the old folder name `Chat` exists, move the messages from the old chat folder into the new folder and delete the old folder.
+
+
+### re-inits (every startup & network re-connect)
 
 - [ ] If not present, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is online) to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client).
 
