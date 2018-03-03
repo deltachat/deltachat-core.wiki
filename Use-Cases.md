@@ -20,7 +20,7 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
 - [ ] 5) Single-user multi-device chatting: Notify only about **unread new** messages (ignore new but already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured, and may be enabled when operating multiple chatting devices)
 
 **general features**
-- [ ] option to move unrelated email messages that appear in a chat by mistake back to the "(...) Email Log"
+- [ ] option to move unrelated email messages that appear in a chat by mistake back to the "(...) Email Log" (https://github.com/deltachat/deltachat-android/issues/49)
 - [ ] option to dismiss a message as spam (https://github.com/deltachat/deltachat-android/issues/240)
 
 **special rules**
