@@ -19,7 +19,7 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
   This option could be made obsolete (always open) by: Adding an "X" button to all not-yet-answered chats in the chat list, and also somewhere within not-yet-answered chats, for quick deletion of these chat attempts. Then on deletion, ask about always-deny/this-is-spam. And on first answering/open a chat (from the email log), ask about allow rules? Then the separate prompting mechanism and this config option 3) could be dropped again completely?
 
 - [ ] 4) (not a requirement for V1.0) Ignore lengthy email messages (whitelisting). Also have max. chat message length field default to 1000 chars? not counting attachments. => Delegate messages to be handled in other MUA: Don't ask/open chat and don't move message to chat folder (also adjust SIEVE filter), only show an envelope icon in existing chats? Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance. Default: on if email log is hidden (assumes parallel MUA)? (Anyway, allow to easily move email messages that falsely entered a chats back to email log.)
-- [ ] 5) Single-user multi-device chatting: Notify only about **unread new** messages (ignore new but already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured, and may be enabled when operating multiple chatting devices)
+- [ ] 5) Single-user multi-device hopping chat: Notify only about **unread new** messages (ignore new but already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured, and may be enabled when operating multiple chatting devices)
 
 **general features**
 - [ ] option to move unrelated email messages that appear in a chat by mistake back to the "(...) Email Log" (https://github.com/deltachat/deltachat-android/issues/49)
@@ -63,8 +63,8 @@ introduce some rules that don't need any user configurations (checkboxes below)
 ----
 Usage Variants
 
-**multi-device** (message status gets changed to "read" by other device)
-* enable 5) "notify only about **unread new** messages" (not newly seen but already read elsewhere)
+**multi-device hopping** (message status gets changed to "read" by other device)
+* enable 5) "notify only about **unread new** messages" (ignore if newly seen but already read elsewhere)
 
 Keep it disabled (default) when account is shared with other users, or POP clients, that that may change status to read, to avoid not getting notified if another email client already set the status to "read".
 
