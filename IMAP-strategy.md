@@ -16,7 +16,7 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 - [ ] Scan all (not ignored) folders ONCE (on startup and whenever the network connection gets reestablished), to get new messages and update the known contacts.
 
-### push watches
+### push subscriptions
 
 - [ ] If DC's SIEVE filter is active, watch the chats folder...
 
