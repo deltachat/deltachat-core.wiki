@@ -64,7 +64,7 @@ introduce some rules that don't need any user configurations (checkboxes below)
 Usage Variants
 
 **multi-device** (message status gets changed to "read" by other device)
-* enable 5) "notify only about **unread new** messages" (not just newly seen but already read elsewhere)
+* enable 5) "notify only about **unread new** messages" (not newly seen but already read elsewhere)
 
 Keep it disabled (default) when account is shared with other users, or POP clients, that that may change status to read, to avoid not getting notified if another email client already set the status to "read".
 
