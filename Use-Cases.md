@@ -4,7 +4,7 @@ Corresponding issue: https://github.com/deltachat/deltachat-android/issues/229
 
 Current default usage: The user needs to follow the Email Log to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
 
-(The following checkboxes are only there to track the implementation status.)
+(The following checkboxes are there to track the implementation status.)
 
 ### Missing options
 
