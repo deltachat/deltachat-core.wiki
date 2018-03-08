@@ -57,7 +57,7 @@ introduce some rules that don't need any user configuration nor UI (checkboxes b
 - [ ] always prompt/open chat if a **known** sender wrote a email chat standard compliant message (allows overriding  sender specific "never assume a chat for new emails" by sender actually using a chat messenger)
 - [ ] prompt/open chat if a known sender used a subject beginning with "Chat: " (case insensitive) (override for sender specific "never assume a chat")
 - [ ] Allow *known contacts* to send a message beginning with an "ALERT" or "ALARM" subject (case insensitive) to  override general muting (but not the per contact and whole system muting?). To allow paging for really important messages but being able to block.
-- [ ] Allow the sender to suppress paging the receiver when sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:", "Whisper:" ?
+- [ ] Allow the sender to suppress paging the receiver when sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:", "Whisper:", "Silent E-Note:" ?
   
 ----
 Usage Variants
