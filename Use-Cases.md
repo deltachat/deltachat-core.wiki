@@ -25,7 +25,7 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
 
 **special rules**
 
-introduce some rules that don't need any user configurations (checkboxes below)
+introduce some rules that don't need any user configuration nor UI (checkboxes below)
 
 
 ### Example use-Cases and their configurations
