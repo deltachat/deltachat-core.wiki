@@ -18,11 +18,11 @@ Current default usage: The user needs to follow the Email Log to catch chat atte
 
   The serial prompting, and this option could be made obsolete with tentative chats: All not-yet-answered chats in the chat list could have an "X" button to remove the chat, and also and "X" button somewhere within not-yet-answered chats, for quick deletion of chat attempts after reading the message. Then on deletion, ask about always-deny/this-is-spam. Correspondingly, on first answering/opening a chat from the email log, ask about allow rules? Then the separate prompting mechanism and this config option 3) could be dropped again completely.
 
-- [ ] 4) (not a requirement for V1.0) Ignore email messages exceeding a max. length (whitelisting). Also have max. chat message length field not counting attachments (default to 1000 chars?). (=> This delegates messages to be handled in other MUA: I.e. don't ask/open chat and don't move message into chat folder (also adjust SIEVE filter accordingly), only show an envelope icon in existing chats as a link to the received email. Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance.) Default: on if email log is hidden (assumes parallel MUA). 
 - [ ] 5) Single-user multi-device hopping: Notify only about **unread new** messages (ignore new messages already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured.)
 
 **general features**
-- [ ] option to move unrelated email messages that appear in a chat by mistake back to the "(...) Email Log" (https://github.com/deltachat/deltachat-android/issues/49)
+- [ ] Iconize (email) messages exceeding a max. length (if not whitelisted). And have a max. chat message length configuration option (not counting attachments, default to 1000 chars?). (=> This delegates messages to be handled in other MUA: I.e. don't prompt/open tentative chat and don't move message into chat folder (also adjust SIEVE filter accordingly), only show an envelope icon in already existing chats as a link to display the received email. Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance.)
+- [ ] option to easily move unrelated email messages that appear in a chat by mistake back to the "(...) Email Log" (and only show a link icon in the chat). (conclusion from https://github.com/deltachat/deltachat-android/issues/49)
 - [ ] option to dismiss a message as spam (https://github.com/deltachat/deltachat-android/issues/240)
 
 **special rules**
@@ -41,12 +41,12 @@ introduce some rules that don't need any user configurations (checkboxes below)
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
 * optionally disable 1) "browse-able Email Log" (once the user understands it, has a complete, limited list of chats, and is not looking for new chat requests anymore, since all emails are handled in the MUA)
 * optionally enable 2.1) "consider all email chat compliant messages", to not have to look for new chat requests in the email log (on low-spam email accounts)
-* optionally enable 4) "ignore lengthy email messages (whitelisting)"
+
 
 
 
 **sender specific chat/email handling**  (prompt user and save rules to determine thread handling)
-* optionally enable 4) "ignore lengthy email messages (whitelisting)" with a max. chat message length of zero, to only chat with specific contacts (unconditional whitelisting), or keep 4) disabled (blacklisting)
+* Optionally enable whitelisting by configuring a max. chat message length of zero, to only chat with specific contacts.
 * When blacklisting, optionally enable 2.0) "open chat for **all** messages" to get prompted for a rule for every sender.
 - [x] sender specific rules to never open a chat (black-outs, overrides general settings),
 - [ ] sender specific rules to always open a chat (white-ins, overrides general settings)
