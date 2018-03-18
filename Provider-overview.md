@@ -16,7 +16,7 @@ posteo.de       |                              |           | de       | 2017-06 
 strato.de       |                              | imap.strato.de| de       | 2017-02    | webhoster for user-domains
 t-online.de     |                                  |                           | de       |            | chat folder can not be created (allowed only below INBOX [issue 108](https://github.com/deltachat/deltachat-android/issues/108))
 web.de          | ?                                |           | de       | 2017-06    |
-disroot.org     |                              |           | nl       | 2017-06    |
+disroot.org     |                              |           | nl       | 2017-06    | xmpp & matrix
 ziggo.nl        |                                  |                           | nl       |            |
 yandex.ru       |                              |           | ru (ua)  | 2017-12    |
 mail.ru         |                              |           | ru (ua)  | 2017-12    | also vk.com
