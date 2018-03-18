@@ -32,7 +32,7 @@ riseup.net      |                                  |                           |
 rogers.com      |                                  |                           | us       |            |
 verizon.net     |                                  |                           | us       |            |
 yahoo.com       | enable less secure apps          |           | us       | 2017-12    | bound-to-phone, no IMAP-IDLE
-zoho.com        |                              |           | us, India| 2017-09    |
+zoho.com        |                              |  imappro.zoho.com (domain host)         | us, India| 2017-09    |
 autistici.org   |                                  |                           | us       |   2018-01         | also xmpp JID
 vfemail.net     |                                  |                           | us       |   2017-10         |  
 
