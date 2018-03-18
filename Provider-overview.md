@@ -33,7 +33,7 @@ rogers.com      |                                  |                           |
 verizon.net     |                                  |                           | us       |            |
 yahoo.com       | enable less secure apps          |           | us       | 2017-12    | bound-to-phone, no IMAP-IDLE
 zoho.com        |                              |           | us, India| 2017-09    |
-autistici.org   |                                  |                           | us       |  also xmpp JID          |
+autistici.org   |                                  |                           | us       |   2018-01         | also xmpp JID
 
 _Legend:_  
 _Provider:_     name/website of the e-mail-service-provider  
