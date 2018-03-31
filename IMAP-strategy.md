@@ -12,7 +12,7 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 ### (re-)inits (at startup if network is available & on network connection events)
 
-- [ ] If not present, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line) to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client).
+- [ ] If not active as first filter, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line), to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client). And remove any deltachat filters that are only processed later (not first in list).
 
 - [ ] (If not in data saving mode.) Scan all (not ignored) folders ONCE (on startup and whenever the network connection gets reestablished), to get new messages and update the known contacts.
 
@@ -29,9 +29,9 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 ### polling/scanning
 
-- [ ] If the DC's SIEVE filter is active, and not first in the list of filters to be processed (chat messages might get delivered into other folders) and (if there are other not-ignored folders), notify the user "about the false filter order, that some chat messages might get moved elsewhere, DC needs to do polling, and not notice messages instantly", and fall back to **short periodical scanning** (5..30 min?) to get all chat messages and to update the known contacts (Or better create watches for all not-ignored folders? IMAP-notify?) ...
+- [ ] If the DC's SIEVE filter is active, and not first in the list of filters to be processed (chat messages might get delivered into other folders) and (if there are other not-ignored folders), notify the user "about the false filter order, that some chat messages might get moved elsewhere, DC needs to do polling, and not notice messages instantly", and fall back to **short periodical scanning** (5..30 min?) to get all chat messages and to update the known contacts from the email communication (Or better create watches for all not-ignored folders? IMAP-notify?) ...
 
-- [ ] ...Else (all chat messages get delivered right into the chat folder), repeat scanning the INBOX only after **adequately long periods** (6h?), just to update the known contacts. And only if there are non-DC SIEVE filter rules present after DC's filter rules, and there are not-ignored folders, also scan these possibly multi-GB of messages (once a day ?). (Or better create watches for all not-ignored folders? IMAP-notify?)  (Scan folders only if not in data saving mode?)
+- [ ] ...Else (all chat messages get delivered right into the chat folder), repeat scanning the INBOX only after **adequately long periods** (6h?, once a day?), just to update the known contacts from the email communication). And only if there are also non-DC SIEVE filter rules present after DC's filter rules, and there are not-ignored folders that could hold new emails, also scan these possibly multi-GB of message folders (once a day ?). (Or better create watches for all not-ignored folders? IMAP-notify?)  (Scan folders only if not in data saving mode?)
 
 ### user customization
 
