@@ -37,7 +37,7 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 - [x] Move chat messages into chat folder in case SIEVE filter is not active.
 
-- [ ] Move replies to chat messages into chat folder based on the `in-reply-to` header (might not be detectable by subject SIEVE filtering for). See [Subject prefix spec](https://github.com/deltachat/deltachat-core/issues/136), [MUA message browsing compatibility (Always send mails BCC)](https://github.com/deltachat/deltachat-core/issues/14#issuecomment-379487466)
+- [ ] Move replies to chat messages into chat folder based on the `in-reply-to` header. (These might not be detectable by the generic subject field based SIEVE filter). See [Subject prefix spec](https://github.com/deltachat/deltachat-core/issues/136), and [MUA message browsing compatibility (Always send mails BCC)](https://github.com/deltachat/deltachat-core/issues/14#issuecomment-379487466)
 
 ### user customization
 
