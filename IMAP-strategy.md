@@ -33,6 +33,12 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 - [ ] ...Else (all chat messages get delivered right into the chat folder), repeat scanning the INBOX only after **adequately long periods** (6h?, once a day?), just to update the known contacts from the email communication). And only if there are also non-DC SIEVE filter rules present after DC's filter rules, and there are not-ignored folders that could hold new emails, also scan these possibly multi-GB of message folders (once a day ?). (Or better create watches for all not-ignored folders? IMAP-notify?)  (Scan folders only if not in data saving mode?)
 
+### on message reception
+
+- [x] Move chat messages into chat folder in case SIEVE filter is not active.
+
+- [ ] Move replies to chat messages into chat folder based on the `in-reply-to` header (might not be detectable by subject SIEVE filtering for). See [Subject prefix spec](https://github.com/deltachat/deltachat-core/issues/136), [MUA message browsing compatibility (Always send mails BCC)](https://github.com/deltachat/deltachat-core/issues/14#issuecomment-379487466)
+
 ### user customization
 
 - [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain forwarded messages, support topics, server specific spam folders etc.), to allow preventing that their addresses are added to the known (chat) contacts.
