@@ -10,7 +10,7 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 - [ ] If the old folder name `Chat` exists, move the messages from the old chat folder into the new folder and delete the old folder.
 
 
-### (re-)inits (at startup if network is available & on network connection events)
+### (re-)inits (at startup if network is available & on [Connection state changes](https://stackoverflow.com/questions/6169059/android-event-for-internet-connectivity-state-change))
 
 - [ ] If not active as first filter, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line), to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client). And remove any deltachat filters that are only processed later (not first in list).
 
