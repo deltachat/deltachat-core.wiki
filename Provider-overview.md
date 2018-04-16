@@ -10,7 +10,7 @@ Provider        | Required Preparations                     | Required credentia
 ----------------|----------------------------------|---------------------------|----------|------------|----------------------------------------
 bluewin.ch      | activation code delivered to physical mailing address, or swisscom mobile number                                 |                           | ch       |            | geo locked
 all-inkl.com    |                              |           | de       | 2017-12    | webhoster for user-domains
-gmx.net         | ?                                |           | de       | 2017-06    |
+gmx.net         | activate access by external mail client  |           | de       | 2017-06    |
 mailbox.org     |                              |           | de       | 2017-06    |
 posteo.de       |                              |           | de       | 2017-06    |
 strato.de       |                              | imap.strato.de| de       | 2017-02    | webhoster for user-domains
