@@ -2,25 +2,25 @@
 
 Corresponding issue: https://github.com/deltachat/deltachat-android/issues/229
 
-Current default usage: The user needs to follow the Email Log to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
+Current default usage: The user needs to follow the "contact requests" (Unapproved Emails) to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
 
 (The following checkboxes are there to track the implementation status.)
 
 ### Missing options
 
 **independent configuration options**
-- [ ] 1) Show "(...) E-Mail Log" (formerly contact requests) in chat list. Required to find chat attempts from not yet known senders. Default: show (Below the chat list scroll box (like a footer) on the main screen. Notification sound disabled by default.)
+- [ ] 1) Show "(...) Unapproved Emails" (formerly contact requests) in chat list. Required to find chat attempts from not yet known senders. Default: show (Below the chat list scroll box (like a footer) on the main screen. Notification sound disabled by default.)
 
   (2) Chats with unknown contacts:
 - [ ] 2.0) Prompt/open tentative chat for **all** messages. Default: off
-- [ ] 2.1) Prompt/open tentative chat for **all email-chat compliant messages**. A convenience vs. noise option, allows to have chats without having to always look through the Email Log for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used by spammers)
+- [ ] 2.1) Prompt/open tentative chat for **all email-chat compliant messages**. A convenience vs. noise option, allows to have chats without having to always look through the Unapproved Emails for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used by spammers)
 - [ ] ~~3) consolidated into a general feature below that does not needing any configuration option~~
 - [ ] 4) have a max. chat message length configuration option (not counting attachments, default to 1000 chars?). Other than MR_MAX_GET_TEXT_LEN? Then, do not open chats for longer messages and iconize (email) messages in chats that exceed the max. length ().  (=> In conjuction with the general feature below, this delegates longer messages to be handled in another MUA, if not whitelisted. I.e. don't prompt/open tentative chat, leave message in INBOX, and iconize message in existing chats. (Also adjust SIEVE filter accordingly.) In already existing chats, only show an envelope icon as a link to display the received email. Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance.)
 - [ ] 5) Single-user multi-device hopping: Notify only about **unread new** messages (ignore new messages already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured.)
 
 **general features**
-- [ ] (formerly option 3) Open browse-able tentative chats (instead of serially prompting the user without giving an overview about pending chat attempts).  All chats in the chat list from not-well-known senders (e.g. contacts of contacts) that are not-yet-answered should just have an "X" button to easily dismiss the message back into the email log. And also an "X" button somewhere within the not-yet-answered chat, for quick dismissing of chat attempts after reading the full message. Then on dis-mission, ask about always-denyrule/this-is-spam (see below). Correspondingly, on first answering a chat/opening a longer email from the email log, ask about allow-rule? (Also adjust SIEVE filter accordingly.)
-- [ ] option to easily dismiss particular email messages --that appeared within an existing chat by mistake-- back to the "(...) Email Log", ask if message is spam (see below) and if this is not the case show an icon in the chat that links to the message. (conclusion from https://github.com/deltachat/deltachat-android/issues/49)
+- [ ] (formerly option 3) Open browse-able tentative chats (instead of serially prompting the user without giving an overview about pending chat attempts).  All chats in the chat list from not-well-known senders (e.g. contacts of contacts) that are not-yet-answered should just have an "X" button to easily dismiss the message back into the Unapproved Emails. And also an "X" button somewhere within the not-yet-answered chat, for quick dismissing of chat attempts after reading the full message. Then on dis-mission, ask about always-denyrule/this-is-spam (see below). Correspondingly, on first answering a chat/opening a longer email from the Unapproved Emails, ask about allow-rule? (Also adjust SIEVE filter accordingly.)
+- [ ] option to easily dismiss particular email messages --that appeared within an existing chat by mistake-- back to the "(...) Unapproved Emails", ask if message is spam (see below) and if this is not the case show an icon in the chat that links to the message. (conclusion from https://github.com/deltachat/deltachat-android/issues/49)
 - [ ] option to dismiss a message as spam (https://github.com/deltachat/deltachat-android/issues/240)
 
 **special rules**
@@ -31,14 +31,14 @@ introduce some rules that don't need any user configuration nor UI (checkboxes b
 ### Example use-Cases and their configurations
 
 **handle all messages, chat and email** with deltachat (full MUA mode)
-* enable 1) "browse-able Email Log"
+* enable 1) "browse-able Unapproved Emails"
 * enable 2.0) "open chat for **all** messages"
 
 
 **handle only chats** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
-* optionally disable 1) "browse-able Email Log" (once the user understands it, has a complete, limited list of chats, and is not looking for new chat requests anymore, since all emails are handled in the MUA)
-* optionally enable 2.1) "consider all email chat compliant messages", to not have to look for new chat requests in the email log (on low-spam email accounts)
+* optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has a complete, limited list of chats, and is not looking for new chat requests anymore, since all emails are handled in the MUA)
+* optionally enable 2.1) "consider all email chat compliant messages", to not have to look for new chat requests in the Unapproved Emails (on low-spam email accounts)
 * optionally reduce 4) max. chat message length, to delegate more to the MUA
 
 
@@ -50,7 +50,7 @@ introduce some rules that don't need any user configuration nor UI (checkboxes b
 - [x] sender specific rules to never open a chat (black-outs, overrides general settings),
 - [ ] sender specific rules to always open a chat (white-ins, overrides general settings)
 - [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
-* prossibly disable 1) "show (...) Email Log" (if opening a chat for all not-blacklisted senders, or once the email log may not be needed anymore to whitelist more contact)
+* prossibly disable 1) "show (...) Unapproved Emails" (if opening a chat for all not-blacklisted senders, or once the Unapproved Emails may not be needed anymore to whitelist more contact)
 
 
 **specific messages**
