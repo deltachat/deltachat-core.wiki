@@ -16,7 +16,7 @@ Current default usage: The user needs to follow the "contact requests" (Unapprov
 - [ ] 2.1) Prompt/open tentative chat for **all email-chat compliant messages**. A convenience vs. noise option, allows to have chats without having to always look through the Unapproved Emails for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used by spammers)
 - [ ] ~~3) consolidated into a general feature below that does not needing any configuration option~~
 - [ ] 4) have a max. chat message length configuration option (not counting attachments, default to 1000 chars?). Other than MR_MAX_GET_TEXT_LEN? Then, do not open chats for longer messages and iconize (email) messages in chats that exceed the max. length ().  (=> In conjuction with the general feature below, this delegates longer messages to be handled in another MUA, if not whitelisted. I.e. don't prompt/open tentative chat, leave message in INBOX, and iconize message in existing chats. (Also adjust SIEVE filter accordingly.) In already existing chats, only show an envelope icon as a link to display the received email. Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance.)
-- [ ] 5) Single-user multi-device hopping: Notify only about **unread new** messages (ignore new messages already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured.)
+- [ ] 5) Single-user multi-device usage: Notify only about **unread new** messages (ignore new messages already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured.)
 
 **general features**
 - [ ] (formerly option 3) Open browse-able tentative chats (instead of serially prompting the user without giving an overview about pending chat attempts).  All chats in the chat list from not-well-known senders (e.g. contacts of contacts) that are not-yet-answered should just have an "X" button to easily dismiss the message back into the Unapproved Emails. And also an "X" button somewhere within the not-yet-answered chat, for quick dismissing of chat attempts after reading the full message. Then on dis-mission, ask about always-denyrule/this-is-spam (see below). Correspondingly, on first answering a chat/opening a longer email from the Unapproved Emails, ask about allow-rule? (Also adjust SIEVE filter accordingly.)
@@ -62,7 +62,7 @@ introduce some rules that don't need any user configuration nor UI (checkboxes b
 ----
 Usage Variants
 
-**multi-device hopping** (message status gets changed to "read" by other device)
+**multi-device usage** (message status gets changed to "read" by other device)
 * enable 5) "notify only about **unread new** messages" (ignore if newly seen but already read elsewhere)
 
 Keep it disabled (default) when account is shared with other users, or POP clients, that that may change status to read, to avoid not getting notified if another email client already set the status to "read".
