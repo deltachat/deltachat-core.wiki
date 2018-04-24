@@ -1,4 +1,4 @@
-**Strategy to conduct reliable, non-disturbing chats through IMAP server accounts that may at the same time be used by multiple other chat or email clients (parallel MUAs), while using as few battery charge as possible.**
+**Programming (coding) strategy for reliable, non-disturbing chats through IMAP server accounts that may at the same time be used by multiple other chat or email clients (parallel MUAs), while using as few battery charge as possible.**
 
 
 Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
