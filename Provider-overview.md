@@ -24,6 +24,7 @@ ukr.net         |                                  |                           |
 i.ua            |                                  |                           | ua       |            |
 aol.com         | send one mail via web, captcha   |           | us       | 2017-12    | bound-to-phone
 comcast.net     |                                  |                           | us       |            |
+fastmail.com    |                                  | app-specific password          | au       | 2018-04       |
 freenet.de      |                                  |                           | us       |            |
 gmail.com       | enable IMAP and less secure apps |           | us       | 2017-06    | chats-folder does not work
 icloud.com      |                                  |                           | us       |            |
