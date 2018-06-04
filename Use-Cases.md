@@ -9,7 +9,7 @@ Current default usage: The user needs to follow the "contact requests" (Unapprov
 ### Missing options
 
 **independent configuration options**
-- [ ] 1) Show "(...) Unapproved Emails" (formerly contact requests) link and number of unseen messages somewhere in chat list.
+- [ ] 1) Show a link "(...) Unapproved Emails" (formerly contact requests) and the number of unseen messages somewhere in the chat list.
 
   (Mockup still with "unnaproved texts")
 
