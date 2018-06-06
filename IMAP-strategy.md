@@ -64,7 +64,9 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 - [x] Move messages **shown to the user** into the chat folder (Allows manual MUA replies to chat messages in INBOX until displayed with an Email-chat client.),...
 
-- [ ] except, if header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder again, after moving long email replies that evolved from a chat back to the inbox with "unread" flag set.)
+- [ ] except, if header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder again, after using the
+
+- [ ] option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
 
 - [ ] **ToDo first:** Email-chat clients should consider all chat messages not moved out of INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder. (Enables notifications about new chat messages when the server filters are set up.)
   - [ ] Clients then have to wait a second and check whether a deleted chat message in INBOX has reappeared (as a shown message) in the chat folder.
