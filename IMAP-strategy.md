@@ -56,11 +56,11 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 - [x] set up push/pull for the INBOX (widest support, allows multiple clients to track current message states)
 
-- [ ] If SIEVE is supported, automatically create or prepended the "Email-chat server filter rules" to an active filter file.
+- [ ] If server supports IMAP-SIEVE, automatically create or prepended the "Email-chat server filter rules" to an active filter file.
 
-- [ ] Otherwise, request from the user/admin to set up the "Email-chat server filter rules" that set the "seen" or "read" flag for chat messages: (To disable unnecessary notifications about every chat line and receipt in parallel classic MUA installations.)
-  - [ ] Header `Chat-Version` exists and value is not `false` => ad "seen" flag
-  - [ ] Header `References` containing "mr.thread" (classic MUAs answering chats) => ad "seen" flag
+- [ ] Otherwise, request from the user/admin to set up the following "Email-chat server filter rules" to flag all chat messages as "seen" or "read". (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
+  * Header `Chat-Version` exists and value is not `false` => add "seen" flag
+  * Header `References` containing "mr.thread" (classic MUAs answering chats) => add "seen" flag
 
 - [x] Move messages **shown to the user** into the chat folder (Allows manual MUA replies to chat messages in INBOX until displayed with an Email-chat client.),...
 
