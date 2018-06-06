@@ -54,7 +54,7 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 ## Message Handling
 (originated from discussion following https://github.com/deltachat/deltachat-core/issues/117)
 
-- [x] set up push/pull for the INBOX (widest support, allows multiple clients to track current message states)
+- [x] set up push/pull for the INBOX (watching a single INBOX folder is supported by most servers, is most efficient and still allows multiple clients to properly track current message states)
 
 - [ ] If server supports IMAP-SIEVE, automatically create or prepended the "Email-chat server filter rules" to an active filter file.
 
@@ -69,6 +69,8 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 - [ ] Email-chat clients should consider all chat messages not moved out of INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder.
   - [ ] Clients then have to wait a second and check whether a deleted chat message in INBOX has reappeared (as a shown message) in the chat folder.
   - [ ] If supported, also add push/pull for the chat folder? (Allows directly detecting messages moved (shown) elsewhere?)
+
+- [ ] First upload sent chat messages into INBOX (with the "seen" flag preset or set by filters?) and only move them into the chat folder after a short timeout, to let other chat clients pick it up.
 
 - [ ] When always ignoring the "seen" flag, change option 5) from https://github.com/deltachat/deltachat-core/wiki/Use-Cases into a "shared account" option, which lets Email-chat clients consider messages that were read by others chat clients as still new (to the local user).
 
