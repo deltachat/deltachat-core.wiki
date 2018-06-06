@@ -66,7 +66,7 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 - [ ] except, if header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder again, after moving long email replies that evolved from a chat back to the inbox with "unread" flag set.)
 
-- [ ] Email-chat clients should consider all chat messages not moved out of INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder.
+- [ ] **ToDo first:** Email-chat clients should consider all chat messages not moved out of INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder. (Enables notifications about new chat messages when the server filters are set up.)
   - [ ] Clients then have to wait a second and check whether a deleted chat message in INBOX has reappeared (as a shown message) in the chat folder.
   - [ ] If supported, also add push/pull for the chat folder? (Allows directly detecting messages moved (shown) elsewhere?)
 
