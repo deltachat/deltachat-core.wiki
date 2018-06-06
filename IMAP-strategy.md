@@ -66,7 +66,7 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 - [ ] except, if header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder again, after moving long email replies that evolved from a chat back to the inbox with "unread" flag set.)
 
-- [ ] Email-chat clients should consider all chat messages in INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder.
+- [ ] Email-chat clients should consider all chat messages not moved out of INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder.
 
 - [ ] With the latter, change option 5) from https://github.com/deltachat/deltachat-core/wiki/Use-Cases into a "shared account" option, which lets Email-chat clients consider messages that were read by others chat clients as still new (to the local user).
 
