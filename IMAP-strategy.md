@@ -48,3 +48,25 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 ### termination (network disconnection events)
 - [ ] If the network is lost or turned off, close any stalled network connection and stop all re-connection and scanning attempts.
 
+
+---
+
+## Message Handling
+(originated from discussion following https://github.com/deltachat/deltachat-core/issues/117)
+
+* set up push/pull for the INBOX (widest support, allows multiple clients to track current message states)
+
+* If SIEVE is supported, automatically create or prepended the "Email-chat server filter rules" to an active filter file.
+
+* Otherwise, request from the user/admin to set up the "Email-chat server filter rules" that set the "seen" or "read" flag for chat messages: (To disable unnecessary notifications about every chat line and receipt in parallel classic MUA installations.)
+  * Header `Chat-Version` exists and value is not `false` => ad "seen" flag
+  * Header `References` containing "mr.thread" (classic MUAs answering chats) => ad "seen" flag
+
+* Move messages shown to the user into the chat folder (Allows manual MUA replies to chat messages in INBOX until displayed with an Email-chat client.), except, if header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder again, after moving long email replies that evolved from a chat back to the inbox with "unread" flag set.)
+
+* Email-chat clients should consider all chat messages in INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder.
+
+* If supported, also add push/pull for the chat folder? (Allows directly detecting moved (shown) messages, without having to check whether a deleted chat message in INBOX reappears in chat folder.)
+
+* Option 5) in https://github.com/deltachat/deltachat-core/wiki/Use-Cases would change to a "shared account" option option where Email-chat clients have to consider messages that were read by others clients as still new (to the local user).
+
