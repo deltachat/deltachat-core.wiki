@@ -14,7 +14,7 @@ Not all IMAP servers can provide:
 
 ## Approach
 
-Make use of the available server features, and fall back to a behavior that works as  as possible.
+Make use of the available server features, and fall back to a behavior that works as best as possible.
 
 ## Goals
 
