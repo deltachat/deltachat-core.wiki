@@ -8,7 +8,7 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 Not all IMAP servers can provide:
 
   * IMAP-idle/push notifications
-  * notifications for multiple folders (with IMAP-idle/push or [NOTIFY](https://tools.ietf.org/html/rfc5465)
+  * notifications for multiple folders (with IMAP-idle/push or [NOTIFY](https://tools.ietf.org/html/rfc5465))
   * server based message filtering
   * SIEVE interface for MUAs to configure the server based message filtering
 
