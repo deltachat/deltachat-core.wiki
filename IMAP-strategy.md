@@ -1,7 +1,40 @@
-**Programming (coding) strategy for reliable, non-disturbing chats through IMAP server accounts that allows them to be used by multiple other chat or email clients at the same time (parallel MUAs), while using as few battery as possible.**
+**Programming (coding) strategy for reliable, non-disturbing chat communication through IMAP server accounts that allows multiple chat or email clients at the same time (parallel MUAs), while using as few battery as possible.**
 
 
 Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
+
+## Limitations
+
+Not all IMAP servers can provide:
+
+  * IMAP-idle/push notifications
+  * notifications for multiple folders (with IMAP-idle/push or [NOTIFY](https://tools.ietf.org/html/rfc5465)
+  * server based message filtering
+  * SIEVE interface for MUAs to configure the server based message filtering
+
+## Approach
+
+Make use of the available server features, and fall back to a behavior that works as  as possible.
+
+## Goals
+
+* DC messages should not cause a notification in other MUAs like K9, Thunderbird etc.
+
+    (Needs server filters.)
+
+* DC messages should cause a notification as soon as possible in DC.
+
+    (Needs idle/push/notify or constinious pulling.)
+
+* Multiple DC instances on the same account should work nicely together.
+
+    (Needs multi-folder notifications, or an alternative marking+moving scheme for chat messages.)
+
+* DC and other MUAs on the same account should work nicely together.
+
+    (Needs multi-folder notifications as this avoids having to fall back to the alternative marking+moving scheme for chat messages.)
+
+## Strategy
 
 ### setup (first start of new release)
 
