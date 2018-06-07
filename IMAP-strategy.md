@@ -3,14 +3,14 @@
 
 Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
-## Limitations
+## Requirements
 
-Not all IMAP servers can provide:
+Not all IMAP servers can provide all relevant features:
 
-  * IMAP-idle/push notifications
-  * notifications for multiple folders (with IMAP-idle/push or [NOTIFY](https://tools.ietf.org/html/rfc5465))
-  * server based message filtering
-  * SIEVE interface for MUAs to configure the server based message filtering
+  * IMAP-idle/push notifications (PUSH)
+  * notifications for multiple folders using IMAP-idle/push or [notify](https://tools.ietf.org/html/rfc5465) (2xPUSH)
+  * server based message filtering (SRV_FILTER)
+  * configration interface for MUAs to manage server based message filtering (SIEVE)
 
 ## Approach
 
@@ -20,34 +20,41 @@ Make use of the server features when available, otherwise fall back to a behavio
 
 * DC messages should cause a notification in DC as soon as possible.
 
-    (Possible with idle/push/notify or continious pulling.)
+    (Possible with PUSH and 2xPUSH.)
 
 * Multiple DC instances on the same account should work nicely together.
 
-    (Possible with multi-folder notifications, or an alternative marking+moving scheme for chat messages.)
+    (Possible with 2xPUSH, or an alternative marking+moving (AltMarkMove) scheme for chat messages.)
 
 * DC and other MUAs on the same account should work nicely together.
 
-    (Requires multi-folder notifications, to avoid falling back to the alternative marking+moving scheme.)
+    (Requires 2xPUSH, to avoid falling back to the alternative marking+moving (AltMarkMove) scheme.)
 
 * DC messages should not cause a notification in other MUAs like K9, Thunderbird etc.
 
-    (Requires server based filtering.)
+    (Requires SRV_FILTER.)
+
+
+## Limitations
 
 
 
-## Strategy
+## Design
 
 ### setup (first start of new release)
 
-- [ ] If the new (renamed) chat folder (`E-Chat` or `EmailChat`?) does not exist neither in the root nor under `INBOX<separator>` try creating the folder in the root folder, if creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
+- [ ] If the new (renamed) chat folder `DeltaChat` does not exist neither in the root nor under `INBOX<separator>` try creating the folder in the root folder, if creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
 - [ ] If the old folder name `Chat` exists, move the messages from the old chat folder into the new folder and delete the old folder.
 
 
 ### (re-)inits (at startup if network is available & on [Connection state changes](https://stackoverflow.com/questions/6169059/android-event-for-internet-connectivity-state-change))
 
-- [ ] If not active as first filter, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line), to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client). And remove any deltachat filters that are only processed later (not first in list).
+- [ ] Determine the server's capabilities to enable any corresponding deltachat support (PUSH, 2xPUSH, SIEVE)
+
+- [ ] If 2xPUSH is true enable AltMarkMove
+
+- [ ] If SIEVE is true and not active as first filter, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line), to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client). And remove any deltachat filters that are only processed later (not first in list).
 
 - [ ] (If not in data saving mode.) Scan all (not ignored) folders ONCE (on startup), to get new messages and update the known contacts.
 
