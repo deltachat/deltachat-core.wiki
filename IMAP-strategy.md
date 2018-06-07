@@ -14,25 +14,27 @@ Not all IMAP servers can provide:
 
 ## Approach
 
-Make use of the available server features, and fall back to a behavior that works as best as possible.
+Make use of the server features when available, otherwise fall back to a behavior that works as best as possible.
 
 ## Goals
 
-* DC messages should not cause a notification in other MUAs like K9, Thunderbird etc.
+* DC messages should cause a notification in DC as soon as possible.
 
-    (Needs server filters.)
-
-* DC messages should cause a notification as soon as possible in DC.
-
-    (Needs idle/push/notify or constinious pulling.)
+    (Possible with idle/push/notify or continious pulling.)
 
 * Multiple DC instances on the same account should work nicely together.
 
-    (Needs multi-folder notifications, or an alternative marking+moving scheme for chat messages.)
+    (Possible with multi-folder notifications, or an alternative marking+moving scheme for chat messages.)
 
 * DC and other MUAs on the same account should work nicely together.
 
-    (Needs multi-folder notifications as this avoids having to fall back to the alternative marking+moving scheme for chat messages.)
+    (Requires multi-folder notifications, to avoid falling back to the alternative marking+moving scheme.)
+
+* DC messages should not cause a notification in other MUAs like K9, Thunderbird etc.
+
+    (Requires server based filtering.)
+
+
 
 ## Strategy
 
