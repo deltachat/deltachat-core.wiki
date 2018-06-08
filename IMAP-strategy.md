@@ -39,7 +39,7 @@ Make use of the server features when available, otherwise fall back to a behavio
 
 
 
-## Design
+## Implementation Design
 
 ### setup (first start of new release)
 
