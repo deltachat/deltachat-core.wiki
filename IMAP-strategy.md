@@ -37,7 +37,7 @@ Make use of the server features when available, otherwise fall back to a behavio
 
 ## Limitations
 
-
+When no server filters can be configured (automatically, by an admin or the user), incoming chat messages may trigger notifications in classic email clients. (And require to configure those clients to ignore chat messages.)
 
 ## Implementation Design
 
