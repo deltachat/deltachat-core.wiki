@@ -55,9 +55,9 @@ If no server based filtering can be configured (automatically, by an admin or th
 
 - [ ] If SIEVE is true and not active as first filter, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line), to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client). And remove any deltachat filters that are only processed later (not first in list).
 
-- [ ] (If not in data saving mode.) Scan all (not ignored) folders ONCE (on startup), to get new messages and update the known contacts.
+- [ ] If the OS is not in data saving mode, scan (not ignored) folders for changes (new email header data) ONCE, to update the list of approved email receivers ("known contacts").
 
-- [ ] On startup and whenever the network connection is diconnected / reestablished, stop / re-init push subscriptions:
+- [ ] re-init push subscriptions:
 
 
 ### push subscriptions
