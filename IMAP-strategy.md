@@ -43,7 +43,7 @@ If no server based filtering can be configured (automatically, by an admin or th
 
 ### setup (first start of new release)
 
-- [ ] If the new chat folder `DeltaChat` does not exist neither in the root nor under `INBOX<separator>` try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
+- [x] If the folder `DeltaChat` does not exist, neither in the root nor under `INBOX<separator>`, try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
 
 
