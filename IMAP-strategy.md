@@ -1,4 +1,4 @@
-**Programming (coding) strategy for reliable, non-disturbing chat communication through IMAP server accounts that allows multiple chat or email clients at the same time (parallel MUAs), while using as few battery as possible.**
+**Programming (coding) strategy for reliable, non-disturbing chat communication through IMAP server accounts that allows multiple chat or email clients at the same time (parallel MUAs), and using as few battery as possible.**
 
 
 Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
@@ -43,9 +43,8 @@ If no server based filtering can be configured (automatically, by an admin or th
 
 ### setup (first start of new release)
 
-- [ ] If the new (renamed) chat folder `DeltaChat` does not exist neither in the root nor under `INBOX<separator>` try creating the folder in the root folder, if creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
+- [ ] If the new chat folder `DeltaChat` does not exist neither in the root nor under `INBOX<separator>` try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
-- [ ] If the old folder name `Chat` exists, move the messages from the old chat folder into the new folder and delete the old folder.
 
 
 ### (re-)inits (at startup if network is available & on [Connection state changes](https://stackoverflow.com/questions/6169059/android-event-for-internet-connectivity-state-change))
