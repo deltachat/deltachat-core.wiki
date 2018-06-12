@@ -82,6 +82,6 @@ Usage Variants
 **multi-device usage** (The message status "seen" on one device should spread to all other devices.)
 * disable 5) "Account read by multiple users" Still notify and show as new, if message was already seen elsewhere)
 
-  Keep this enabled (default) when account is shared with other users, or POP clients, that that may change status to read, to get notified even if another email client already set the status to "seen".
+  Keep this enabled (default) when account is shared with other users, or POP clients, that may change the status to "seen", to get notified even if another email client already set the status.
 
 
