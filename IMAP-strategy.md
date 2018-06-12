@@ -45,7 +45,7 @@ If no server based filtering can be configured (automatically, by an admin or th
 
 - [x] If the folder `DeltaChat` does not exist, neither in the root nor under `INBOX<separator>`, try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
-- [ ] Allow the user to chose the desired Email-Chat permission mode. (May just be link "Select Email-Chat permission mode":)
+- [ ] If not already set before, allow the user to chose the desired Email-Chat permission mode. (May just be link to the "Select Email-Chat permission mode" modal.)
 
 ```
 Email-Chat Permission Mode
@@ -53,8 +53,8 @@ Email-Chat Permission Mode
 Usually, only email messages from your approved contacts, including those in 
 your address book, appear as new incoming chats. 
 
-Delta Chat can check your emails on the server to automatically determine approved 
-email receivers (i.e. to which you've sent emails yourself, 
+Delta Chat can check your emails on the server to automatically determine 
+your approved email receivers (i.e. to which you've sent emails yourself, 
 and to whom you've seen those sending to).
 
 (Link: List of scanned and ignored folders)
@@ -62,10 +62,10 @@ and to whom you've seen those sending to).
    * No, do not go through the email headers on the server.
      (Whitelisting, strictly manual additions of chat partners.)
 
-   * Continuously check for newly approved contacts.
-     (Your email usage automatically creates chat allowances.)
+   * Continuously check for newly approved contacts. (Default)
+     (Your email usage automatically approves contacts.)
 
-   * Allow **ALL** incoming emails to open a new chat, instead.
+   * Instead, allow **ALL** incoming emails to open new chats.
      (Blacklisting, may get noisy, you can only block individual contacts.)
 ```
 
