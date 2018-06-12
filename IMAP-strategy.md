@@ -130,7 +130,7 @@ Message Storage Authority
 
 
 
-### Message Handling
+### message handling
 
 - [ ] Have a way to exempt the chat message detection when the header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder again, after using the...
 
