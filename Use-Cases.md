@@ -42,7 +42,7 @@ complete the set of some contact specific message handling rules (checkboxes bel
 
 
 
-**handle only chats** (Default, account can be shared with parallel classic email clients (MUAs) WITHOUT disturbing each other.)
+**handle only chats** (Default. IMAP account can be shared with parallel classic email clients (MUAs) WITHOUT disturbing each other.)
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
 * optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has its complete, limited list of chats partners, and has no need to look for new chat requests anymore. (Since all emails are handled in the MUA.)
 * optionally enable 2.1) "consider all email chat compliant messages", to not have to manually browse for new chat requests in the Unapproved Emails (feasible with low-spam email accounts).
@@ -52,7 +52,7 @@ complete the set of some contact specific message handling rules (checkboxes bel
 
 
 
-**handle all messages, chat and email ** with deltachat (full MUA mode)
+**handle all messages, chat and email** with deltachat (full MUA mode)
 * Optionally
   * disable 1) "browse-able Unapproved Emails"
   * enable 2.0) "open chat for **all** messages". Also allows for a sender specific blacklisting rules.
