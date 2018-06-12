@@ -77,9 +77,17 @@ The first two option enable MsgSCAN. For further configuration consequences see 
 
 - [ ] Determine the server's capabilities to enable any corresponding deltachat support (PUSH, 2xPUSH, SIEVE)
 
-- [ ] If 2xPUSH is true enable AltMarkMove
+- [ ] If 2xPUSH is false, enable AltMarkMove
 
-- [ ] If SIEVE is true and not active as first filter, try to upload a (SIEVE) filter rule to the IMAP server that lets it save "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line), to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client). And remove any deltachat filters that are only processed later (not first in list).
+- [ ] Determine "Email-chat server filter rules"
+  With AltMarkMove, flag chat messages as "seen" or "read". (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
+  * Header `Chat-Version` exists and value is not `false` => add "seen" flag
+  * Header `References` containing "mr.thread" (classic MUAs answering chats) => add "seen" flag
+
+- [ ] If SIEVE is available
+  * Ensure the current "Email-chat server filter rules" block is inserted at the beginning of the active filter on the IMAP server (if necessary, move block to beginning). The filters direct "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line), to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client). And remove any deltachat filters that are only processed later (not first in list).
+
+  * Otherwise, inform the user/admin, to manually configure the following 
 
 - [ ] If the OS is not in data saving mode, scan (not ignored) folders for changes (new email header data) ONCE, to update the list of approved email receivers ("known contacts").
 
@@ -120,11 +128,7 @@ The first two option enable MsgSCAN. For further configuration consequences see 
 
 - [x] set up push/pull for the INBOX (watching a single INBOX folder is supported by most servers, is most efficient and still allows multiple clients to properly track current message states)
 
-- [ ] If server supports IMAP-SIEVE, automatically create or prepended the "Email-chat server filter rules" to an active filter file.
 
-- [ ] Otherwise, request from the user/admin to set up the following "Email-chat server filter rules" to flag all chat messages as "seen" or "read". (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
-  * Header `Chat-Version` exists and value is not `false` => add "seen" flag
-  * Header `References` containing "mr.thread" (classic MUAs answering chats) => add "seen" flag
 
 - [x] Move messages **shown to the user** into the chat folder (Allows manual MUA replies to chat messages in INBOX until displayed with an Email-chat client.),...
 
