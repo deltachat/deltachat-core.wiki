@@ -140,9 +140,9 @@ The first two option enable MsgSCAN. For further configuration consequences see 
   - [ ] Clients then have to wait a second and check whether a deleted chat message in INBOX has reappeared (as a shown message) in the chat folder.
   - [ ] If supported, also add push/pull for the chat folder? (Allows directly detecting messages moved (shown) elsewhere?)
 
-- [ ] First upload sent chat messages into INBOX (with the "seen" flag preset or set by filters?) and only move them into the chat folder after a short timeout, to let other chat clients pick it up.
+- [ ] With AltMarkMove, put sent chat messages into INBOX with the "seen" flag set (possibly first upload to chat folder, change flag and move into INBOX), to let other chat clients pick it up. And only move sent messages into the chat folder (again) after a 15 seconds timeout, or messages sent more than 30 seconds ago are found.
 
-- [ ] When always ignoring the "seen" flag, change option 5) from https://github.com/deltachat/deltachat-core/wiki/Use-Cases into a "shared account" option, which lets Email-chat clients consider messages that were read by others chat clients as still new (to the local user).
+- [ ] With AltMarkMove, when always ignoring the "seen" flag, change option 5) from https://github.com/deltachat/deltachat-core/wiki/Use-Cases into a "shared account" option, which lets Email-chat clients consider messages that were read by others chat clients as still new (to the local user).
 
 
 
