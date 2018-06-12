@@ -38,6 +38,22 @@ Make use of the server features when available, otherwise fall back to a behavio
 
 If no server based filtering can be configured (automatically, by an admin, or the user), incoming chat messages may trigger disturbing notifications in classic email clients. (And requires to configure the email clients to ignore chat messages.)
 
+
+
+## Principles
+
+With the alternative marking+moving (AltMarkMove) scheme,
+  * Unread chat messages get marked as read to avoid notifications in email clients. They remain in the INBOX, together with regular emails, to enable push notifications in chat clients.
+  * Chat clients present all these messages as new.
+  * Chat messages that have been shown to the user are moved into the chat folder.
+
+Otherwise we have the following, more email compliant semantics:
+
+  * If a message is in the DC Folder it means the message was identified as chat message.
+  * Chat messages which are marked SEEN are have been shown to user with any MUA (including DC).
+
+
+
 ## Implementation Design
 
 ### setup (first start after installation)
