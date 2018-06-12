@@ -73,7 +73,6 @@ The first two option enable MsgSCAN. For further configuration consequences see 
 - [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning support topics, or in server specific spam folders etc.), to allow preventing that contained addresses are added to the approved (chat) contacts.
 
 
-
 ### (re-)inits (at startup if network is available & on [Connection state changes](https://stackoverflow.com/questions/6169059/android-event-for-internet-connectivity-state-change))
 
 - [ ] Determine the server's capabilities to enable any corresponding deltachat support (PUSH, 2xPUSH, SIEVE)
