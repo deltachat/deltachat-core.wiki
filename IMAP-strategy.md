@@ -45,7 +45,7 @@ If no server based filtering can be configured (automatically, by an admin or th
 
 - [x] If the folder `DeltaChat` does not exist, neither in the root nor under `INBOX<separator>`, try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
-- [x] Allow the user to chose the desired Email-Chat permission mode. (May just be link "Select Email-Chat permission mode":)
+- [ ] Allow the user to chose the desired Email-Chat permission mode. (May just be link "Select Email-Chat permission mode":)
 
 ```
 Email-Chat Permission Mode
