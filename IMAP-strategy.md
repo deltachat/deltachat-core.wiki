@@ -80,8 +80,8 @@ Message Storage Authority
 * Server -- Deletions on server affect all clients,
             allows replication on multiple clients. (Default)
 
-* Local -- Deletions on the server do not affect this client,
-           allows a longer local history.
+* Local  -- Deletions on the server do not affect this client,
+            allows a longer local history.
 
 ```
 
