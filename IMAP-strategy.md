@@ -154,7 +154,7 @@ Message Storage Authority
 
 ### polling and scanning for newly approved email receivers
 
-- [ ] (Even if all chat messages get properly delivered right into a watched folder, it is needed to check other folder to find newly approved email receivers.) Upon foregrounding the app, if MsgSCAN is true and not yet done today, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders?)
+- [ ] (Even if all chat messages get properly delivered right into a watched folder, it is needed to check other folders to find newly approved email receivers.) Upon foregrounding the app, if MsgSCAN is true and not yet done today, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders?)
 
 
 
