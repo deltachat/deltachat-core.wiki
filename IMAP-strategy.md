@@ -77,9 +77,11 @@ The first two options enable MsgSCAN. For further configuration consequences see
 ```
 Message Storage Authority
 
-* Server (Default. Deletions on server affect all clients, allows replication on multiple clients)
+* Server -- Deletions on server affect all clients,
+            allows replication on multiple clients. (Default)
 
-* Local (Deletions on server do not affect this client, allows a longer local history)
+* Local -- Deletions on the server do not affect this client,
+           allows a longer local history.
 
 ```
 
