@@ -11,15 +11,15 @@ Current default usage: The user needs to follow the "contact requests" (Unapprov
 **independent configuration options**
 - [ ] 1) Show "(...) Unapproved Emails" (formerly contact requests) with the number of unseen messages somewhere in the chat list (instead of in the menu).
 
-  (See mockup, where it is still called "Unnaproved Texts". While shown in the chat list it could be removed from the menu. Placing it in the header could take less space.)
+  (See mock-up: Here it is still called "Unnaproved Texts". While shown in the chat list it could be removed from the menu. Placing it in the header could take less space.)
 
   ![](https://user-images.githubusercontent.com/2182535/37291507-12c75da4-260f-11e8-8fb0-493c747fe2c2.png)
 
-  Required to notice contact attempts from not yet known senders. Default: show (for example, below the chat list scroll box (like a footer), or in the header. Notification sound disabled by default.) https://github.com/deltachat/deltachat-core/issues/48#issuecomment-372341852
+  Required to notice contact attempts from not yet known senders. Default: show (for example, below the chat list scroll box (like a footer), or in the header. Notification sound disabled by default.) https://github.com/deltachat/deltachat-core/issues/48#issuecomment-372341852Show "(...) Unapproved Emails"~~ consolidated into counterpart of option to 2.0 
 
   (2) Chats with unknown contacts:
 - [ ] 2.0) Prompt/open tentative chat for **all** messages. Default: off
-- [ ] 2.1) Prompt/open tentative chat for **all email-chat compliant messages**. A convenience vs. noise option, allows to have chats without having to always look through the Unapproved Emails for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used by spammers)
+- [ ] 2.1) Prompt/open tentative chat for **email-chat compliant messages**. A convenience vs. noise option, allows to have chats without having to always look through the Unapproved Emails for new contact requests. Default: off (if on, one can only rely on a spam filter to prevent annoyances, once the email chat standard is commonly used by spammers)
 - [ ] ~~3) consolidated into a general feature below that does not needing any configuration option~~
 - [ ] 4) have a max. chat message length configuration option (not counting attachments, default to 1000 chars?). Use MR_MAX_GET_TEXT_LEN for this as well? Then, do not open chats for longer messages and iconize longer (email) messages in ongoing (existing) chats. Also use this to auto-move any shorter email messages from chat contacts to the chats folder, to avoid flooding the inbox with NON-`In-reply-to` chat messages (new MUA initiated messages).
   (=> In conjuction with the general feature below, this allows to properly delegate longer messages to be handled only with other MUAs, (if not from a whitelisted contact). I.e. don't prompt/open tentative chat, leave message in INBOX with unseen status and `Chat-Version: false`, and iconize message in existing chats. (This also requires adjusting SIEVE filter accordingly.) In already existing chats, only show an envelope icon, clickable to display the received email. Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance.)
