@@ -79,10 +79,17 @@ The first two option enable MsgSCAN. For further configuration consequences see 
 
 - [ ] If 2xPUSH is false, enable AltMarkMove
 
-- [ ] Determine "Email-chat server filter rules"
-  With AltMarkMove, flag chat messages as "seen" or "read". (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
-  * Header `Chat-Version` exists and value is not `false` => add "seen" flag
-  * Header `References` containing "mr.thread" (classic MUAs answering chats) => add "seen" flag
+- [ ] Determine "Email-chat server filter rules".
+  Filter based on
+  * Header `Chat-Version` exists and value is not `false`
+  * Header `References` containing "mr.thread" (classic MUAs answering chats)
+  * According to 4) from https://github.com/deltachat/deltachat-core/wiki/Use-Cases#missing-options:
+
+    Body `length < x characters`
+
+  With AltMarkMove, set filter actions to flag chat messages as "seen" (read/presented). (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
+  Otherwise, let the server filters move (deliver) chat messages directly into the chat folder.
+
 
 - [ ] If SIEVE is available
   * Ensure the current "Email-chat server filter rules" block is inserted at the beginning of the active filter on the IMAP server (if necessary, move block to beginning). The filters direct "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line), to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client). And remove any deltachat filters that are only processed later (not first in list).
