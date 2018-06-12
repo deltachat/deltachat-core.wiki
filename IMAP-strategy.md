@@ -77,7 +77,7 @@ The first two option enable MsgSCAN. For further configuration consequences see 
 
 - [ ] Determine the server's capabilities to enable any corresponding deltachat support (PUSH, 2xPUSH, SIEVE)
 
-- [ ] If 2xPUSH is false, enable AltMarkMove
+- [ ] **ToDo first** If 2xPUSH is false, set AltMarkMove to true.
 
 - [ ] Determine "Email-chat server filter rules".
   Filter based on
@@ -143,8 +143,8 @@ The first two option enable MsgSCAN. For further configuration consequences see 
 
 - [ ] option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
 
-- [ ] **ToDo first:** With AltMarkMove, Email-chat clients have to consider all chat messages in INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder. (Allows for working notifications for new chat messages (without disturbing email clients) by confiuring server filters.)
-  - [ ] Clients then have to wait a second and check whether a deleted chat message in INBOX has reappeared (as a shown message) in the chat folder.
+- [ ] **ToDo first:** With AltMarkMove, Email-chat clients have to consider all chat messages in INBOX as unread/not shown yet (i.e. notify even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder. (Allows for notifications to work for new chat messages without disturbing email clients by configuring server filters.)
+  - [ ] When clients see identified chat messages get deleted from INBOX, they then assume the message has been shown (or wait a second and check whether a deleted chat message in INBOX has reappeared in the chat folder).
   - [ ] If supported, also add push/pull for the chat folder? (Allows directly detecting messages moved (shown) elsewhere?)
 
 - [ ] With AltMarkMove, put sent chat messages into INBOX with the "seen" flag set (possibly first upload to chat folder, change flag and move into INBOX), to let other chat clients pick it up. And only move sent messages into the chat folder (again) after a 15 seconds timeout, or messages sent more than 30 seconds ago are found.
