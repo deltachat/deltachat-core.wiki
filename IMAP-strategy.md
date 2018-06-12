@@ -28,11 +28,10 @@ Make use of the server features when available, otherwise fall back to a behavio
 
 * DC and other MUAs on the same account should work nicely together.
 
-    (Requires 2xPUSH, to avoid falling back to the alternative marking+moving (AltMarkMove) scheme.)
+    (Requires 2xPUSH.)
 
 * DC messages should not cause a notification in other MUAs like K9, Thunderbird etc.
 
-    (Requires SRV_FILTER.)
 
 
 ## Limitations
