@@ -40,34 +40,39 @@ complete the set of some contact specific message handling rules (checkboxes bel
 
 ### Example use-Cases and their configurations
 
-**handle all messages, chat and email** with deltachat (full MUA mode)
-* enable 1) "browse-able Unapproved Emails"
-* enable 2.0) "open chat for **all** messages"
 
 
-**handle only chats** (account shared with parallel classic email clients (MUAs) WITHOUT disturbing each other)
+**handle only chats** (Default, account can be shared with parallel classic email clients (MUAs) WITHOUT disturbing each other.)
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
-* optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has a complete, limited list of chats, and is not looking for new chat requests anymore, since all emails are handled in the MUA)
-* optionally enable 2.1) "consider all email chat compliant messages", to not have to look for new chat requests in the Unapproved Emails (on low-spam email accounts)
-* optionally reduce 4) max. chat message length, to delegate more to the MUA
+* optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has its complete, limited list of chats partners, and has no need to look for new chat requests anymore. (Since all emails are handled in the MUA.)
+* optionally enable 2.1) "consider all email chat compliant messages", to not have to manually browse for new chat requests in the Unapproved Emails (feasible with low-spam email accounts).
+* Optionally enable strict whitelisting by:
+  * Reducing 4) max. chat message length to zero, to really only chat with whitelisted contacts.
+  * Disabling scanning of messages on IMAP server for newly approved email receivers.
 
 
 
+**handle all messages, chat and email ** with deltachat (full MUA mode)
+* Optionally
+  * disable 1) "browse-able Unapproved Emails"
+  * enable 2.0) "open chat for **all** messages". Also allows for a sender specific blacklisting rules.
+* disable 4) max. chat message length
 
-**sender specific chat/email handling**  (prompt user and save rules to determine thread handling)
-* Optionally enable whitelisting by configuring 4) with a max. chat message length of zero, to only chat with whitelisted contacts.
-* With the default blacklisting, optionally enable 2.0) "open chat for **all** messages" to get prompted for a blacklisting rule for every sender.
+
+
+**sender specific chat/email rules**  (User selects the rule on reception/moving/deleting of a message and these rules are saved to determine further thread handling.)
+
 - [x] sender specific rules to never open a chat (black-outs, overrides general settings),
 - [ ] sender specific rules to always open a chat (white-ins, overrides general settings)
 - [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
-* prossibly disable 1) "show (...) Unapproved Emails" (if opening a chat for all not-blacklisted senders, or once the Unapproved Emails may not be needed anymore to whitelist more contact)
 
 
-**specific messages**
+
+**message specific rules**
 - [ ] always prompt/open chat if a **known sender** wrote a email chat standard compliant message (overriding  sender specific "never **assume** a chat for new emails" when sender is **known** to use a chat messenger)
 - [ ] prompt/open chat if a known sender used a subject beginning with "Chat: " (case insensitive) (override for sender specific "never assume a chat")
 - [ ] Allow *known contacts* to send a message beginning with an "ALERT" or "ALARM" subject (case insensitive) to  override general muting (but not the per contact and whole system muting?). To allow paging for really important messages but being able to block.
-- [ ] Allow the sender to suppress paging the receiver when sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:", "Whisper:", "Silent E-Note:" ?
+- [ ] Allow the sender to suppress paging the receiver for sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:", "Whisper:", "Silent E-Note:" ?
   
 ----
 Usage Variants
