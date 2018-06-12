@@ -23,7 +23,9 @@ Current default usage: The user needs to follow the "contact requests" (Unapprov
 - [ ] ~~3) consolidated into a general feature below that does not needing any configuration option~~
 - [ ] 4) have a max. chat message length configuration option (not counting attachments, default to 1000 chars?). Use MR_MAX_GET_TEXT_LEN for this as well? Then, do not open new chats for longer messages and iconize longer (email) messages within existing chats. Also use this size limit to auto-move all shorter email messages from chat contacts into the chats folder, to avoid flooding the inbox with NON-`In-reply-to` chat messages (MUA initiated messages).
   (=> In conjuction with the general feature below, this allows to properly delegate longer messages to be handled only with other MUAs, (if not from a whitelisted contact). I.e. don't prompt/open tentative chat, leave message in INBOX with unseen status and `Chat-Version: false`, and iconize message in existing chats. (This also requires adjusting SIEVE filter accordingly.) In already existing chats, only show an envelope icon, clickable to display the received email. Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance.)
-- [ ] 5) Single-user multi-device usage: Notify **only about unread new** messages (ignore new messages already read elsewhere). Default: off (Avoids unreliable notifications for users that still have some parallel POP client configured.)
+- [ ] 5) ~~Single-user multi-device~~ Account read by multiple users:  Still notify and show as new, if message was already seen elsewhere (not just new AND unread messages). Default: true (Avoids unreliable notifications for users that still have some parallel POP client configured.)
+
+- [ ] With AltMarkMove (when always ignoring the "seen" flag in INBOX), change option 5) from https://github.com/deltachat/deltachat-core/wiki/Use-Cases into a "shared account" option, which lets Email-chat clients consider messages that were read by others chat clients as still new (to the local user).
 
 **general features**
 - [ ] (formerly option 3): Instead of the serial prompting of the user (without providing any overview about the pending chat attempts), open "tentative chats" in the browse-able chat list. The tentative chats, defined by their not-yet-answered state, have an "X" button to easily dismiss those chats from the chat list and move the contained message(s) back into the "Unapproved Emails". And also have an "X" button somewhere within the not-yet-answered chat, for quick dismissing of the chat after reading the full message. **On dis-mission**, ask about an always-deny rule/this-is-spam (see below). Correspondingly, **on first answering** a tentative chat, as well as on answering a message from the "Unapproved Emails", ask the user about adding an allow-rule for the contact (and also adjust SIEVE filter accordingly.)
@@ -77,9 +79,9 @@ complete the set of some contact specific message handling rules (checkboxes bel
 ----
 Usage Variants
 
-**multi-device usage** (message status gets changed to "read" by other device)
-* enable 5) "notify only about **unread new** messages" (ignore if newly seen but already read elsewhere)
+**multi-device usage** (The message status "seen" on one device should spread to all other devices.)
+* disable 5) "Account read by multiple users" Still notify and show as new, if message was already seen elsewhere)
 
-Keep it disabled (default) when account is shared with other users, or POP clients, that that may change status to read, to avoid not getting notified if another email client already set the status to "read".
+  Keep this enabled (default) when account is shared with other users, or POP clients, that that may change status to read, to get notified even if another email client already set the status to "seen".
 
 
