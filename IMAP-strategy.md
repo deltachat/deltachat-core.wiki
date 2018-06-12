@@ -68,19 +68,32 @@ and to whom you've seen those sending to).
    * Instead, allow **ALL** incoming emails to open new chats.
      (Blacklisting, may get noisy, you can only block individual contacts.)
 ```
-The first two option enable MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
+The first two options enable MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
 
 - [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning support topics, or in server specific spam folders etc.), to allow preventing that contained addresses are added to the approved (chat) contacts.
 
+- [ ] Allow the user to select the message storage authority: (May just be link to the "Message Storage Authority" modal.
+
+```
+Message Storage Authority
+
+* Server (Default. Deletions on server affect all clients, allows replication on multiple clients)
+
+* Local (Deletions on server do not affect this client, allows a longer local history)
+
+```
 
 ### (re-)inits (at startup if network is available & on [Connection state changes](https://stackoverflow.com/questions/6169059/android-event-for-internet-connectivity-state-change))
 
-- [ ] Determine the server's capabilities to enable any corresponding deltachat support (PUSH, 2xPUSH, SIEVE)
+- [ ] Determine the server's capabilities to enable any corresponding deltachat support:
+  * PUSH (disabled/false/true)
+  * 2xPUSH (disabled,false,IDLE,NOTIFY)
+  * SIEVE (disabled/false/true)
 
-- [ ] **ToDo first** If 2xPUSH is false, set AltMarkMove to true.
+- [ ] **ToDo first** (for quickly working notifications): If 2xPUSH is not supported, set AltMarkMove to true.
 
 - [ ] Determine "Email-chat server filter rules".
-  Filter based on
+  Have filter statements looking for:
   * Header `Chat-Version` exists and value is not `false`
   * Header `References` containing "mr.thread" (classic MUAs answering chats)
   * According to 4) from https://github.com/deltachat/deltachat-core/wiki/Use-Cases#missing-options:
@@ -88,6 +101,7 @@ The first two option enable MsgSCAN. For further configuration consequences see 
     Body `length < x characters`
 
   With AltMarkMove, set filter actions to flag chat messages as "seen" (read/presented). (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
+
   Otherwise, let the server filters move (deliver) chat messages directly into the chat folder.
 
 
@@ -103,11 +117,31 @@ The first two option enable MsgSCAN. For further configuration consequences see 
 
 ### push subscriptions
 
-- [ ] If DC's SIEVE filter is active, watch the chats folder...
+- [ ] If 2xPUSH is not false or disabled, watch both the INBOX and the DeltaChat folder using the determined method.
 
-- [ ] ...otherwise (DC's SIEVE filter is not active), fall back to...
+- [x] Otherwise, and if PUSH is true, watch only the INBOX (watching a single INBOX folder is supported by most servers, is most efficient, and still allows multiple clients to properly track current message states with AltMarkMove)
 
-- [x] ...watch the INBOX folder and let DC itself move the found chat messages into the chat folder, to at least move them away, even if double notifications in non-chat clients can not be avoided with this.
+
+
+### Message Handling
+
+- [ ] Have a way to exempt the chat message detection when the header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder again, after using the...
+
+- [ ] ...option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
+
+- [ ] If new chat message is detected in INBOX: If AltMarkMove is true, mark chat messages as "seen", ... 
+
+  - [ ] ... else (AltMarkMove is NOT true), move the chat message into the chat folder. (Both actions are done as soon as possible, just in case that there are no server filters available, to minimize the issue that other MUAs notify upon finding the message in the INBOX.)
+
+- [ ] **ToDo first** (for quickly working notifications): With AltMarkMove, consider *all chat messages in INBOX** as unread/not shown yet (i.e. notify and display as new, even if the "seen" flag is set), and consider only those messages as read that have already been moved into the chats folder. (Allows for notifications to work for new chat messages without disturbing email clients by configuring server filters.)
+  - [ ] When chat clients see chat messages get deleted from INBOX, they may assume the message has been shown
+  - [ ] To also allow for cross client deletions (with server storage authority), wait a second and check whether a deleted chat message in INBOX has reappeared in the chat folder, or has been deleted for good.
+
+- [x] Notify the user about the new message.
+
+- [x]? If a new message is shown to the user, set the "seen" flag (in case it hasn't yet) and move the message into the chat folder (in case it hasn't yet). Messages might also be manually copied to INBOX, or server filters may not be available.
+
+- [ ] When sending messages AND AltMarkMove is true, upload sent chat messages into INBOX with the "seen" flag set. (It maybe needed to first upload to chat folder, set flag, and move into INBOX, to avoid the flag to be ever unset?) This enables other chat clients to pick it up quickly through the push mechanism. Then move sent messages into the chat folder (again) after a 15 seconds timeout, or if a sent chat message with a timestamp more than 30 seconds ago is found (garbage collection).
 
 
 
@@ -117,41 +151,8 @@ The first two option enable MsgSCAN. For further configuration consequences see 
 
 - [ ] ...Else (most chat messages get delivered right into the chat folder), repeat scanning the INBOX only after **adequately long periods** (6h?, once a day?), to move chat messages that can not be catched by SIEVE rules and update the known contacts from any ongoing email communication. And only if there are also non-DC SIEVE filter rules present after DC's filter rules, and there are not-ignored folders that could hold new emails, also scan these possibly multi-GB of message folders (once a day ?). (Or better create watches for all not-ignored folders? IMAP-notify?)  (Scan folders only if not in data saving mode?)
 
-### on message reception
-
-- [x] Move chat messages into chat folder in case SIEVE filter is not active.
-
-- [ ] Move replies to chat messages into chat folder based on the `in-reply-to` header. (These might not be detectable by the generic subject field based SIEVE filter). See [Subject prefix spec](https://github.com/deltachat/deltachat-core/issues/136), and [MUA message browsing compatibility (Always send mails BCC)](https://github.com/deltachat/deltachat-core/issues/14#issuecomment-379487466)
-
 
 ### termination (network disconnection events)
-- [ ] If the network is lost or turned off, close any stalled network connection and stop all re-connection and scanning attempts.
-
-
----
-
-## Message Handling
-(originated from discussion following https://github.com/deltachat/deltachat-core/issues/117)
-
-- [x] set up push/pull for the INBOX (watching a single INBOX folder is supported by most servers, is most efficient and still allows multiple clients to properly track current message states)
-
-
-
-- [x] Move messages **shown to the user** into the chat folder (Allows manual MUA replies to chat messages in INBOX until displayed with an Email-chat client.),...
-
-- [ ] except, if header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder again, after using the
-
-- [ ] option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
-
-- [ ] **ToDo first:** With AltMarkMove, Email-chat clients have to consider all chat messages in INBOX as unread/not shown yet (i.e. notify even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder. (Allows for notifications to work for new chat messages without disturbing email clients by configuring server filters.)
-  - [ ] When clients see identified chat messages get deleted from INBOX, they then assume the message has been shown (or wait a second and check whether a deleted chat message in INBOX has reappeared in the chat folder).
-  - [ ] If supported, also add push/pull for the chat folder? (Allows directly detecting messages moved (shown) elsewhere?)
-
-- [ ] With AltMarkMove, put sent chat messages into INBOX with the "seen" flag set (possibly first upload to chat folder, change flag and move into INBOX), to let other chat clients pick it up. And only move sent messages into the chat folder (again) after a 15 seconds timeout, or messages sent more than 30 seconds ago are found.
-
-- [ ] With AltMarkMove, when always ignoring the "seen" flag, change option 5) from https://github.com/deltachat/deltachat-core/wiki/Use-Cases into a "shared account" option, which lets Email-chat clients consider messages that were read by others chat clients as still new (to the local user).
-
-
-
+- [ ] If the network is lost or turned off, close any stalled network connection and stop all re-connection and scanning attempts, to save battery
 
 
