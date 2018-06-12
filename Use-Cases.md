@@ -46,17 +46,17 @@ complete the set of some contact specific message handling rules (checkboxes bel
 - [ ] requires a SIEVE filter set up on the IMAP server, to avoid double notifications and flooding MUAs with chat messages. https://github.com/deltachat/deltachat-core/issues/60
 * optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has its complete, limited list of chats partners, and has no need to look for new chat requests anymore. (Since all emails are handled in the MUA.)
 * optionally enable 2.1) "consider all email chat compliant messages", to not have to manually browse for new chat requests in the Unapproved Emails (feasible with low-spam email accounts).
-* Optionally enable strict whitelisting by:
-  * Reducing 4) max. chat message length to zero, to really only chat with whitelisted contacts.
-  * Disabling scanning of messages on IMAP server for newly approved email receivers.
+* Optionally enable strict whitelisting:
+  * Reduce 4) max. chat message length to zero, to really only chat with whitelisted contacts.
+  * Disable 2.1) Prompt/open tentative chat for **email-chat compliant messages**.
+  * Disable the scanning of messages on IMAP server for newly approved email receivers.
 
 
 
 **handle all messages, chat and email** with deltachat (full MUA mode)
-* Optionally
-  * disable 1) "browse-able Unapproved Emails"
-  * enable 2.0) "open chat for **all** messages". Also allows for a sender specific blacklisting rules.
-* disable 4) max. chat message length
+* Enable 2.0) "open chat for **all** messages". Also allows for a sender specific blacklisting rules.
+* Disable 1) "browse-able Unapproved Emails"
+* Disable 4) max. chat message length
 
 
 
