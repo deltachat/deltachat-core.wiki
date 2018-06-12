@@ -59,13 +59,13 @@ and to whom you've seen those sending to).
 
 (Link: List of scanned and ignored folders)
 
-   * No, do not go through the email headers on the server.
+   * Disable going through the email headers on the server.
      (Whitelisting, strictly manual additions of chat partners.)
 
    * Continuously check for newly approved contacts. (Default)
      (Your email usage automatically approves contacts.)
 
-   * Instead, allow **ALL** incoming emails to open new chats.
+   * Disable and allow **ALL** incoming emails to open new chats.
      (Blacklisting, may get noisy, you can only block individual contacts.)
 ```
 The first two options enable MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
@@ -93,7 +93,7 @@ Message Storage Authority
 - [ ] **ToDo first** (for quickly working notifications): If 2xPUSH is not supported, set AltMarkMove to true.
 
 - [ ] Determine "Email-chat server filter rules".
-  Have filter statements looking for:
+  Formulate chat filter conditions for:
   * Header `Chat-Version` exists and value is not `false`
   * Header `References` containing "mr.thread" (classic MUAs answering chats)
   * According to 4) from https://github.com/deltachat/deltachat-core/wiki/Use-Cases#missing-options:
@@ -104,15 +104,18 @@ Message Storage Authority
 
   Otherwise, let the server filters move (deliver) chat messages directly into the chat folder.
 
+  Let all chat message rules stop further processing.
+
 
 - [ ] If SIEVE is available
   * Ensure the current "Email-chat server filter rules" block is inserted at the beginning of the active filter on the IMAP server (if necessary, move block to beginning). The filters direct "Chat: " (and "Re: Chat: "?) messages directly into the chat folder (even when no chat client is on-line), to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts (and to avoid users getting notified twice, not only by delta chat but also by the email client). And remove any deltachat filters that are only processed later (not first in list).
 
-  * Otherwise, inform the user/admin, to manually configure the "Email-chat server filter rules".
+  * Otherwise (no SIEVE), if not done before, inform the user/admin, to manually configure the "Email-chat server filter rules" as the first filters to process.
 
 - [ ] If MsgSCAN is true and the OS is not in data saving mode, scan (not ignored) folders for changes (new email header data) ONCE, to update the list of approved email receivers ("known contacts").
 
 - [ ] re-init push subscriptions:
+
 
 
 ### push subscriptions
@@ -145,11 +148,10 @@ Message Storage Authority
 
 
 
-### polling/scanning
+### polling and scanning for newly approved email receivers
 
-- [ ] If the DC's SIEVE filter is active, and not first in the list of filters to be processed (chat messages might get delivered into other folders) and (if there are other not-ignored folders), notify the user "about the false filter order, that some chat messages might get moved elsewhere, DC needs to do polling, and not notice messages instantly", and fall back to **short periodical scanning** (5..30 min?) to get all chat messages and to update the known contacts from the email communication (Or better create watches for all not-ignored folders? IMAP-notify?) ...
+- [ ] (Even if all chat messages get properly delivered right into a watched folder, it is needed to check other folder to find newly approved email receivers.) Upon foregrounding the app, if MsgSCAN is true and not yet done today, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders?)
 
-- [ ] ...Else (most chat messages get delivered right into the chat folder), repeat scanning the INBOX only after **adequately long periods** (6h?, once a day?), to move chat messages that can not be catched by SIEVE rules and update the known contacts from any ongoing email communication. And only if there are also non-DC SIEVE filter rules present after DC's filter rules, and there are not-ignored folders that could hold new emails, also scan these possibly multi-GB of message folders (once a day ?). (Or better create watches for all not-ignored folders? IMAP-notify?)  (Scan folders only if not in data saving mode?)
 
 
 ### termination (network disconnection events)
