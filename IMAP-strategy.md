@@ -143,7 +143,7 @@ The first two option enable MsgSCAN. For further configuration consequences see 
 
 - [ ] option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
 
-- [ ] **ToDo first:** If AltMarkMove, Email-chat clients have to consider all chat messages in INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder. (Allows for working notifications for new chat messages (without disturbing email clients) by confiuring server filters.)
+- [ ] **ToDo first:** With AltMarkMove, Email-chat clients have to consider all chat messages in INBOX as unread/not shown yet (even if the read or seen flag is set), and consider only those messages as read that have been moved into the chats folder. (Allows for working notifications for new chat messages (without disturbing email clients) by confiuring server filters.)
   - [ ] Clients then have to wait a second and check whether a deleted chat message in INBOX has reappeared (as a shown message) in the chat folder.
   - [ ] If supported, also add push/pull for the chat folder? (Allows directly detecting messages moved (shown) elsewhere?)
 
