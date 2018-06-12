@@ -64,7 +64,7 @@ complete the set of some contact specific message handling rules (checkboxes bel
 
 - [x] sender specific rules to never open a chat (black-outs, overrides general settings),
 - [ ] sender specific rules to always open a chat (white-ins, overrides general settings)
-- [ ] custom-imap-folder-ignore-list (e.g. to ignore forwarded messages, support topics, etc.)
+
 
 
 
