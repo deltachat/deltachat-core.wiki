@@ -92,7 +92,7 @@ Message Storage Authority
   * 2xPUSH (disabled,false,IDLE,NOTIFY)
   * SIEVE (disabled/false/true)
 
-- [ ] **ToDo first** (for quickly working notifications): If 2xPUSH is not supported, set AltMarkMove to true.
+- [ ] **ToDo first** (to quickly allow a separate-notify solution with server filters): If 2xPUSH is not supported, set AltMarkMove to true.
 
 - [ ] Determine "Email-chat server filter rules".
   Formulate chat filter conditions for:
@@ -124,7 +124,9 @@ Message Storage Authority
 
 - [ ] If 2xPUSH is not false or disabled, watch both the INBOX and the DeltaChat folder using the determined method.
 
-- [x] Otherwise, and if PUSH is true, watch only the INBOX (watching a single INBOX folder is supported by most servers, is most efficient, and still allows multiple clients to properly track current message states with AltMarkMove)
+- [ ] Otherwise, and if PUSH is true,...
+
+  - [x] ...watch only the INBOX (Watching a single INBOX folder is supported by most servers, is most efficient, and still allows multiple clients to properly track current message states by using AltMarkMove)
 
 
 
@@ -134,11 +136,11 @@ Message Storage Authority
 
 - [ ] ...option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
 
-- [ ] If new chat message is detected in INBOX: If AltMarkMove is true, mark chat messages as "seen", ... 
+- [ ] If new chat message is detected in INBOX: If AltMarkMove is true, immediately mark chat messages as "seen", ... 
 
-  - [ ] ... else (AltMarkMove is NOT true), move the chat message into the chat folder. (Both actions are done as soon as possible, just in case that there are no server filters available, to minimize the issue that other MUAs notify upon finding the message in the INBOX.)
+  - [ ] ... else (AltMarkMove is NOT true), immediately move the chat message into the chat folder. (Both actions are done as soon as possible, just in case that there are no server filters available, to minimize the issue that other MUAs notify upon finding the message in the INBOX.)
 
-- [ ] **ToDo first** (for quickly working notifications): With AltMarkMove, consider *all chat messages in INBOX** as unread/not shown yet (i.e. notify and display as new, even if the "seen" flag is set), and consider only those messages as read that have already been moved into the chats folder. (Allows for notifications to work for new chat messages without disturbing email clients by configuring server filters.)
+- [ ] **ToDo first** (to quickly allow a separate-notify solution with server filters): With AltMarkMove, consider *all chat messages in INBOX** as unread/not shown yet (i.e. notify and display as new, even if the "seen" flag is set), and consider only those messages as read that have already been moved into the chats folder. (Allows for notifications to work for new chat messages without disturbing email clients by configuring server filters.)
   - [ ] When chat clients see chat messages get deleted from INBOX, they may assume the message has been shown
   - [ ] To also allow for cross client deletions (with server storage authority), wait a second and check whether a deleted chat message in INBOX has reappeared in the chat folder, or has been deleted for good.
 
