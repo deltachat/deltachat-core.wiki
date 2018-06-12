@@ -41,7 +41,7 @@ If no server based filtering can be configured (automatically, by an admin or th
 
 ## Implementation Design
 
-### setup (first start of new release)
+### setup (first start after installation)
 
 - [x] If the folder `DeltaChat` does not exist, neither in the root nor under `INBOX<separator>`, try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
