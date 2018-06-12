@@ -60,7 +60,7 @@ Otherwise we have the following, more email compliant semantics:
 
 - [x] If the folder `DeltaChat` does not exist, neither in the root nor under `INBOX<separator>`, try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
-- [ ] Allow the user to select the desired Email-Chat permission mode: (May just be link to the "Select Email-Chat permission mode" modal.)
+- [ ] Allow the user to select the desired Email-Chat permission mode: (May just be a link to a "Select Email-Chat permission mode" modal.)
 
 ```
 Email-Chat Permission Mode
@@ -87,7 +87,7 @@ The first two options enable MsgSCAN. For further configuration consequences see
 
 - [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning support topics, or in server specific spam folders etc.), to allow preventing that contained addresses are added to the approved (chat) contacts.
 
-- [ ] Allow the user to select the message storage authority: (May just be link to the "Message Storage Authority" modal.
+- [ ] Allow the user to select the message storage authority: (May just be a link to a "Message Storage Authority" modal.
 
 ```
 Message Storage Authority
