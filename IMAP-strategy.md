@@ -127,7 +127,7 @@ Message Storage Authority
 - [ ] If SIEVE is available
   * Ensure the current "Email-chat server filter rules" block is inserted at the beginning of the active filter on the IMAP server (if necessary, move block to beginning). 
 
-  * Otherwise (no SIEVE), if not done before, inform the user/admin, to manually configure the "Email-chat server filter rules" as the first filters to process. The filters are required to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts and avoid that users get notified twice, not only by delta chat but also by the email client. (Also display this info and the required rules under advanced settings.)
+- [ ] Otherwise (no SIEVE), if not done before, inform the user/admin, to manually configure the "Email-chat server filter rules" as the first filters to process. The filters are required to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts and avoid that users get notified twice, not only by delta chat but also by the email client. (Also display this info and the required rules under advanced settings.)
 
 - [ ] If MsgSCAN is true and the OS is not in data saving mode, scan (not ignored) folders for changes (new email header data) ONCE, to update the list of approved email receivers ("known contacts").
 
