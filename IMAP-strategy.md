@@ -42,13 +42,12 @@ If no server based filtering can be configured (automatically, by an admin, or t
 
 ## Principles
 
-With the alternative marking+moving (AltMarkMove) scheme,
-  * Unread chat messages get marked as read to avoid notifications in email clients. They remain in the INBOX, together with regular emails, to enable push notifications in chat clients.
-  * Chat clients present all these messages as new.
-  * Chat messages that have been shown to the user are moved into the chat folder.
+The alternative marking+moving (AltMarkMove) scheme allows the communication to work with a single-folder (INBOX) push watch.
+  * All chat messages get marked as "seen" ASAP, to avoid notifications in email clients, while remaining in the INBOX, together with regular emails.
+  * Chat clients present these "seen" chat messages as new anyway.
+  * Only after chat messages have been shown to the user, are they moved into the chat folder.
 
-Otherwise we have the following, more email compliant semantics:
-
+If watching two folders is supported, regular email compliant semantics can be used:
   * If a message is in the DC Folder it means the message was identified as chat message.
   * Chat messages which are marked SEEN are have been shown to user with any MUA (including DC).
 
