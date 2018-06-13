@@ -161,7 +161,7 @@ Message Storage Authority
 
 - [x] Notify the user about the new message.
 
-- [x] ? If a new message is shown to the user, set the "seen" flag (in case it hasn't yet) and move the message into the chat folder (in case it hasn't yet). Messages might also be manually copied to INBOX, or server filters may not be available.
+- [x] ? If a new message is shown to the user, set the "seen" flag (in case it hasn't yet) and move the message into the chat folder (in case it hasn't yet). (This legacy function should also continue to pick up messages that may be manually copied to INBOX, or when server filtering failed.)
 
 - [ ] When sending messages AND AltMarkMove is true, upload sent chat messages into INBOX with the "seen" flag set. (It maybe needed to first upload to chat folder, set flag, and move into INBOX, to avoid the flag to be ever unset?) This enables other chat clients to pick it up quickly through the push mechanism. Then move sent messages into the chat folder (again) after a 15 seconds timeout, or if a sent chat message with a timestamp more than 30 seconds ago is found (garbage collection).
 
