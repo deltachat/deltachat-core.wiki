@@ -121,7 +121,7 @@ Message Storage Authority
 
   Otherwise, let the server filters move (deliver) chat messages directly into the chat folder.
 
-  Let all chat message rules stop further processing.
+  Let all chat message rules stop further processing, if they match.
 
 
 - [ ] If SIEVE is available
