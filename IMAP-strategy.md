@@ -83,7 +83,7 @@ and to whom you've seen those sending to).
    * Disable and allow **ALL** incoming emails to open new chats.
      (Blacklisting, may get noisy, you can only block individual contacts.)
 ```
-The first two options enable MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
+The second option enable MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
 
 - [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning support topics, or in server specific spam folders etc.), to allow preventing that contained addresses are added to the approved (chat) contacts. https://github.com/deltachat/deltachat-android/issues/239
 
