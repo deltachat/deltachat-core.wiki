@@ -48,8 +48,9 @@ The alternative marking+moving (AltMarkMove) scheme allows the communication to 
   * Only after chat messages have been shown to the user, are they moved into the chat folder.
 
 If watching two folders is supported, regular email compliant semantics can be used:
+  * Server filtering or the chat client moves chat messages into the chat folder ASAP, to avoid notifications in email clients.
   * If a message is in the DC Folder it means the message was identified as chat message.
-  * Chat messages which are marked SEEN are have been shown to user with any MUA (including DC).
+  * Chat messages which are marked SEEN have been shown to user with any MUA (including DC).
 
 
 
