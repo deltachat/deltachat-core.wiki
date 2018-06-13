@@ -117,7 +117,7 @@ Message Storage Authority
 
     Body `length < x characters`
 
-  With AltMarkMove, set filter actions to flag chat messages as "seen" (read/presented). (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
+  With AltMarkMove, let filter actions flag chat messages as "seen" (read/presented). (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
 
   Otherwise, let the server filters move (deliver) chat messages directly into the chat folder.
 
