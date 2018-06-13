@@ -69,7 +69,7 @@ Usually, only email messages from your approved contacts, including those in
 your address book, appear as new incoming chats. 
 
 Delta Chat can check your emails on the server to automatically determine 
-your approved email receivers (i.e. to which you've sent emails yourself, 
+your approved email contacts (i.e. to which you've sent emails yourself, 
 and to whom you've seen those sending to).
 
 (Link: List of scanned and ignored folders)
@@ -169,7 +169,7 @@ Message Storage Authority
 
 ### polling and scanning for newly approved email receivers
 
-- [ ] (Even if all chat messages get properly delivered right into a watched folder, it is needed to check other folders to find newly approved email receivers.) Upon foregrounding the app, if MsgSCAN is true and not yet done today, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders?)
+- [ ] (Even if all chat messages get properly delivered right into a watched folder, it is needed to check other folders to find newly approved email receivers.) Upon foregrounding the app, if MsgSCAN is true and not yet done today, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders, to quickly pick up approved contacts?)
 
 
 
