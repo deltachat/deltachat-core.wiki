@@ -69,8 +69,8 @@ Usually, only email messages from your email-approved contacts, and those in
 your address book, are allowed to appear as new incoming chats. 
 
 Delta Chat can check your emails on the server to automatically detect 
-your email-approved contacts (i.e. to which you've sent an email yourself before, 
-and to whom you've seen those send emails to).
+your email-approved contacts (i.e. to which you've sent an email yourself 
+before, and to whom you've seen those send emails to).
 
 (Link: List of folders to check and ignore)
 
