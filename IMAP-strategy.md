@@ -77,7 +77,7 @@ before, and to whom you've seen those send emails to).
    * Disable email-approval, no email folders on the server are checked.
      (Whitelisting -- Strictly manual addition of chat partners.)
 
-   * Continuously check email headers for new email-approved contacts.
+   * Check email folders for new email-approved contacts occasionally.
      (Default -- Your email usage automatically approves contacts.)
 
    * Allow **ALL** incoming emails to open new chats, instead of checking.
@@ -171,7 +171,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 ### polling and scanning for newly approved email receivers
 
-- [ ] (Even if all chat messages get properly delivered right into a watched folder, it is needed to check other folders to find newly approved email receivers.) Upon foregrounding the app, if MsgSCAN is true and not yet done today, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders, to quickly pick up approved contacts?)
+- [ ] (Even if all chat messages get properly delivered right into a watched folder, it is needed to check other folders to find newly email-approved contacts.) Upon foregrounding the app, if MsgSCAN is true, has not yet been done in last 6h, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and if there are changes look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders, to pick up new email-approved contacts instantly?)
 
 
 
