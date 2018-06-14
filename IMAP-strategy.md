@@ -96,8 +96,8 @@ Should Delta Chat maintain an independent local archive for chat messages?
 * Yes -- Chat messages deleted on the server remain on the local device
          until deleted separately. Allows keeping a longer local history.
 
-* No  -- Chat messages deleted on the server get also deleted on the local device,
-         Allows syncing of multiple clients. (Default)
+* No  -- Chat messages deleted on the server get also deleted on the 
+         local device. Allows syncing of multiple clients. (Default)
 ```
   (**Emails** (non-chat messages) that are deleted on the server should always also get deleted from the (...) Unapproved Emails")
 
