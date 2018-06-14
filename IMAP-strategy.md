@@ -81,7 +81,7 @@ before, and to whom you've seen those send emails to).
      (Default -- Your email usage automatically approves contacts.)
 
    * Allow **ALL** incoming emails to open new chats, instead of checking.
-     (Blacklisting -- You can only block individual contacts, may get noisy.)
+     (Blacklisting -- You may only block individual contacts, and see spam.)
 ```
 The second option enables MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
 
