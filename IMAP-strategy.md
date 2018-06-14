@@ -94,7 +94,7 @@ Local Archiving
 Should Delta Chat maintain an independent local archive for chat messages?
 
 * Yes -- Chat messages deleted on the server remain on the local device.
-         until deleted separately. Allows a longer local history.
+         until deleted separately. Allows keeping a longer local history.
 
 * No  -- Chat messages deleted on the server also get deleted on local device.
          Allows replication on multiple clients. (Default)
