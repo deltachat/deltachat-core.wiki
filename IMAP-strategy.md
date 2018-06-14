@@ -87,18 +87,19 @@ The second option enables MsgSCAN. For further configuration consequences see ht
 
 - [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning support topics, or in server specific spam folders etc.), to allow preventing that contained addresses are added to the approved (chat) contacts. https://github.com/deltachat/deltachat-android/issues/239
 
-- [ ] Allow the user to select the message storage authority: (May just be a link to a "Message Storage Authority" modal.
+- [ ] Allow the user to select whether to maintain a local chat message archive (message storage authority) (May just be a link to a "Local Archiving" modal.
 
 ```
-Message Storage Authority
+Local Archiving
+Should Delta Chat maintain an independent local archive for chat messages?
 
-* Server -- Deletions on server affect all clients,
-            allows replication on multiple clients. (Default)
+* Yes -- Chat messages deleted on the server remain on the local device.
+         until deleted separately. Allows a longer local history.
 
-* Local  -- Deletions on the server do not affect this client,
-            allows a longer local history.
-
+* No  -- Chat messages deleted on the server also get deleted on local device.
+         Allows replication on multiple clients. (Default)
 ```
+  (**Emails** (non-chat messages) that are deleted on the server should always also get deleted from the (...) Unapproved Emails")
 
 ### (re-)inits (at startup if network is available & on [Connection state changes](https://stackoverflow.com/questions/6169059/android-event-for-internet-connectivity-state-change))
 
