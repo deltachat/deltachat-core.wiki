@@ -175,11 +175,16 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
   Upon foregrounding the app, if
   * MsgSCAN == true,
-  * there actally is at least one not-ignored folder on the server (besides the hard coded ones like INBOX, Trash, Sent, Spam, etc.)
-  * it is after 4AM and no check has been done after 4AM today,
-  * and the OS is not in data saving mode,
 
-  check all not-ignored folders for changes since the last check. If there are changes, look for newly  email-approved contacts in new messages' header data.
+    check all **existing hardcoded folders** (e.g. "Sent") for changes since the last check. If there are changes, look for newly  email-approved contacts in new messages' header data.
+
+    If
+    * the OS is not in data saving mode,
+    * and it is after 4AM and no check has been done after 4AM today,
+
+      check all **other not-ignored folders** for changes since the last check. If there are changes, look for newly  email-approved contacts in new messages' header data.
+
+      The custom-folders-to-ignore string (https://github.com/deltachat/deltachat-android/issues/239) may contain "*", to disable checking of any custom (not-hardcoded like "Sent") subfolders.
 
   (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders, to pick up new email-approved contacts instantly?)
 
