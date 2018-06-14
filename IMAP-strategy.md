@@ -63,7 +63,7 @@ If watching two folders is supported, regular email compliant semantics can be u
 - [ ] Allow the user to select the desired Email-Chat permission mode: (May just be a link to a "Select Email-Chat permission mode" modal.)
 
 ```
-Email-Chat Permission Mode
+Email-Chat Approval Mode
 
 Usually, only email messages from your email-approved contacts, and those in 
 your address book, are allowed to appear as new incoming chats. 
@@ -74,13 +74,13 @@ and to whom you've seen those send emails to).
 
 (Link: List of scanned and ignored folders)
 
-   * Disable going through the email headers on the server.
+   * Disable email-approval, email folders on the server are not checked.
      (Whitelisting -- Strictly manual addition of chat partners.)
 
-   * Continuously check for new email-approved contacts.
+   * Continuously check email headers for new email-approved contacts.
      (Default -- Your email usage automatically approves contacts.)
 
-   * Disable and allow **ALL** incoming emails to open new chats.
+   * Allow **ALL** incoming emails to open new chats, instead of checking.
      (Blacklisting -- You can only block individual contacts, may get noisy.)
 ```
 The second option enables MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
