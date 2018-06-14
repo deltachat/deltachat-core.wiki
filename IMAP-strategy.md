@@ -131,7 +131,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 - [ ] Otherwise (no SIEVE), if not done before, inform the user/admin, to manually configure the "Email-chat server filter rules" as the first filters to process. The filters are required to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts and avoid that users get notified twice, not only by delta chat but also by the email client. (Also display this info and the required rules under advanced settings.)
 
-- [ ] If MsgSCAN is true and the OS is not in data saving mode, scan (not ignored) folders for changes (new email header data) ONCE, to update the list of approved email receivers ("known contacts").
+- [ ] If MsgSCAN is true and the OS is not in data saving mode, and no scan has been done before, do a full scan of all (not ignored) folders (email header data) ONCE, to generate the list of email-approved contacts (part of "known contacts"). This needs to be a full scan (i.e. set last id to zero).
 
 - [ ] re-init push subscriptions:
 
@@ -171,7 +171,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 ### polling and scanning for newly email-approved contacts
 
-- [ ] (Even if all chat messages get properly delivered right into a watched folder, it is needed to check other folders to find newly email-approved contacts.) Upon foregrounding the app, if MsgSCAN == true AND SIEVE != true, no check has been done in last 6h, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and if there are changes look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders, to pick up new email-approved contacts instantly?)
+- [ ] [Even if all email messages are delivered into the INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Deltachat may miss messages that have been moved into subfolders by other clients, e.g. during loss of connection.] Upon foregrounding the app, if MsgSCAN == true, no check has been done after 4AM today, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and if there are changes look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders, to pick up new email-approved contacts instantly?)
 
 
 
