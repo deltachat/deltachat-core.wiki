@@ -75,7 +75,7 @@ and to whom you've seen those send emails to).
 (Link: List of scanned and ignored folders)
 
    * Disable going through the email headers on the server.
-     (Whitelisting -- Strictly manual additions of chat partners.)
+     (Whitelisting -- Strictly manual addition of chat partners.)
 
    * Continuously check for newly approved contacts.
      (Default -- Your email usage automatically approves contacts.)
