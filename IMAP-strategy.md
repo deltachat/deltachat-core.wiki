@@ -66,22 +66,22 @@ If watching two folders is supported, regular email compliant semantics can be u
 Email-Chat Permission Mode
 
 Usually, only email messages from your approved contacts, including those in 
-your address book, appear as new incoming chats. 
+your address book, are allowed to appear as new incoming chats. 
 
-Delta Chat can check your emails on the server to automatically determine 
-your approved email contacts (i.e. to which you've sent emails yourself, 
-and to whom you've seen those sending to).
+Delta Chat can check your emails on the server to automatically detect your 
+approved email contacts (i.e. to which you've sent emails yourself before, 
+and to whom you've seen those send emails to).
 
 (Link: List of scanned and ignored folders)
 
    * Disable going through the email headers on the server.
-     (Whitelisting, strictly manual additions of chat partners.)
+     (Whitelisting -- Strictly manual additions of chat partners.)
 
-   * Continuously check for newly approved contacts. (Default)
-     (Your email usage automatically approves contacts.)
+   * Continuously check for newly approved contacts.
+     (Default -- Your email usage automatically approves contacts.)
 
    * Disable and allow **ALL** incoming emails to open new chats.
-     (Blacklisting, may get noisy, you can only block individual contacts.)
+     (Blacklisting -- May get noisy, you can only block individual contacts.)
 ```
 The second option enables MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
 
