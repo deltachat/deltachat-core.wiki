@@ -68,13 +68,13 @@ Email-Chat Approval Mode
 Usually, only email messages from your email-approved contacts, and those in 
 your address book, are allowed to appear as new incoming chats. 
 
-Delta Chat can check your emails on the server to automatically detect your 
-email-approved contacts (i.e. to which you've sent an email yourself before, 
+Delta Chat can check your emails on the server to automatically detect 
+your email-approved contacts (i.e. to which you've sent an email yourself before, 
 and to whom you've seen those send emails to).
 
-(Link: List of scanned and ignored folders)
+(Link: List of folders to check and ignore)
 
-   * Disable email-approval, email folders on the server are not checked.
+   * Disable email-approval, no email folders on the server are checked.
      (Whitelisting -- Strictly manual addition of chat partners.)
 
    * Continuously check email headers for new email-approved contacts.
