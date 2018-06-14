@@ -171,7 +171,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 ### polling and scanning for newly email-approved contacts
 
-- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Deltachat may miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or uploaded (i.e. folder "Sent".]
+- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or when uploaded (e.g. into folder "Sent".]
 
   Upon foregrounding the app, if
   * MsgSCAN == true,
