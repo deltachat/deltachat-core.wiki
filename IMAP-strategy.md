@@ -65,11 +65,11 @@ If watching two folders is supported, regular email compliant semantics can be u
 ```
 Email-Chat Permission Mode
 
-Usually, only email messages from your approved contacts, including those in 
+Usually, only email messages from your email-approved contacts, and those in 
 your address book, are allowed to appear as new incoming chats. 
 
 Delta Chat can check your emails on the server to automatically detect your 
-approved email contacts (i.e. to which you've sent emails yourself before, 
+email-approved contacts (i.e. to which you've sent an email yourself before, 
 and to whom you've seen those send emails to).
 
 (Link: List of scanned and ignored folders)
@@ -77,11 +77,11 @@ and to whom you've seen those send emails to).
    * Disable going through the email headers on the server.
      (Whitelisting -- Strictly manual addition of chat partners.)
 
-   * Continuously check for newly approved contacts.
+   * Continuously check for new email-approved contacts.
      (Default -- Your email usage automatically approves contacts.)
 
    * Disable and allow **ALL** incoming emails to open new chats.
-     (Blacklisting -- May get noisy, you can only block individual contacts.)
+     (Blacklisting -- You can only block individual contacts, may get noisy.)
 ```
 The second option enables MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
 
