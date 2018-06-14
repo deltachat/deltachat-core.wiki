@@ -171,7 +171,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 ### polling and scanning for newly email-approved contacts
 
-- [ ] [Even if all email messages are delivered into the INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Deltachat may miss messages that have been moved into subfolders by other clients, e.g. during loss of connection.] Upon foregrounding the app, if MsgSCAN == true, no check has been done after 4AM today, and OS is not in data saving mode, check all not-ignored folders for changes since the last check, and if there are changes look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders, to pick up new email-approved contacts instantly?)
+- [ ] [Even if all email messages are delivered into the INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Deltachat may miss messages that have been moved into subfolders by other clients, e.g. during loss of connection.] Upon foregrounding the app, if MsgSCAN == true, it is after 4AM and no check has been done after 4AM today, and the OS is not in data saving mode, check all not-ignored folders for changes since the last check, and if there are changes look for newly approved email receivers (contacts) in new messages' header data. (Or, with 2xPUSH == NOTIFY, better create watches for all not-ignored folders, to pick up new email-approved contacts instantly?)
 
 
 
