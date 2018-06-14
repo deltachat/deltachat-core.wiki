@@ -77,7 +77,7 @@ before, and to whom you've seen those send emails to).
    * Disable email-approval, no email folders on the server are checked.
      (Whitelisting -- Strictly manual addition of chat partners.)
 
-   * Check email folders for new email-approved contacts occasionally.
+   * Check email folders for new email-approved contacts.
      (Default -- Your email usage automatically approves contacts.)
 
    * Allow **ALL** incoming emails to open new chats, instead of checking.
