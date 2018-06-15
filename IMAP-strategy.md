@@ -171,18 +171,19 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 ### polling and scanning for newly email-approved contacts
 
-- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or when uploaded (e.g. into folder "Sent".]
+- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or when uploaded (e.g. into folder "Sent". It makes therefore sense to check important not-watched folders for changes regularly, and others occasionally.]
 
   Upon foregrounding the app, if
   * MsgSCAN == true,
 
-    check all **existing hardcoded folders** (e.g. "Sent") for changes since the last check. If there are changes, look for newly  email-approved contacts in new messages' header data.
+    check the limited set of **existing hardcoded folders** (e.g. "Sent") for changes since the last check. If there are changes, look for newly  email-approved contacts in new messages' header data.
 
-    If
+    Only if
     * the OS is not in data saving mode,
-    * and it is after 4AM and no check has been done after 4AM today,
+    * it is after 4AM
+    * and no check has been done yet after 4AM *today*,
 
-      check all **other not-ignored folders** for changes since the last check. If there are changes, look for newly  email-approved contacts in new messages' header data.
+      check all **other, not-ignored folders** for changes since the last check. If there are changes, look for newly  email-approved contacts in new messages' header data.
 
       The custom-folders-to-ignore string (https://github.com/deltachat/deltachat-android/issues/239) may contain "*", to disable checking of any custom (not-hardcoded like "Sent") subfolders.
 
