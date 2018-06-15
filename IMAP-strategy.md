@@ -173,11 +173,10 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 - [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or have been uploaded directly (e.g. into folder "Sent" or the corresponding contacts' subfolder?. It's therefore needed to check important not-watched folders for changes regularly, and others at least occasionally. (Even in lack of IMAP-Push, this should be simple and rather cheap queries, especially for large, static archive folders, that just check if the last known state has changed.]
 
-  When app is the foreground, if
+  When app gets in foreground, if
   * MsgSCAN == true,
-  * last check was more than 30 Min. ago (periodically),
 
-    check the limited set of **existing hardcoded folders** (e.g. "Sent") for changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
+    start periodical checks (240 sec.?) of the few **existing hardcoded folders** (e.g. "Sent") for changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
 
     Only if
     * the device is not in data saving mode (e.g. free wifi instead of cellular network),
@@ -188,7 +187,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
       The custom-folders-to-ignore string (https://github.com/deltachat/deltachat-android/issues/239) may contain "*", to disable checking of any custom (not-hardcoded like "Sent") subfolders.
 
-  (Or, with 2xPUSH == NOTIFY, better create watches for the set of (or all?) folders instead of polling, to pick up new email-approved contacts instantly?)
+  (Or, with 2xPUSH == NOTIFY, better create watches for the set of hardcoded (or all?) folders instead of polling, to pick up new email-approved contacts instantly and more efficiently?)
 
 
 
