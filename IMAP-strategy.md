@@ -85,7 +85,7 @@ and to whom you've seen those send emails to).
 ```
 The second option enables MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
 
-- [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning support topics, or in server specific spam folders etc.), to allow preventing that addresses from there are added to the email-approved contacts. https://github.com/deltachat/deltachat-android/issues/239
+- [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning external topics (support etc.), or in server specific spam folders etc.), to allow preventing that addresses from there are added to the email-approved contacts. https://github.com/deltachat/deltachat-android/issues/239
 
 - [ ] Allow the user to select whether to maintain a local chat message archive (message storage authority) (May just be a link to a "Local Chat Archive" modal.)
 
@@ -131,7 +131,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 - [ ] Otherwise (no SIEVE), if not done before, inform the user/admin, to manually configure the "Email-chat server filter rules" as the first filters to process. The filters are required to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts and avoid that users get notified twice, not only by delta chat but also by the email client. (Also display this info and the required rules under advanced settings.)
 
-- [ ] If MsgSCAN is true and the OS is not in data saving mode, and no scan has been done before, do a full scan of all (not ignored) folders (email header data) ONCE, to generate the list of email-approved contacts (part of "known contacts"). This needs to be a full scan (i.e. set last id to zero).
+- [ ] If MsgSCAN is true and the OS is not in data saving mode, and no scan has been done before, do a full scan of all (not ignored) folders ONCE (see polling and scanning below), to build the initial list of email-approved contacts (part of "known contacts"). This needs to be a full scan (i.e. set last id to zero).
 
 - [ ] re-init push subscriptions:
 
