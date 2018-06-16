@@ -171,7 +171,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 ### polling and scanning for new email-approved contacts
 
-- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or have been uploaded directly (e.g. into the folder "Sent" or the corresponding contacts' subfolder). It's therefore needed to check important not-watched folders for changes regularly, and others at least occasionally. (Even in lack of IMAP-Push, this should be simple and rather cheap queries, especially for large, static archive folders, that just check if the last known state has changed.]
+- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or have been uploaded directly (e.g. into the folder "Sent" or the corresponding contacts' subfolder). It's therefore needed to at least check important not-watched folders for changes frequently, and others at least occasionally. (Even in lack of IMAP-Push, this should be simple and rather cheap queries, especially for large, static archive folders, that just check if the last known state has changed.]
 
   When app gets in foreground,
 
