@@ -171,23 +171,23 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 ### polling and scanning for new email-approved contacts
 
-- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or have been uploaded directly (e.g. into folder "Sent" or the corresponding contacts' subfolder?. It's therefore needed to check important not-watched folders for changes regularly, and others at least occasionally. (Even in lack of IMAP-Push, this should be simple and rather cheap queries, especially for large, static archive folders, that just check if the last known state has changed.]
+- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or have been uploaded directly (e.g. into the folder "Sent" or the corresponding contacts' subfolder). It's therefore needed to check important not-watched folders for changes regularly, and others at least occasionally. (Even in lack of IMAP-Push, this should be simple and rather cheap queries, especially for large, static archive folders, that just check if the last known state has changed.]
 
-  When app gets in foreground, if
-  * MsgSCAN == true,
+  When app gets in foreground,
 
-    start periodical checks (240 sec.?) of the few **existing hardcoded folders** (e.g. "Sent") for changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
+    establish additional whatches for outgoing email, i.e. of the few **existing hardcoded folders** (e.g. "Sent"). And do a poll to catch up with changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
 
     Only if
+    * MsgSCAN == true,
     * the device is not in data saving mode (e.g. free wifi instead of cellular network),
     * it is after 4AM
     * and no check has been done yet after 4AM *today*,
 
-      also check all **other, not-ignored folders** for changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
+      also check (poll) all **other, not-ignored folders** for changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
 
-      The custom-folders-to-ignore string (https://github.com/deltachat/deltachat-android/issues/239) may contain "*", to disable checking of any custom (not-hardcoded like "Sent") subfolders.
+      To avoid polling, the custom-folders-to-ignore string (https://github.com/deltachat/deltachat-android/issues/239) may support "*", to disable checking of any custom subfolders (not-hardcoded like "Sent").
 
-  (Or, with 2xPUSH == NOTIFY, better create watches for the set of hardcoded (or all?) folders instead of polling, to pick up new email-approved contacts instantly and more efficiently?)
+  (Or, with 2xPUSH == NOTIFY, maybe better create watches for the set of hardcoded (or all?) folders instead of polling, to pick up new email-approved contacts instantly and more efficiently?)
 
 
 
