@@ -15,7 +15,7 @@ Current default usage: The user needs to follow the "contact requests" (Unapprov
 
   ![](https://user-images.githubusercontent.com/2182535/37291507-12c75da4-260f-11e8-8fb0-493c747fe2c2.png)
 
-  Required to notice contact attempts from not yet known senders. Default: show (for example, below the chat list scroll box (like a footer), or in the header. Notification sound disabled by default.) https://github.com/deltachat/deltachat-core/issues/48#issuecomment-372341852Show "(...) Unapproved Emails"~~ consolidated into counterpart of option to 2.0 
+  Required to notice contact attempts from not yet known senders. Default: show (for example, below the chat list scroll box (like a footer), or in the header. Notification sound disabled by default.) https://github.com/deltachat/deltachat-core/issues/48#issuecomment-372341852
 
   (2) Chats with unknown contacts:
 - [ ] 2.0) Prompt/open tentative chat for **all** messages. Default: off
