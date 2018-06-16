@@ -175,7 +175,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
   When app gets in foreground,
 
-    establish additional whatches for outgoing email, i.e. of the few **existing hardcoded folders** (e.g. "Sent"). And do a poll to catch up with changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
+    establish additional watches for the few **existing hardcoded folders** (e.g. "Sent"). And do a poll to catch up with changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
 
     Only if
     * MsgSCAN == true,
