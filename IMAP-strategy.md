@@ -149,7 +149,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 ### message handling
 
-- [ ] Have a way to exempt the chat message detection when the header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder again, after using the...
+- [ ] Exempt the chat message detection if the header `Chat-Version` equals `false`. (Allows preventing DC clients to move the message into the chat folder (again, after using the...)
 
 - [ ] ...option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
 
