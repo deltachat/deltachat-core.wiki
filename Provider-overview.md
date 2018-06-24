@@ -28,6 +28,7 @@ fastmail.com    |                                  | app-specific password      
 freenet.de      |                                  |                           | us       |            |
 gmail.com       | enable IMAP and less secure apps |           | us       | 2017-06    | chats-folder does not work
 icloud.com      |                                  |                           | us       |            |
+kontent.com     | disable greylisting (5 min delay)|                           | de       |            |
 outlook.com     |                              | special flags | us       |            | also hotmail.com, [flag details](https://github.com/deltachat/deltachat-android/issues/168#issuecomment-350532936)
 riseup.net      |                                  |                           | us       |            | 
 rogers.com      |                                  |                           | us       |            |
