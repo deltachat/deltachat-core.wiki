@@ -11,6 +11,7 @@ Provider        | Required Preparations                     | Required credentia
 bluewin.ch      | activation code delivered to physical mailing address, or swisscom mobile number                                 |                           | ch       |            | geo locked
 all-inkl.com    |                              |           | de       | 2017-12    | webhoster for user-domains
 gmx.net         | activate access for external mail client at gmx side  |           | de       | 2017-06    | if anyway an external mail client has been used no further action is required
+kontent.com     | disable greylisting (will generate 5 min delay)|                           | de       |            |
 mailbox.org     |                              |           | de       | 2017-06    |
 posteo.de       |                              |           | de       | 2017-06    |
 strato.de       |                              | imap.strato.de| de       | 2017-02    | webhoster for user-domains
@@ -28,7 +29,6 @@ fastmail.com    |                                  | app-specific password      
 freenet.de      |                                  |                           | us       |            |
 gmail.com       | enable IMAP and less secure apps |           | us       | 2017-06    | chats-folder does not work
 icloud.com      |                                  |                           | us       |            |
-kontent.com     | disable greylisting (5 min delay)|                           | de       |            |
 outlook.com     |                              | special flags | us       |            | also hotmail.com, [flag details](https://github.com/deltachat/deltachat-android/issues/168#issuecomment-350532936)
 riseup.net      |                                  |                           | us       |            | 
 rogers.com      |                                  |                           | us       |            |
