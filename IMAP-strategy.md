@@ -84,7 +84,7 @@ and to whom you've seen those send emails to).
 
 (Link: List of folders to check and ignore)
 
-   * Disable email-approval, email subfolders on the server are not checked.
+   * Disable email-approval contacts, subfolders on the server are not checked.
      (Whitelisting -- Strictly manual addition of chat partners.)
 
    * Check email folders for new email-approved contacts.
