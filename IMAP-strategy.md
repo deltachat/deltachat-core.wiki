@@ -70,12 +70,12 @@ If watching of two folders is supported, the regular email compliant semantics c
 
 - [x] If the folder `DeltaChat` does not exist, neither in the root nor under `INBOX<separator>`, try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
-- [ ] Allow the user to select the desired Email-Chat approval mode, that at the same time, also serves to switch to the proper use-case settings: (It may just be a link "Select Email-Chat approval mode" that opens a modal.)
+- [ ] Allow the user to select the desired Email-Chat approval mode, that at the same time, also serves to switch to the proper use-case settings: (It may just be a link "Select Chat approval mode" that opens a modal.)
 
 ```
-Email-Chat Approval Mode
+Chat Approval Mode
 
-Usually, only email messages from your email-approved contacts, and those in 
+Usually, only short email messages from your email-approved contacts, and those in 
 your address book, are allowed to appear as new incoming chats. 
 
 Delta Chat can check your emails on the server to automatically detect 
