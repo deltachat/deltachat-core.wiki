@@ -21,7 +21,7 @@ Working even with IMAP servers that don't provide all features:
 Allow to determine the "email-approved" contacts (to which the user has actively sent an email, 
 and to whom those have send emails) and to only open incoming chat messages automatically for these. 
 
-By default "download" all message updates seen on the server (incl. deletes), and "upload" all local changes to the server, but have an option for clients to keep a local chat history (not downloading deletes, ask for scope on local deletes).  
+By default "download" all message updates seen on the server (incl. deletes), and "upload" all local changes to the server, but have an option for clients to keep a local chat history (not downloading deletes, ask for also deleting on server for local deletes).  
 
 Make use of server features when available, otherwise fall back to a behavior that works as best as possible.
 
