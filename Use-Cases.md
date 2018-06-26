@@ -42,8 +42,9 @@ complete the set of some contact specific message handling rules (checkboxes bel
 
 During the initial configuration deltachat should ask which of the three "Chat Approval Mode" modes should be used and wether a "Local Chat History" should be used, or at least allow to revise and modify the defaults. (Also see https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy#setup-first-start-after-installation for more IMAP specific details.)
 
-**Handle only chats**
-IMAP account is shared with parallel classic email clients (MUAs) WITHOUT disturbing each other.
+Use-cases to **Handle only chats:**
+
+The IMAP account is shared with parallel classic email clients (MUAs) WITHOUT disturbing each other.
 
 * Chat Approval Mode: "Default -- Your email usage automatically approves contacts." 
   * optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has its complete, limited list of chats partners, and has no need to look for new chat requests anymore. (Since all emails are handled in the MUA.)
@@ -56,7 +57,8 @@ IMAP account is shared with parallel classic email clients (MUAs) WITHOUT distur
 
 
 
-**Handle all messages, chat and email**
+Use-case to **Handle all messages, chat and email:**
+
 Deltachat is used as full MUA
 * Chat Approval Mode: "Blacklisting -- You may only block individual contacts, and see spam."
   * Enable 2.0) "open chat for **all** messages". Also allows for a sender specific blacklisting rules.
