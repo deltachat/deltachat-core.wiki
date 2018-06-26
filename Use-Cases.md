@@ -1,8 +1,8 @@
-**This page starts with listing the missing options that block the usability of delta chat in the most typical use cases. Then the use-cases are presented together with their corresponding settings.**
+**This page starts with listing the missing options that block the usability of delta chat in the most typical use cases. Then presents the use-cases together with their corresponding settings.**
 
 Corresponding issue: https://github.com/deltachat/deltachat-android/issues/229
 
-Current default usage: The user needs to follow the "contact requests" (Unapproved Emails) to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
+Current default usage mode: The user needs to follow the "contact requests" (Unapproved Emails) to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
 
 (The following checkboxes are there to track the implementation status.)
 
@@ -40,24 +40,31 @@ complete the set of some contact specific message handling rules (checkboxes bel
 
 ### Example use-Cases and their configurations
 
+During the initial configuration deltachat should ask which of the three "Chat Approval Mode" modes should be used and wether a "Local Chat History" should be used, or at least allow to revise and modify the defaults. (Also see https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy#setup-first-start-after-installation for more IMAP specific details.)
 
+**Handle only chats**
+IMAP account is shared with parallel classic email clients (MUAs) WITHOUT disturbing each other.
 
-**handle only chats** (Default) IMAP account can be shared with parallel classic email clients (MUAs) WITHOUT disturbing each other.
-* optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has its complete, limited list of chats partners, and has no need to look for new chat requests anymore. (Since all emails are handled in the MUA.)
-* optionally enable 2.1) "consider all email chat compliant messages", to not have to manually browse for new chat requests in the Unapproved Emails (feasible with low-spam email accounts).
-* Optionally enable strict whitelisting:
+* Chat Approval Mode: "Default -- Your email usage automatically approves contacts." 
+  * optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has its complete, limited list of chats partners, and has no need to look for new chat requests anymore. (Since all emails are handled in the MUA.)
+  * optionally enable 2.1) Prompt/open tentative chat for **email-chat compliant messages**, to not have to manually browse for new chat requests in the Unapproved Emails (feasible with low-spam email accounts).
+
+* Chat Approval Mode: "Whitelisting -- Strictly manual addition of chat partners."
   * Reduce 4) max. chat message length to zero, to really only chat with whitelisted contacts.
   * Disable 2.1) Prompt/open tentative chat for **email-chat compliant messages**.
   * Disable the scanning of messages on IMAP server for newly approved email receivers.
 
 
 
-**handle all messages, chat and email** with deltachat (full MUA mode)
-* Enable 2.0) "open chat for **all** messages". Also allows for a sender specific blacklisting rules.
-* Disable 1) "browse-able Unapproved Emails"
-* Disable 4) max. chat message length
+**Handle all messages, chat and email**
+Deltachat is used as full MUA
+* Chat Approval Mode: "Blacklisting -- You may only block individual contacts, and see spam."
+  * Enable 2.0) "open chat for **all** messages". Also allows for a sender specific blacklisting rules.
+  * Disable 1) "browse-able Unapproved Emails"
+  * Disable 4) max. chat message length
 
 
+### Customizations
 
 **sender specific chat/email rules**  (User selects the rule on reception/moving/deleting of a message and these rules are saved to determine further thread handling.)
 
