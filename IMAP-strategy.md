@@ -5,7 +5,11 @@ Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
 ## Requirements
 
-Not all IMAP servers can provide all relevant features:
+Spam protection.
+
+Syncing of messages between multiple devices.
+
+Working even with IMAP servers that don't provide all features:
 
   * IMAP-idle/push notifications (PUSH)
   * notifications for multiple folders using IMAP-idle/push or [notify](https://tools.ietf.org/html/rfc5465) (2xPUSH)
@@ -14,7 +18,12 @@ Not all IMAP servers can provide all relevant features:
 
 ## Approach
 
-Make use of the server features when available, otherwise fall back to a behavior that works as best as possible.
+Allow to determine the "email-approved" contacts (to which the user has actively sent an email, 
+and to whom those have send emails) and to only open incoming chat messages automatically for these. 
+
+By default "download all message updates seen on the server, and "upload" all local changes to the server, but have an option for clients to keep a local chat history.  
+
+Make use of server features when available, otherwise fall back to a behavior that works as best as possible.
 
 ## Goals
 
