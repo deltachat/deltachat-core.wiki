@@ -167,7 +167,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
   - [ ] ... else (AltMarkMove is NOT true), immediately move the chat message into the chat folder. (Both actions are done as soon as possible, just in case that there are no server filters available, to minimize the issue that other MUAs notify upon finding the message in the INBOX.)
 
-- [ ] **ToDo first** (to quickly allow for a working notify-separately solution using server filters): With AltMarkMove, consider *all chat messages in INBOX** as unread/not shown yet (i.e. notify and display as new, even if the "seen" flag is set), and consider only those messages as read that have already been moved into the chats folder. (Allows for notifications to work for new chat messages without disturbing email clients by configuring server filters.)
+- [ ] **ToDo first** (to quickly allow for a working notify-separately solution using server filters): With AltMarkMove, consider *all chat messages in INBOX** as unread/not shown yet (i.e. notify and display as new, even if the "seen" flag is set), and consider only those messages as read that have already been moved into the chats folder. (Allows for notifications to work for new chat messages without disturbing email clients by configuring server filters. https://github.com/deltachat/deltachat-android/issues/353)
   - [ ] When chat clients see chat messages get deleted from INBOX, they may assume the message has been shown
   - [ ] To also allow for cross client deletions (with server storage authority), wait a second and check whether a deleted chat message in INBOX has reappeared in the chat folder, or has been deleted for good.
 
