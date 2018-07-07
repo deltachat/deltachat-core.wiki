@@ -181,9 +181,9 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 ### polling and scanning for new email-approved contacts
 
-- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or have been uploaded directly (e.g. into the folder "Sent" or the corresponding contacts' subfolder). It's therefore needed to at least check important not-watched folders for changes frequently, and others at least occasionally. (Even in lack of IMAP-Push, this should be simple and rather cheap queries, especially for large, static archive folders, that just check if the last known state has changed.]
+- [ ] [Even if all email messages are delivered into the watched INBOX (no email filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or have been uploaded directly (e.g. into the folder "Sent" or the corresponding contacts' subfolder). It's therefore needed to at least check important not-watched folders for changes frequently, and others at least occasionally. (Even in lack of IMAP-Push, this should be very cheap queries, especially for large, static archive folders, that just check if the last known state has changed.]
 
-  When app gets in foreground,
+  Only while app is in foreground,
 
     establish additional watches for the few **existing hardcoded folders** (e.g. "Sent"). And do a poll to catch up with changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
 
@@ -195,7 +195,7 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
       also check (poll) all **other, not-ignored folders** for changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
 
-      To avoid polling, the custom-folders-to-ignore string (https://github.com/deltachat/deltachat-android/issues/239) may support "*", to disable checking of any custom subfolders (not-hardcoded like "Sent").
+      To avoid polling, the custom-folders-to-ignore string (https://github.com/deltachat/deltachat-android/issues/239) may support "*", to disable checking of any custom subfolders (those not-hardcoded like "Sent").
 
   (Or, with 2xPUSH == NOTIFY, maybe better create watches for the set of hardcoded (or all?) folders instead of polling, to pick up new email-approved contacts instantly and more efficiently?)
 
