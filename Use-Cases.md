@@ -1,4 +1,4 @@
-**This page starts with listing the missing options that block the usability of delta chat in the most typical use cases. Then presents the use-cases together with their corresponding settings.**
+**This page starts with listing the missing options that block adapting delta chat to the most typical use cases. Then it presents the use-cases, together with their corresponding settings, and some missing contact/message specific customization rules.**
 
 Corresponding issue: https://github.com/deltachat/deltachat-android/issues/229
 
