@@ -37,7 +37,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
     * Then:
        * move it back to the "(...) Unapproved Emails"
        * on the server: move it into INBOX with not-seen status and `Chat-Version: false` to delegate it to classic MUA. Also remove  "mr.thread" from `References`?
-         * only show it as an icon in the chat that belongs to the message, or
+       * only show it as an icon in the chat that belongs to the message, or
   * "belongs to another chat" 
     * Then:
        * let user select the chat to re-assign the message to https://github.com/deltachat/deltachat-android/issues/324).
