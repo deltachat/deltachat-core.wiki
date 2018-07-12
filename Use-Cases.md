@@ -9,7 +9,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 ### Missing options
 
 **independent configuration options**
-- [ ] 1) Show "(...) Unapproved Emails" (formerly contact requests) with the number of unseen messages somewhere in the chat list (instead of in the menu).
+- [ ] 1) "Show Unapproved Emails counter in chat list" (formerly contact requests) with the number of unseen messages somewhere in the chat list (instead of in the menu).
 
   (See mock-up: Here it is still called "Unnaproved Texts". While shown in the chat list it could be removed from the menu. Placing it in the header could take less space.)
 
