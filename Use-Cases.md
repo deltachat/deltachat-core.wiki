@@ -9,7 +9,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 ### Missing options
 
 **independent configuration options**
-- [ ] 1) "Show Unapproved Emails counter in chat list" (formerly contact requests) with the number of unseen messages somewhere in the chat list (instead of in the menu).
+- [ ] 1) *Show Unapproved Emails in chat list* (formerly contact requests), together with the number of unseen messages somewhere in the chat list (instead of in the menu).
 
   (See mock-up: Here it is still called "Unnaproved Texts". While shown in the chat list it could be removed from the menu. Placing it in the header could take less space.)
 
@@ -18,19 +18,28 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
   Required to notice contact attempts from not yet known senders. Default: show (for example, below the chat list scroll box (like a footer), or in the header. Notification sound disabled by default.) https://github.com/deltachat/deltachat-core/issues/48#issuecomment-372341852
 
   (2) Chat options for with unapproved contacts:
-- [ ] 2.0) Prompt/open tentative chat for **all email messages**. Default: off
-- [ ] 2.1) Prompt/open tentative chat for **email-chat compliant messages**. A convenience vs. noise option, allows to have chats without having to always look through the Unapproved Emails for new contact requests. Default: currently on, change to off? (if on, one can again only rely on a spam filtering to prevent annoyances, once the email chat standard is commonly used by spammers)
+- [ ] 2.0) *Prompt/open tentative chat for **all email messages***. Default: off
+- [ ] 2.1) *Prompt/open tentative chat for **email-chat compliant messages***. A convenience vs. noise option, allows to have chats without having to always look through the Unapproved Emails for new contact requests. Default: currently on, change to off? (if on, one can again only rely on a spam filtering to prevent annoyances, once the email chat standard is commonly used by spammers)
 - [ ] ~~3) consolidated into a general feature "tentative chat" (see below) that does not need any configuration option~~
-- [ ] 4) have a max. chat message length configuration option (not counting attachments, default to 1000 chars?). Use MR_MAX_GET_TEXT_LEN for this as well? Then, do not open new chats for longer messages and iconize longer (email) messages within existing chats. Also use this size limit to auto-move all shorter email messages from chat contacts into the chats folder, to avoid flooding the inbox with NON-`In-reply-to` chat messages (MUA initiated messages).
+- [ ] 4) Have a *max. chat message length* configuration option (not counting attachments, default to 1000 chars?). Use MR_MAX_GET_TEXT_LEN for this as well? Then, do not open new chats for longer messages and iconize longer (email) messages within existing chats. Also use this size limit to auto-move all shorter email messages from chat contacts into the chats folder, to avoid flooding the inbox with NON-`In-reply-to` chat messages (MUA initiated messages).
   (=> In conjuction with the general feature below, this allows to properly delegate longer messages to be handled only with other MUAs, (if not from a whitelisted contact). I.e. don't prompt/open tentative chat, leave message in INBOX with unseen status and `Chat-Version: false`, and iconize message in existing chats. (This also requires adjusting SIEVE filter accordingly.) In already existing chats, only show an envelope icon, clickable to display the received email. Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance.)
 - [ ] 5) ~~Single-user multi-device~~ Account read by multiple users:  Notify and show message as new, even if message was already seen elsewhere (not just new AND unread messages). Default: true (Avoids unreliable notifications for users that still have some parallel POP client configured.) With AltMarkMove ("seen" only if moved/disappeared from INBOX), a disabled setting is not effective (grey it out then).
 
 **general features**
 - [ ] (formerly option 3): Instead of the serial prompting of the user (without providing any overview about the pending chat attempts), open "tentative chats" in the browse-able chat list. The tentative chats, defined by their not-yet-answered state, have an "X" button to easily dismiss those chats from the chat list and move the contained message(s) back into the "Unapproved Emails". And also have an "X" button somewhere within the not-yet-answered chat, for quick dismissing of the chat after reading the full message. **On dis-mission**, ask about an always-deny rule/this-is-spam (see below). Correspondingly, **on first answering** a tentative chat, as well as on answering a message from the "Unapproved Emails", ask the user about adding an allow-rule for the contact (and also adjust SIEVE filter accordingly.)
-- [ ] Option to properly re-assign particular (wrongly assigned) messages [instead of delete (X)] that erroneously appeared within a chat (existing or ad-hoc). (Conclusions from https://github.com/deltachat/deltachat-android/issues/49.) Let the user select if the message is
-  * "spam" (then fix the origin status, https://github.com/deltachat/deltachat-android/issues/240),
-  * "is email (not chat)" (then move it back to the "(...) Unapproved Emails" (and on the server: into INBOX with not-seen status and `Chat-Version: false` to delegate it to classic MUA, also remove  "mr.thread" from `References`?) and only show an icon in the chat that links to the message), or
-  * "belongs to another chat" (then let user select the chat to re-assign the message to https://github.com/deltachat/deltachat-android/issues/324).
+- [ ] Function to *re-assign messages* [instead of only allowing to delete (X)] which erroneously appeared within a chat (existing or ad-hoc). (This is a conclusions from https://github.com/deltachat/deltachat-android/issues/49.) In the process ask the user to select if the message is
+  * "is spam"
+     * Then
+        * move it into the spam folder on server
+        * fix the origin status in deltachat. (https://github.com/deltachat/deltachat-android/issues/240)
+  * "is email (not chat)"
+      * Then
+         * move it back to the "(...) Unapproved Emails"
+         * on the server: move it into INBOX with not-seen status and `Chat-Version: false` to delegate it to classic MUA. Also remove  "mr.thread" from `References`?
+         * only show it as an icon in the chat that belongs to the message, or
+    * "belongs to another chat" 
+      * Then
+         * let user select the chat to re-assign the message to https://github.com/deltachat/deltachat-android/issues/324).
 
 
 **special rules**
