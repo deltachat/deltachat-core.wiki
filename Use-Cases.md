@@ -43,9 +43,9 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
          * let user select the chat to re-assign the message to https://github.com/deltachat/deltachat-android/issues/324).
 
 
-**special rules**
+**Customization rules**
 
-Complete the set of contact specific message handling rules (see checkboxes below).
+Complete the set of contact and message specific handling rules (see checkboxes below).
 
 
 ### Example use-Cases and their configurations
