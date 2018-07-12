@@ -83,7 +83,7 @@ Deltachat is used as full MUA
 * Chat Approval Mode: "Blacklisting -- You may only block individual contacts, and see spam."
   * Enable 2.0) "open chat for **all** messages". Also allows for a sender specific blacklisting rules.
   * Disable 1) "browse-able Unapproved Emails"
-  * Disable 4) max. chat message length
+  * Disable 4) max. chat message length (-1 or "unlimited")
 
 
 ### Customizations
