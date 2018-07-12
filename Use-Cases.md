@@ -21,12 +21,20 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 - [ ] 2.0) *Prompt/open tentative chat for **all email messages***. Default: off
 - [ ] 2.1) *Prompt/open tentative chat for **email-chat compliant messages***. A convenience vs. noise option, allows to have chats without having to always look through the Unapproved Emails for new contact requests. Default: currently on, change to off? (if on, one can again only rely on a spam filtering to prevent annoyances, once the email chat standard is commonly used by spammers)
 - [ ] ~~3) consolidated into a general feature "tentative chat" (see below) that does not need any configuration option~~
-- [ ] 4) Have a *max. chat message length* configuration option (not counting attachments, default to 1000 chars?). Use MR_MAX_GET_TEXT_LEN for this as well? Then, do not open new chats for longer messages and iconize longer (email) messages within existing chats. Also use this size limit to auto-move all shorter email messages from chat contacts into the chats folder, to avoid flooding the inbox with NON-`In-reply-to` chat messages (MUA initiated messages).
-  (=> In conjuction with the general feature below, this allows to properly delegate longer messages to be handled only with other MUAs, (if not from a whitelisted contact). I.e. don't prompt/open tentative chat, leave message in INBOX with unseen status and `Chat-Version: false`, and iconize message in existing chats. (This also requires adjusting SIEVE filter accordingly.) In already existing chats, only show an envelope icon, clickable to display the received email. Allows parallel, slower paced, elaborated E-Mail exchange without chat disturbance.)
+
+- [ ] 4) Have a *max. chat message length* configuration option (not counting attachments, default to 1000 chars?). Use MR_MAX_GET_TEXT_LEN for this as well? Then:
+    * Do not open new chats for longer messages and iconize the longer (email) messages within existing chats.
+    * In already existing chats, only show an envelope icon, clickable to display the received email.
+    * On the server, leave the longer messages in INBOX with "unseen" status,
+    * and auto-move all shorter email messages from chat contacts into the chats folder, to avoid leaving NON-`In-reply-to` chat messages (MUA initiated chat messages) in the INBOX.
+    * (This may also requires adjusting automatically managed SIEVE filters accordingly.)
+
+  => In conjuction with the general feature below, this allows parallel handling of slower paced, elaborated E-Mail exchanges in MUAs (if not coming from a whitelisted contact), without prompting or disturbing chats while allowing chats to be aware and able to refer to emails.
+
 - [ ] 5) ~~Single-user multi-device~~ Account read by multiple users:  Notify and show message as new, even if message was already seen elsewhere (not just new AND unread messages). Default: true (Avoids unreliable notifications for users that still have some parallel POP client configured.) With AltMarkMove ("seen" only if moved/disappeared from INBOX), a disabled setting is not effective (grey it out then).
 
 **general features**
-- [ ] (formerly option 3): Instead of the serial prompting the user to open a chat (without providing any overview about the pending chat attempts), open "tentative chats" in the browse-able chat list. These tentative chats, defined by their not-yet-answered state, have an "X" button to easily dismiss the chat from the chat list again and move the contained message(s) back into the "Unapproved Emails". And they also have an "X" button somewhere within the not-yet-answered chat, for quick dismissing of the chat after reading the full message. **On dis-mission**, ask about an always-deny rule/this-is-spam (re-assign actions, see below). Correspondingly,
+- [ ] "tentative chats" (formerly option 3): Instead of the serial prompting the user to open a chat (without providing any overview about the pending chat attempts), open "tentative chats" in the browse-able chat list. These tentative chats, defined by their not-yet-answered state, have an "X" button to easily dismiss the chat from the chat list again and move the contained message(s) back into the "Unapproved Emails". And they also have an "X" button somewhere within the not-yet-answered chat, for quick dismissing of the chat after reading the full message. **On dis-mission**, ask about an always-deny rule/this-is-spam (re-assign actions, see below). Correspondingly,
 
 - [ ] **on first answering** a tentative chat, as well as on answering a message from the "Unapproved Emails", ask the user about adding an allow-rule for the contact (and also adjust any SIEVE filter accordingly.)
 
