@@ -30,17 +30,17 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 
 - [ ] Function to *re-assign messages* [instead of only allowing to delete (X)] which erroneously appeared within a chat (existing or ad-hoc). (This is a conclusions from https://github.com/deltachat/deltachat-android/issues/49, spam incidents, and issues like https://github.com/deltachat/deltachat-android/issues/324.) In the process ask the user to select if the message is
   * "is spam"
-     * Then
-        * move it into the spam folder on server
-        * fix the origin status in deltachat. (https://github.com/deltachat/deltachat-android/issues/240)
+    * Then:
+      * move it into the spam folder on server
+      * fix the origin status in deltachat. (https://github.com/deltachat/deltachat-android/issues/240)
   * "is email (not chat)"
-      * Then
-         * move it back to the "(...) Unapproved Emails"
-         * on the server: move it into INBOX with not-seen status and `Chat-Version: false` to delegate it to classic MUA. Also remove  "mr.thread" from `References`?
+    * Then:
+       * move it back to the "(...) Unapproved Emails"
+       * on the server: move it into INBOX with not-seen status and `Chat-Version: false` to delegate it to classic MUA. Also remove  "mr.thread" from `References`?
          * only show it as an icon in the chat that belongs to the message, or
-    * "belongs to another chat" 
-      * Then
-         * let user select the chat to re-assign the message to https://github.com/deltachat/deltachat-android/issues/324).
+  * "belongs to another chat" 
+    * Then:
+       * let user select the chat to re-assign the message to https://github.com/deltachat/deltachat-android/issues/324).
 
 
 **Customization rules**
