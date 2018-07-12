@@ -174,7 +174,7 @@ Should Delta Chat maintain an independent local history for chat messages?
 
 - [x] Notify the user about the new message.
 
-- [x] ? If a new message is shown to the user, set the "seen" flag (in case it hasn't yet) and move the message into the chat folder (in case it hasn't yet). (This legacy function should also continue to pick up messages that may be manually copied / modified in INBOX or chat folder, and when server filtering failed.)
+- [x] ? If a new message is shown to the user, set the "seen" flag (in case it hasn't been set yet) and move the message into the chat folder (in case it hasn't yet). (This legacy function should also continue to catch messages that may have been manually copied / modified in the INBOX or chat folder, or when server filtering is missing or failed.)
 
 - [ ] When sending messages AND AltMarkMove is true, upload sent chat messages into INBOX with the "seen" flag set. (It maybe needed to first upload to chat folder, set flag, and move into INBOX, to avoid the flag to be ever unset?) This enables other chat clients to pick it up quickly through the push mechanism. Then move sent messages into the chat folder (again) after a 15 seconds timeout. And for garbage collection, whenever a sent chat message with a timestamp more than 30 seconds ago is found.
 
