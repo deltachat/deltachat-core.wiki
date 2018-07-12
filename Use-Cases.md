@@ -29,7 +29,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
     * and auto-move all shorter email messages from chat contacts into the chats folder, to avoid leaving NON-`In-reply-to` chat messages (MUA initiated chat messages) in the INBOX.
     * (This may also requires adjusting automatically managed SIEVE filters accordingly.)
 
-  => In conjuction with the general feature below, this allows parallel handling of slower paced, elaborated E-Mail exchanges in MUAs (if not coming from a whitelisted contact), without prompting or disturbing chats while allowing chats to be aware and able to refer to emails.
+  => In conjuction with the general "re-assign" feature below, this allows separated handling of slower paced, elaborated E-Mail exchanges in MUAs, without prompting or disturbing chats -- while allowing chats to be aware of, and able to refer to, parallel emails.
 
 - [ ] 5) ~~Single-user multi-device~~ Account read by multiple users:  Notify and show message as new, even if message was already seen elsewhere (not just new AND unread messages). Default: true (Avoids unreliable notifications for users that still have some parallel POP client configured.) With AltMarkMove ("seen" only if moved/disappeared from INBOX https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy), a disabled setting must not be effective (greyed out then).
 
