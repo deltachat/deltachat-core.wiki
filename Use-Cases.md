@@ -97,11 +97,11 @@ Deltachat is used as full MUA
 
 ### Customization rules
 
-Complete the set of contact and message specific handling rules (see checkboxes below).
+The user selects the rule upon answering or moving/deleting of a message from a new contact (selection depends on type of reaction, see general features above), and the rules are saved to determine further thread handling.
 
+Complete the set of contact and message specific handling rules:
 
-
-**sender specific chat/email rules**  (User selects the rule on reception/moving/deleting of a message and these rules are saved to determine further thread handling.)
+**sender specific chat/email rules**  
 
 - [x] sender specific rules to never open a chat (black-outs, overrides general settings),
 - [ ] sender specific rules to always open a chat (white-ins, overrides general settings)
