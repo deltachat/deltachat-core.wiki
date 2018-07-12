@@ -53,9 +53,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
        * let user select the chat to re-assign the message to https://github.com/deltachat/deltachat-android/issues/324).
 
 
-**Customization rules**
 
-Complete the set of contact and message specific handling rules (see checkboxes below).
 
 
 ### Example use-Cases and their configurations
@@ -86,7 +84,22 @@ Deltachat is used as full MUA
   * Disable 4) max. chat message length (-1 or "unlimited")
 
 
-### Customizations
+**Usage Variants**
+
+**multi-device usage** (The message status "seen" on one device should spread (get synced) to all other devices.)
+* disable 5) "Account read by multiple users" Notify and show message as new, even if message was already seen elsewhere.
+
+  Keep this enabled (default) when account is shared with other users, or a POP client (MUA), that may change the status to "seen". This allows devices to get notified even if another email client already set the status to "seen".
+
+
+
+
+
+### Customization rules
+
+Complete the set of contact and message specific handling rules (see checkboxes below).
+
+
 
 **sender specific chat/email rules**  (User selects the rule on reception/moving/deleting of a message and these rules are saved to determine further thread handling.)
 
@@ -102,12 +115,3 @@ Deltachat is used as full MUA
 - [ ] Allow *known contacts* to send a message beginning with an "ALERT" or "ALARM" subject (case insensitive) to  override general muting (but not the per contact and whole system muting?). To allow paging for really important messages but being able to block.
 - [ ] Allow the sender to suppress paging the receiver for sending low priority, silent (status) messages. Any idea for an intuitive method here, anyone? Maybe using braces "(Chat:)" or a subject not beginning with "Chat:"  from a known chat contact sent with a chat program? "Silent Chat:", "Whisper:", "Silent E-Note:" ?
   
-----
-Usage Variants
-
-**multi-device usage** (The message status "seen" on one device should spread (get synced) to all other devices.)
-* disable 5) "Account read by multiple users" Notify and show message as new, even if message was already seen elsewhere.
-
-  Keep this enabled (default) when account is shared with other users, or a POP client (MUA), that may change the status to "seen". This allows devices to get notified even if another email client already set the status to "seen".
-
-
