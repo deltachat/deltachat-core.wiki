@@ -27,6 +27,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 
 **general features**
 - [ ] (formerly option 3): Instead of the serial prompting of the user (without providing any overview about the pending chat attempts), open "tentative chats" in the browse-able chat list. The tentative chats, defined by their not-yet-answered state, have an "X" button to easily dismiss those chats from the chat list and move the contained message(s) back into the "Unapproved Emails". And also have an "X" button somewhere within the not-yet-answered chat, for quick dismissing of the chat after reading the full message. **On dis-mission**, ask about an always-deny rule/this-is-spam (see below). Correspondingly, **on first answering** a tentative chat, as well as on answering a message from the "Unapproved Emails", ask the user about adding an allow-rule for the contact (and also adjust SIEVE filter accordingly.)
+
 - [ ] Function to *re-assign messages* [instead of only allowing to delete (X)] which erroneously appeared within a chat (existing or ad-hoc). (This is a conclusions from https://github.com/deltachat/deltachat-android/issues/49.) In the process ask the user to select if the message is
   * "is spam"
      * Then
@@ -44,7 +45,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 
 **special rules**
 
-complete the set of some contact specific message handling rules (checkboxes below)
+Complete the set of contact specific message handling rules (see checkboxes below).
 
 
 ### Example use-Cases and their configurations
