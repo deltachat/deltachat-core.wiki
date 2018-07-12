@@ -105,9 +105,9 @@ Deltachat is used as full MUA
 ----
 Usage Variants
 
-**multi-device usage** (The message status "seen" on one device should spread to all other devices.)
+**multi-device usage** (The message status "seen" on one device should spread (get synced) to all other devices.)
 * disable 5) "Account read by multiple users" Notify and show message as new, even if message was already seen elsewhere.
 
-  Keep this enabled (default) when account is shared with other users, or POP clients, that may change the status to "seen", to get notified even if another email client already set the status.
+  Keep this enabled (default) when account is shared with other users, or a POP client (MUA), that may change the status to "seen". This allows devices to get notified even if another email client already set the status to "seen".
 
 
