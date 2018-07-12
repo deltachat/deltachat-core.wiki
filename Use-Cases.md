@@ -23,8 +23,8 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 - [ ] ~~3) consolidated into a general feature "tentative chat" (see below) that does not need any configuration option~~
 
 - [ ] 4) Have a *max. chat message length* configuration option (not counting attachments, default to 1000 chars?). Use MR_MAX_GET_TEXT_LEN for this as well? Then:
-    * Do not open new chats for longer messages and iconize the longer (email) messages within existing chats.
-    * In already existing chats, only show an envelope icon, clickable to display the received email.
+    * Do not open new chats for longer messages.
+    * In already existing chats, silently show only an envelope icon, clickable to display the received (longer) email.
     * On the server, leave the longer messages in INBOX with "unseen" status,
     * and auto-move all shorter email messages from chat contacts into the chats folder, to avoid leaving NON-`In-reply-to` chat messages (MUA initiated chat messages) in the INBOX.
     * (This may also requires adjusting automatically managed SIEVE filters accordingly.)
