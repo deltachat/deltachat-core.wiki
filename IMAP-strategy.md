@@ -70,7 +70,7 @@ If watching of two folders is supported, the regular email compliant semantics c
 
 - [x] If the folder `DeltaChat` does not exist, neither in the root nor under `INBOX<separator>`, try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
-- [ ] Allow the user to select the desired Email-Chat approval mode, that at the same time, also serves to switch to the proper use-case settings: (It may just be a link "Select Chat approval mode" that opens a modal.)
+- [ ] Allow the user to select the desired Email-Chat approval mode, which at the same time, also serves to switch to the proper use-case settings. (It may just be a link "Select Chat approval mode" that opens a modal:)
 
 ```
 Chat Approval Mode
@@ -93,11 +93,11 @@ and to whom you've seen those send emails to).
    * Allow **ALL** incoming emails to open new chats, instead of checking.
      (Blacklisting -- You may only block individual contacts, and see spam.)
 ```
-The second option enables MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
+The second option from above enables MsgSCAN. For further configuration consequences see https://github.com/deltachat/deltachat-core/wiki/Use-Cases.
 
 - [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning external topics (support etc.), or in server specific spam folders etc.), to allow preventing that addresses from there are added to the email-approved contacts. https://github.com/deltachat/deltachat-android/issues/239
 
-- [ ] Allow the user to select whether to maintain a local chat message archive (message storage authority) (May just be a link to a "Local Chat Archive" modal.)
+- [ ] Allow the user to select whether to maintain a local chat message archive (message storage authority). (May just be a link to a "Local Chat Archive" modal:)
 
 ```
 Local Chat History
@@ -109,7 +109,7 @@ Should Delta Chat maintain an independent local history for chat messages?
 * Yes -- Chat messages deleted on the server remain on the local device
          until deleted separately. Allows keeping a longer local history.
 ```
-Emails (non-chat messages) that are deleted on the server (with a classic email client) should always get deleted from deltachat's "(...) Unapproved Emails" as well (no local email archive).
+
 
 
 ### (re-)inits (at startup if network is available & on [Connection state changes](https://stackoverflow.com/questions/6169059/android-event-for-internet-connectivity-state-change))
@@ -163,13 +163,14 @@ Emails (non-chat messages) that are deleted on the server (with a classic email 
 
 - [ ] ...option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
 
-- [ ] If new chat message is detected in INBOX: If AltMarkMove is true, immediately mark chat messages as "seen", ... 
+- [ ] If a new chat message is detected in INBOX: If AltMarkMove is true, immediately mark chat messages as "seen", ... 
 
   - [ ] ... else (AltMarkMove is NOT true), immediately move the chat message into the chat folder. (Both actions are done as soon as possible, just in case that there are no server filters available, to minimize the issue that other MUAs notify upon finding the message in the INBOX.)
 
 - [ ] **ToDo first** (to quickly allow for a working notify-separately solution using server filters): With AltMarkMove, consider *all chat messages in INBOX** as unread/not shown yet (i.e. notify and display as new, even if the "seen" flag is set), and consider only those messages as read that have already been moved into the chats folder. (Allows for notifications to work for new chat messages without disturbing email clients by configuring server filters. https://github.com/deltachat/deltachat-android/issues/353)
   - [ ] When chat clients see chat messages get deleted from INBOX, they may assume the message has been shown
-  - [ ] To also allow for cross client deletions (with server storage authority), wait a second and check whether a deleted chat message in INBOX has reappeared in the chat folder, or has been deleted for good.
+  - [ ] To also allow for cross client deletions (obey server storage authority), wait a second and check whether a deleted chat message in INBOX has reappeared in the chat folder, or has been deleted for good.
+  - [] Emails (**non-chat** messages) that are deleted on the server (with a classic email client) should always get deleted from deltachat's "(...) Unapproved Emails" as well (no local **email** archive).
 
 - [x] Notify the user about the new message.
 
