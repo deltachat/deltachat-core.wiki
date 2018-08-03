@@ -27,7 +27,7 @@ Make use of server features when available, otherwise fall back to a behavior th
 
 ## Goals
 
-* DC messages should cause a notification in DC as soon as possible.
+* Deltachat (DC) messages should cause a notification in DC as soon as possible.
 
     (Possible with PUSH and 2xPUSH.)
 
