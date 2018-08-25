@@ -20,6 +20,7 @@ web.de          | ?                                |           | de       | 2017
 disroot.org     |                              |           | nl       | 2017-06    | xmpp & matrix
 ziggo.nl        |                                  |                           | nl       |            |
 yandex.ru       |                              |           | ru (ua)  | 2017-12    |
+yandex.com      |                              |           |          | 2018-08    |
 mail.ru         |                              |           | ru (ua)  | 2017-12    | also vk.com
 ukr.net         |                                  |                           | ua       |            |
 i.ua            |                                  |                           | ua       |            |
