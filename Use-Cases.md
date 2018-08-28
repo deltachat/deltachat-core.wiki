@@ -8,7 +8,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 
 ### Missing options
 
-**independent configuration options**
+#### independent configuration options
 - [ ] 1) *Show Unapproved Emails in chat list* (formerly contact requests), together with the number of unseen messages somewhere in the chat list (instead of in the menu).
 
   (See mock-up: Here it is still called "Unnaproved Texts". While shown in the chat list it could be removed from the menu. Placing it in the header could take less space.)
@@ -33,7 +33,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 
 - [ ] 5) ~~Single-user multi-device~~ Account read by multiple users:  Notify and show message as new, even if message was already seen elsewhere (not just new AND unread messages). Default: true (Avoids unreliable notifications for users that still have some parallel POP client configured.) With AltMarkMove ("seen" only if moved/disappeared from INBOX https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy), a disabled setting must not be effective (greyed out then).
 
-**general features**
+#### **general features**
 - [ ] "tentative chats" (formerly option 3): Instead of the serial prompting the user to open a chat (without providing any overview about the pending chat attempts), open "tentative chats" in the browse-able chat list. These tentative chats, defined by their not-yet-answered state, have an "X" button to easily dismiss the chat from the chat list again and move the contained message(s) back into the "Unapproved Emails". And they also have an "X" button somewhere within the not-yet-answered chat, for quick dismissing of the chat after reading the full message. **On dis-mission**, ask about an always-deny rule/this-is-spam (re-assign actions, see below). Correspondingly,
 
 - [ ] **on first answering** a tentative chat, as well as on answering a message from the "Unapproved Emails", ask the user about adding an allow-rule for the contact (and also adjust any SIEVE filter accordingly.)
