@@ -20,7 +20,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
   (2) Chat options for with unapproved contacts:
 - [ ] 2.0) *Prompt/open tentative chat for **all email messages***. Default: off
 - [ ] 2.1) *Prompt/open tentative chat for **email-chat compliant messages***. A convenience vs. noise option, allows to have chats without having to always look through the Unapproved Emails for new contact requests. Default: currently on, change to off? (if on, one can again only rely on a spam filtering to prevent annoyances, once the email chat standard is commonly used by spammers)
-- [ ] ~~3)~~ [consolidated into a general feature "tentative chat" (see below) that does not need any configuration option]
+- [x] ~~3)~~ [consolidated into a general feature "tentative chat" (see below) that does not need any configuration option]
 
 - [ ] 4) Have a *max. chat message length* configuration option (not counting attachments, default to 1000 chars?). Use MR_MAX_GET_TEXT_LEN for this as well? Then:
     * Do not open new chats for longer messages.
