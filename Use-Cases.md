@@ -38,7 +38,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 
 - [ ] **on first answering** a tentative chat, as well as on answering a message from the "Unapproved Emails", ask the user about adding an allow-rule for the contact (and also adjust any SIEVE filter accordingly.)
 
-- [ ] Function to *re-assign messages* [instead of only allowing to delete (X)] which erroneously appeared within a chat (existing or ad-hoc). (This is a conclusions from https://github.com/deltachat/deltachat-android/issues/49, spam incidents, and issues like https://github.com/deltachat/deltachat-android/issues/324.) In the process ask the user to select if the message is
+- [ ] Function to *re-assign selected messages* which erroneously appeared within a chat (existing or ad-hoc), instead of only allowing to delete them. (This is a conclusions from https://github.com/deltachat/deltachat-android/issues/49, spam incidents, and issues like https://github.com/deltachat/deltachat-android/issues/324.) In the process ask the user to select if the message is
   * "is spam"
     * Then:
       * move it into the spam folder on server
