@@ -9,13 +9,13 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 ### Missing options
 
 #### independent configuration options
-- [ ] 1) *Show number of Incoming (new) Emails in chat list* (formerly contact requests), together with the number of unseen messages somewhere in the chat list (instead of in the menu).
+- [ ] 1) *Show number of Incoming (new) Emails in chat list* (formerly contact requests) on in the chat list screen by default (instead of in the menu).
 
   (See mock-up: Here it is still called "Unnaproved Texts". While shown in the chat list it could be removed from the menu. Placing it in the header could take less space.)
 
   ![](https://user-images.githubusercontent.com/2182535/37291507-12c75da4-260f-11e8-8fb0-493c747fe2c2.png)
 
-  Required to notice contact attempts from not yet known senders. Default: show (for example, below the chat list scroll box (like a footer), or in the header. Notification sound disabled by default.) https://github.com/deltachat/deltachat-core/issues/48#issuecomment-372341852
+  The (silent) indicator is required to notice emails from not yet email-approved senders. Default: show (for example, below the chat list scroll box (like a footer), or in the header. Notification sound disabled by default.) https://github.com/deltachat/deltachat-core/issues/48#issuecomment-372341852
 
   (2) Chat options for with unapproved contacts:
 - [ ] 2.0) *Prompt/open tentative chat for **all email messages***. Default: off
