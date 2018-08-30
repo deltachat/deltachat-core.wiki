@@ -4,4 +4,5 @@ as it is unclear what happens to this wiki in the future (eg. when changing the 
 - #deltachat on irc
 - the issue tracker
 - pr on deltachat-pages
+
 also see https://delta.chat/en/contribute
