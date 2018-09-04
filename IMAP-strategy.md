@@ -97,7 +97,7 @@ The second option from above enables MsgSCAN. For further configuration conseque
 
 - [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning external topics (support etc.), or in server specific spam folders etc.), to allow preventing that addresses from there are added to the email-approved contacts. https://github.com/deltachat/deltachat-android/issues/239
 
-- [ ] Allow the user to select whether to maintain a local chat message archive (message storage authority). (May just be a link to a "Local Chat Archive" modal:)
+- [ ] This setting is not necessary, with support for an "archived messages" property (https://github.com/deltachat/deltachat-core/issues/164#issuecomment-417868402), recent history can get synced, and archived messages could form and indepentd local history by default  ~~Allow the user to select whether to maintain a local chat message archive (message storage authority). (May just be a link to a "Local Chat Archive" modal:)~~
 
 ```
 Local Chat History
