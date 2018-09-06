@@ -1,3 +1,5 @@
+# as it is unclear what happens to this wiki in the future (eg. when changing the hoster), we would suggest **NOT TO USE THIS WIKI ANYMORE** and to use [other channels](https://delta.chat/en/contribute) for discussions and information.
+
 **This page starts with a list of configuration options that would allow deltachat to get properly configured for the most typical use cases. Then it presents the use-cases, together with their corresponding settings, and some missing contact/message specific customization rules.**
 
 Corresponding issue: https://github.com/deltachat/deltachat-android/issues/229
