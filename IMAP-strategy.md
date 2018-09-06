@@ -1,3 +1,5 @@
+# as it is unclear what happens to this wiki in the future (eg. when changing the hoster), we would suggest **NOT TO USE THIS WIKI ANYMORE** and to use [other channels](https://delta.chat/en/contribute) for discussions and information.
+
 **Programming (coding) strategy for reliable, non-disturbing chat communication through IMAP server accounts that allows multiple chat or email clients at the same time (parallel MUAs), and using as few battery as possible.**
 
 
