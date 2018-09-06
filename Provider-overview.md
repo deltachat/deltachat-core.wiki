@@ -1,5 +1,6 @@
+# as it is unclear what happens to this wiki in the future (eg. when changing the hoster), we would suggest **NOT TO USE THIS WIKI ANYMORE** and to use [other channels](https://delta.chat/en/contribute) for discussions and information.
+
 **THIS OVERVIEW IS DISCONTINUED** and continued at https://support.delta.chat/t/provider-overview/56
----
 
 The following table shows some typical providers and how they work together with Delta Chat.
 
