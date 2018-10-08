@@ -5,13 +5,13 @@
 
 Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
-## Requirements
+## Fulfilled Requirements
 
-Spam protection.
+Spam protection for chat messages.
 
-Syncing of messages between multiple devices.
+Syncing of chat messages between multiple devices.
 
-Working even with IMAP servers that don't provide all features:
+Working even with IMAP servers that do not provide all supported features (backwards compatible):
 
   * IMAP-idle/push notifications (PUSH)
   * notifications for multiple folders using IMAP-idle/push or [notify](https://tools.ietf.org/html/rfc5465) (2xPUSH)
