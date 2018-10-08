@@ -48,7 +48,7 @@ Make use of server features when available, otherwise fall back to a behavior th
 
 ## Limitations
 
-If no server based filtering (SRV_FILTER) can be configured (automatically, by an admin, or the user), DCs email strategy can not prevent incoming chat messages from triggering disturbing notifications in classic email clients. (Requires the user to configure all classic email clients to ignore the chat messages.)
+If no server based filtering (SRV_FILTER) can be configured (automatically, by an admin, or the user), DCs email strategy can not prevent in all cases that incoming chat messages may trigger disturbing (double) notifications in classic email clients. (Requires the user to configure all classic email clients to ignore the chat messages, or more simply, just to disable notifications in the classic email clients and let deltachat emit notifications for all new emails in the INBOX folder.)
 
 
 
