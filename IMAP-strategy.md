@@ -73,7 +73,7 @@ If watching of two folders is supported, the regular email compliant semantics c
 
 - [x] If the folder `DeltaChat` does not exist, neither in the root nor under `INBOX<separator>`, try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
-- [ ] Allow the user to select the desired Email-Chat approval mode, which at the same time, also serves to switch to the proper use-case settings. (It may just be a link "Select Chat approval mode" in the setup wizard that opens an optional modal:)
+- [ ] Allow the user to select the desired Email-Chat approval mode, which at the same time, also serves to switch to the proper use-case settings https://github.com/deltachat/deltachat-core/wiki/Use-Cases. (It may just be a link "Select Chat approval mode" in the setup wizard that opens an optional modal:)
 
 ```
 Chat Approval Mode
