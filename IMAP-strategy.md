@@ -67,7 +67,7 @@ If watching of two folders is supported, the regular email compliant semantics c
 
 
 
-## Implementation Design
+## Items to implement in different areas
 
 ### setup (first start after installation)
 
