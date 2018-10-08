@@ -15,7 +15,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 
   (See mock-up: Here it is still called "Unnaproved Texts". While shown in the chat list it could be removed from the menu. Placing it in the header could take less space.)
 
-  ![](https://user-images.githubusercontent.com/2182535/37291507-12c75da4-260f-11e8-8fb0-493c747fe2c2.png)
+  ![](https://user-images.githubusercontent.com/2182535/44846521-dd012100-ac50-11e8-92d4-e253abcf72ba.png)
 
   The (silent) indicator is required to notice emails from not yet email-approved senders. Default: show (for example, below the chat list scroll box (like a footer), or in the header. Notification sound disabled by default.) https://github.com/deltachat/deltachat-core/issues/48#issuecomment-372341852
 
