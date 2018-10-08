@@ -73,7 +73,7 @@ If watching of two folders is supported, the regular email compliant semantics c
 
 - [x] If the folder `DeltaChat` does not exist, neither in the root nor under `INBOX<separator>`, try creating the folder in the root folder. If creation fails try prepending `INBOX<separator>`. (https://github.com/deltachat/deltachat-core/issues/47)
 
-- [ ] Allow the user to select the desired Email-Chat approval mode, which at the same time, also serves to switch to the proper use-case settings. (It may just be a link "Select Chat approval mode" that opens an optional modal:)
+- [ ] Allow the user to select the desired Email-Chat approval mode, which at the same time, also serves to switch to the proper use-case settings. (It may just be a link "Select Chat approval mode" in the setup wizard that opens an optional modal:)
 
 ```
 Chat Approval Mode
@@ -85,7 +85,7 @@ Delta Chat can check your emails on the server to automatically detect
 your email-approved contacts (i.e. to which you've sent an email yourself, 
 and to whom you've seen those send emails to).
 
-(Link: List of folders to check and ignore)
+(Link: Edit list of folders to check and ignore)
 
    * Disable email-approved contacts, subfolders on the server are not checked.
      (Whitelisting -- Strictly manual addition of chat partners.)
@@ -100,7 +100,7 @@ The second option from above enables MsgSCAN. For further configuration conseque
 
 - [ ] Have a custom-imap-folder-ignore-list (for the user to let DC ignore e.g. folders that contain messages forwarded from a secondary address, concerning external topics (support etc.), or in server specific spam folders etc.), to allow preventing that addresses from there are added to the email-approved contacts. https://github.com/deltachat/deltachat-android/issues/239
 
-- [ ] This setting is not necessary, with support for an "archived messages" property (https://github.com/deltachat/deltachat-core/issues/164#issuecomment-417868402), recent history can get synced, and archived messages could form and indepentd local history by default  ~~Allow the user to select whether to maintain a local chat message archive (message storage authority). (May just be a link to a "Local Chat Archive" modal:)~~
+- [ ] This setting is not necessary, if there is support for (the better) "archived messages" property (see https://github.com/deltachat/deltachat-core/issues/164#issuecomment-417868402). Then recent history can get synced by default, while the archived messages could form an indepentd local history by default  ~~Allow the user to select whether to maintain a local chat message archive (message storage authority). (May just be a link to a "Local Chat Archive" modal:)~~
 
 ```
 Local Chat History
