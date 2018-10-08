@@ -56,7 +56,7 @@ If no server based filtering (SRV_FILTER) can be configured (automatically, by a
 
 The alternative marking+moving (AltMarkMove) scheme allows the communication to work with a single-folder (INBOX) push-connection.
   *  Server filtering or the chat client immediately marks new chat messages as "seen", to reduce disturbing classic email clients, while they remain in the INBOX to remain accessible in all MUAs together with regular emails.
-(To fully avoid double notifications for incoming chat messages in all cases (parallel install of a IMAP-push MUA and deltachat), it may still be necessary to disable notifications for new emails in the INBOX folder by the MUA, and enable it in deltachat.
+(To fully avoid double notifications for incoming chat messages in all cases (parallel install of a IMAP-push MUA and deltachat), it may still be necessary to disable notifications for new emails in the INBOX folder by the MUA, and enable it in deltachat.)
   * Chat clients notify about and present these "seen" chat messages as new, nevertheless.)
   * Only after the chat messages have been shown to the user, are they moved into the email chat folder.
 
