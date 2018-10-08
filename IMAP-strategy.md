@@ -162,7 +162,7 @@ Should Delta Chat maintain an independent local history for chat messages?
 
 ### message handling
 
-- [ ] Exempt the chat message detection if the header `Chat-Version` equals `disabled`. (Allows preventing DC clients to move the message into the chat folder (again, after using the...)
+- [ ] Exempt the chat message processing if the header `Chat-Version` equals `disabled`. (Allows preventing DC clients to move the message into the chat folder (again, after using the...)
 
 - [ ] ...option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
 
