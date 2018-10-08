@@ -166,7 +166,7 @@ Should Delta Chat maintain an independent local history for chat messages?
 
 - [ ] ...option to move long email replies that evolved from a chat back to the inbox, flagged as not yet seen. (Second general feature in https://github.com/deltachat/deltachat-core/wiki/Use-Cases)
 
-- [ ] If a new chat message is detected in INBOX: If AltMarkMove is true, immediately mark chat messages as "seen", ... 
+- [ ] **ToDo first** (to quickly solve "email and chat **working independently**" by using server filters): If a new chat message is detected in INBOX: If AltMarkMove is true, immediately mark chat messages as "seen", ... 
 
   - [ ] ... else (AltMarkMove is NOT true), immediately move the chat message into the chat folder. (Both actions are done as soon as possible, just in case that there are no server filters available, to minimize the issue that other MUAs notify upon finding the message in the INBOX.)
 
