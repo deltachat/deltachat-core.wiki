@@ -21,13 +21,13 @@ Working even with IMAP servers that do not provide any of the _**optionally**_ s
 ## Basic approaches
 
 Determine the "email-approved" contacts (to which the user has actively sent an email, 
-and to whom those have send emails) by checking non-exempt folders (aside the watched INBOX) for updates only once-a-day (in the early morning). And only open incoming messages automatically in chats for these contacts if the message body text is *short* (likely no email).
+and to whom those have send emails) by checking non-exempt folders (aside the watched INBOX) for updates only once-a-day (in the early morning). And only open incoming messages automatically in chats for these known contacts if the message body text is *short* (likely no email).
 
 At least in data saving mode, only fetch the message list, getting bodyless (subject only) messages, and only download messages with very small text bodies, or if the subject starts with `Chat:` or the symbolic `-[]`. (If the message bodies can not be downloaded without downloading attachments, Email-chat compliant applications should always send attachments in separate messages, to allow downloading pictures etc. only if on wifi, or upon request.)
 
 By default "download" all (INBOX) message updates seen on the server (incl. deletes), and "upload" all local changes (i.e. deletes) to the server, to allow syncing multiple clients. But (1) to allow syncing if only one (INBOX) folder can be watched, before really deleting a message locally that was deleted from INBOX, check if the message has not only been moved to the email chat folder by another client. (2) To still allow immediate propagation of a deletion in the email chat folder to other clients, move messages (IDs) back to the INBOX before deleting the message. And (3) have an option for clients to keep an "archived messages" history locally (i.e. do not download deletes, and ask about also deleting on server if the to be deleted message is still present on the server).  
 
-Make use of server features when available, but otherwise fall back to an alternative behavior that works as best as possible.
+Make use of server features like 2xPUSH if supported and when available, but otherwise fall back to the alternative behavior that works as best as possible.
 
 ## Goals
 
@@ -50,7 +50,7 @@ Make use of server features when available, but otherwise fall back to an altern
 
 ## Limitations
 
-If no server based filtering (SRV_FILTER) can be configured (automatically, by an admin, or the user), DCs email strategy (alone) can not prevent in all cases that incoming chat messages may trigger disturbing (double) notifications in classic email clients. (It requires the user to configure all classic email clients to ignore the chat messages, or more simply, just to disable all notifications in the classic email clients and to let deltachat emit notifications for all new emails in the INBOX folder.)
+If no server based filtering (SRV_FILTER) can be configured (automatically, by an admin, or the user), DCs email strategy (alone) can not prevent in all cases that incoming chat messages may trigger disturbing (double) notifications in classic email clients. (It requires the user to either configure all classic email clients to ignore the chat messages, or more simply, just to disable all notifications in the classic email clients and to configure deltachat to also emit notifications for all classic new emails in the INBOX folder, which could be the default.)
 
 
 
