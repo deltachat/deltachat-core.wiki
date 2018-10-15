@@ -126,7 +126,7 @@ Should Delta Chat maintain an independent local history for chat messages?
 
 - [ ] **ToDo first** (to quickly solve "email and chat **working independently**" by using server filters): If 2xPUSH is not supported, set AltMarkMove to true.
 
-- [ ] Determine "Email-chat server filter rules".
+- [ ] (For SRV_FILTER support.) Determine "Email-chat server filter rules".
   Formulate chat filter conditions for:
   * Header `Chat-Version` exists and value is not `disabled`
   * Header `References` containing "mr.thread" (classic MUAs answering chats)
@@ -134,17 +134,17 @@ Should Delta Chat maintain an independent local history for chat messages?
 
     Body `length < x characters`
 
-  With AltMarkMove, let filter actions flag chat messages as "seen" (read/presented). (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
+  With AltMarkMove, let the filter actions only flag chat messages as "seen" (read/presented). (Prevents notifications popping up in classic MUAs about every chat line and receipt.)
 
   Otherwise, let the server filters move (deliver) chat messages directly into the chat folder.
 
   Let all chat message rules stop further processing, if they match.
 
 
-- [ ] If SIEVE is available
+- [ ] (For SIEVE support.) If SIEVE is available in the server
   * Ensure the current "Email-chat server filter rules" block is inserted at the beginning of the active filter on the IMAP server (if necessary, move block to beginning). 
 
-- [ ] Otherwise (no SIEVE), if not done before, inform the user/admin, to manually configure the "Email-chat server filter rules" as the first filters, and stopping further processing if they match. The filters are required to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts and to avoid that users get notified twice, not only by delta chat but also by the email client. (Also make this filtering info and the required rules available under advanced settings.)
+- [ ] (For SRV_FILTER support.) Otherwise (no SIEVE), if not done before, inform the user/admin, to manually configure the "Email-chat server filter rules" as the first filters, and stopping further processing if they match. The filters are required to prevent non-chat email clients like thunderbird or K-9 from getting flooded with chat messages and return receipts and to avoid that users get notified twice, not only by delta chat but also by the email client. (Also make this filtering info and the required rules available under advanced settings.)
 
 - [ ] If MsgSCAN is true and the OS is not in data saving mode, and no scan has been done before, do a full scan of all (not ignored) folders ONCE (see polling and scanning below), to build the initial list of email-approved contacts (part of "known contacts"). This needs to be a full scan (i.e. set last id to zero).
 
@@ -181,27 +181,28 @@ Should Delta Chat maintain an independent local history for chat messages?
 
 - [x] ? If a new message is shown to the user, set the "seen" flag (in case it hasn't been set yet) and move the message into the chat folder (in case it hasn't yet). (This legacy function should also continue to catch messages that may have been manually copied / modified in the INBOX or chat folder, or when server filtering is missing or failed.)
 
-- [ ] Use the always-BCC-to-self scheme. (Instead of: ~~When sending messages AND AltMarkMove is true, upload sent chat messages into INBOX with the "seen" flag set. (It maybe needed to first upload to chat folder, set flag, and move into INBOX, to avoid the flag to be ever unset?) This enables other chat clients to pick it up quickly through the push mechanism. Then move sent messages into the chat folder (again) after a 15 seconds timeout. And for garbage collection, whenever a sent chat message with a timestamp more than 30 seconds ago is found.~~ )
+- [ ] Use the always-BCC-to-self scheme. (Instead of: ~~When sending messages AND AltMarkMove is true, upload sent chat messages into INBOX with the "seen" flag set. (It maybe needed to first upload to chat folder, set flag, and move into INBOX, to avoid the flag to be ever unset?) This enables other chat clients to pick up messages sent at other clients quickly through the push mechanism. Then move sent messages into the chat folder (again) after a 15 seconds timeout. And for garbage collection, whenever a sent chat message with a timestamp more than 30 seconds ago is found.~~ )
 
 
 
 ### polling and scanning for new email-approved contacts
 
-- [ ] [Even if all email messages are delivered into the watched INBOX (no server filters), it is still needed to check other folders to find new email-approved contacts. Otherwise, deltachat would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or have been uploaded directly (e.g. into the folder "Sent" or the corresponding contacts' subfolder). It's therefore needed to at least check important not-watched folders for changes frequently, and others at least occasionally. (Even in lack of IMAP-Push, this should be very cheap queries, especially for large, static archive folders, that just check if the last known state has changed.]
+- [ ] [Even if all email messages are delivered into the watched INBOX (no server filters), it is still needed to check other folders to find email-approved contacts. Otherwise, deltachat could never pick up addresses from older emails and would miss messages that have been moved into subfolders by other clients, e.g. during loss of connection, or have been uploaded directly (e.g. into the folder "Sent" or the corresponding contacts' subfolder). It's therefore needed to at least check important not-watched folders for changes frequently, and others at least occasionally. (Even in lack of IMAP-Push, the directory listing-only fetching should be a rather cheap query, especially after a large, static archive folder has been listed once, because it is only necessary to check if the last known state has changed.]
 
   Only while app is in foreground,
 
-    establish additional watches for the few **existing hardcoded folders** (e.g. "Sent"). And do a poll to catch up with changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
+   With multi-PUSH (IMAP-notify) support, establish additional watches for the few important **existing hardcoded folders** (e.g. "Sent"). And do a poll to catch up with changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
 
     Only if
     * MsgSCAN == true,
     * the device is not in data saving mode (e.g. free wifi instead of cellular network),
     * it is after 4AM
     * and no check has been done yet after 4AM *today*,
+      (likely device first turned on in the day)
 
       also check (poll) all **other, not-ignored folders** for changes since the last check. If there are changes, look for new email-approved contacts in the new messages' header data.
 
-      To avoid polling, the custom-folders-to-ignore string (https://github.com/deltachat/deltachat-android/issues/239) may support "*", to disable checking of any custom subfolders (those not-hardcoded like "Sent").
+      To avoid polling (allow disabling it), the custom-folders-to-ignore string (https://github.com/deltachat/deltachat-android/issues/239) may support "*", to disable checking of any custom subfolders (those not-hardcoded like "Sent").
 
   (Or, with 2xPUSH == NOTIFY, maybe better create watches for the set of hardcoded (or all?) folders instead of polling, to pick up new email-approved contacts instantly and more efficiently?)
 
