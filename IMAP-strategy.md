@@ -5,25 +5,25 @@
 
 Corresponding issue: https://github.com/deltachat/deltachat-core/issues/117
 
-## Fulfilled Requirements
+## Requirements to fulfill
 
 Spam protection for chat messages.
 
 Syncing of chat messages between multiple devices.
 
-Working even with IMAP servers that do not provide all supported features (backwards compatible):
+Working even with IMAP servers that do not provide any of the optionally supported features (backwards compatibility):
 
   * IMAP-idle/push notifications (PUSH)
   * notifications for multiple folders using IMAP-idle/push or [notify](https://tools.ietf.org/html/rfc5465) (2xPUSH)
   * server based message filtering (SRV_FILTER)
   * configration interface for MUAs to manage server based message filtering (SIEVE)
 
-## Approach
+## Basic approaches
 
-Allow to determine the "email-approved" contacts (to which the user has actively sent an email, 
-and to whom those have send emails) and to only open incoming chat messages automatically for these. 
+Determine the "email-approved" contacts (to which the user has actively sent an email, 
+and to whom those have send emails) by checking non-exempt folders daily, and to only open incoming messages with a  *short body text* automatically in chats for these contacts. 
 
-By default "download" all message updates seen on the server (incl. deletes), and "upload" all local changes to the server, but have an option for clients to keep a local chat history (not downloading deletes, and ask about also deleting on server when deleting messages that are still on the server).  
+By default "download" all (INBOX) message updates seen on the server (incl. deletes), and "upload" all local changes (i.e. deletes) to the server. But (1) before deleting a message locally that was deleted from INBOX, check if the message has only been moved to the email chat folder by another client. And (2) have an option for clients to keep a local chat history "archived messages" (not downloading deletes, and ask about also deleting on server if to be deleted messages are still on the server).  
 
 Make use of server features when available, otherwise fall back to a behavior that works as best as possible.
 
@@ -48,7 +48,7 @@ Make use of server features when available, otherwise fall back to a behavior th
 
 ## Limitations
 
-If no server based filtering (SRV_FILTER) can be configured (automatically, by an admin, or the user), DCs email strategy can not prevent in all cases that incoming chat messages may trigger disturbing (double) notifications in classic email clients. (Requires the user to configure all classic email clients to ignore the chat messages, or more simply, just to disable notifications in the classic email clients and let deltachat emit notifications for all new emails in the INBOX folder.)
+If no server based filtering (SRV_FILTER) can be configured (automatically, by an admin, or the user), DCs email strategy (alone) can not prevent in all cases that incoming chat messages may trigger disturbing (double) notifications in classic email clients. (It requires the user to configure all classic email clients to ignore the chat messages, or more simply, just to disable all notifications in the classic email clients and to let deltachat emit notifications for all new emails in the INBOX folder.)
 
 
 
