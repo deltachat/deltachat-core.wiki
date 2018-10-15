@@ -11,7 +11,7 @@ Spam protection for chat messages.
 
 Syncing of chat messages between multiple devices.
 
-Working even with IMAP servers that do not provide any of the optionally supported features (backwards compatibility):
+Working even with IMAP servers that do not provide any of the _**optionally**_ supported features (backwards compatibility):
 
   * IMAP-idle/push notifications (PUSH)
   * notifications for multiple folders using IMAP-idle/push or [notify](https://tools.ietf.org/html/rfc5465) (2xPUSH)
