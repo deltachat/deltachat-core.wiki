@@ -66,7 +66,7 @@ Use-cases to **Handle only chats:**
 
 The IMAP account is shared with parallel classic email clients (MUAs) WITHOUT disturbing each other.
 
-* Chat Approval Mode: "Default -- Your email usage automatically approves contacts." 
+* Chat Approval Mode: "Default -- Your email usage automatically approves chat contacts." 
   * optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has its complete, limited list of chats partners, and has no need to look for new chat requests anymore. (Since all emails are handled in the MUA.)
   * optionally enable 2.1) Prompt/open tentative chat for **email-chat compliant messages**, to not have to manually browse for new chat requests in the Unapproved Emails (feasible with low-spam email accounts).
 
