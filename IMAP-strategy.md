@@ -175,7 +175,7 @@ Should Delta Chat maintain an independent local history for chat messages?
 - [ ] **ToDo first** (to quickly solve "email and chat **working independently**" by using server filters): With AltMarkMove, consider *all chat messages in INBOX** as unread/not shown yet (i.e. notify and display as new, even if the "seen" flag is set), and consider only those messages as read that have already been moved into the chats folder. (Allows for notifications to work for new chat messages without disturbing email clients by configuring server filters. https://github.com/deltachat/deltachat-android/issues/353)
   - [ ] When chat clients see chat messages get deleted from INBOX, they may assume the message has been shown
   - [ ] To also allow for cross client deletions (obey server storage authority), wait a second and check whether a deleted chat message in INBOX has reappeared in the chat folder, or has been deleted for good.
-  - [ ] Emails (**non-chat** messages) that are deleted on the server (with a classic email client) should always get deleted from deltachat's "(...) Unapproved Emails" (contact requests) as well. No separate local **email** archive!
+  - [ ] Emails (**non-chat** messages) that are deleted on the server (with a classic email client) should always get deleted from deltachat's "(...) New (incoming) Emails" (contact requests) as well. No separate local **email** archive!
 
 - [x] Notify the user about the new message.
 
