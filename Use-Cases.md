@@ -29,7 +29,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
     * In already existing chats, silently show only an envelope icon, clickable to display the received (longer) email.
     * On the server, leave the longer messages in INBOX with "unseen" status,
     * and auto-move all shorter email messages from chat contacts into the chats folder, to avoid leaving NON-`In-reply-to` chat messages (MUA initiated chat messages) in the INBOX.
-    * (This may also requires adjusting automatically managed SIEVE filters accordingly.)
+    * (Chsnging this may also require adjusting any SIEVE filters accordingly.)
 
   => In conjuction with the general "re-assign" feature below, this allows separated handling of slower paced, elaborated E-Mail exchanges in MUAs, without prompting or disturbing chats -- while allowing chats to be aware of, and able to refer to, parallel emails.
 
@@ -38,7 +38,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 #### **general features**
 - [ ] "tentative chats" (formerly option 3): Instead of the serial prompting the user to open a chat (without providing any overview about the pending chat attempts), open "tentative chats" in the browse-able chat list. These tentative chats, defined by their not-yet-answered state, have an "X" button to easily dismiss the chat from the chat list again and move the contained message(s) back into the "Unapproved Emails". And they also have an "X" button somewhere within the not-yet-answered chat, for quick dismissing of the chat after reading the full message. **On dis-mission**, ask about an always-deny rule/this-is-spam (re-assign actions, see below). Correspondingly,
 
-- [ ] **on first answering** a tentative chat, as well as on answering a message from the "Unapproved Emails", ask the user about adding an allow-rule for the contact (and also adjust any SIEVE filter accordingly.)
+- [ ] **on first answering** a tentative chat, as well as on answering a message from the "New Emails" (former contact requests), ask the user about adding an allow-rule for the contact (and also adjust any SIEVE filter accordingly.)
 
 - [ ] Function to *re-assign selected messages* which erroneously appeared within a chat (existing or ad-hoc), instead of only allowing to delete them. (This is a conclusions from https://github.com/deltachat/deltachat-android/issues/49, spam incidents, and issues like https://github.com/deltachat/deltachat-android/issues/324.) In the process ask the user to select if the message is
   * "is spam"
