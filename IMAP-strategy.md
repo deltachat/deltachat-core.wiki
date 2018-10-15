@@ -43,7 +43,7 @@ Make use of server features like 2xPUSH if supported and when available, but oth
 
     (Requires supporting standard locations and status flags.)
 
-* Incoming DC messages should not cause a notification in classic MUAs like K9, Thunderbird etc.
+* Incoming DC chat messages should by default not cause any notification in classic MUAs like K9, Thunderbird etc.
 
     (Requires SRV_FILTER.)
 
