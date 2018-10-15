@@ -4,7 +4,7 @@
 
 Corresponding issue: https://github.com/deltachat/deltachat-android/issues/229
 
-Current default usage mode: The user needs to follow the "contact requests" (Unapproved Emails) to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
+Current default usage mode: The user needs to follow the "contact requests" (New incoming Emails) to catch chat attempts by **unknown** contacts. For **known** contacts, incoming **new chats** are only opened after confirming an "Open Chat?" prompt.
 
 (The following checkboxes are there to track the implementation status.)
 
@@ -19,9 +19,9 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 
   The (silent) indicator is required to notice emails from not yet email-approved senders. Default: show (for example, below the chat list scroll box (like a footer), or in the header. Notification sound disabled by default.) https://github.com/deltachat/deltachat-core/issues/48#issuecomment-372341852
 
-  (2) Chat options for with unapproved contacts:
+  (2) Chat options for New (incoming) Emails:
 - [ ] 2.0) *Prompt/open tentative chat for **all email messages***. Default: off
-- [ ] 2.1) *Prompt/open tentative chat for **email-chat compliant messages***. A convenience vs. noise option, allows to have chats without having to always look through the Unapproved Emails for new contact requests. Default: currently on, change to off? (if on, one can again only rely on a spam filtering to prevent annoyances, once the email chat standard is commonly used by spammers)
+- [ ] 2.1) *Prompt/open tentative chat for **email-chat compliant messages***. A convenience vs. noise option, allows to have chats without having to always look through the New incoming Emails for new contact requests. Default: currently on, change to off? (if on, one can again only rely on a spam filtering to prevent annoyances, once the email chat standard is commonly used by spammers)
 - [x] ~~3)~~ [consolidated into a general feature "tentative chat" (see below) that does not need any configuration option]
 
 - [ ] 4) Have a *max. chat message length* configuration option (not counting attachments, default to 1000 chars?). Use MR_MAX_GET_TEXT_LEN for this as well? Then:
@@ -36,7 +36,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 - [ ] 5) ~~Single-user multi-device~~ Account read by multiple users:  Notify and show message as new, even if message was already seen elsewhere (not just new AND unread messages). Default: true (Avoids unreliable notifications for users that still have some parallel POP client configured.) With AltMarkMove ("seen" only if moved/disappeared from INBOX https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy), a disabled setting must not be effective (greyed out then).
 
 #### **general features**
-- [ ] "tentative chats" (formerly option 3): Instead of the serial prompting the user to open a chat (without providing any overview about the pending chat attempts), open "tentative chats" in the browse-able chat list. These tentative chats, defined by their not-yet-answered state, have an "X" button to easily dismiss the chat from the chat list again and move the contained message(s) back into the "Unapproved Emails". And they also have an "X" button somewhere within the not-yet-answered chat, for quick dismissing of the chat after reading the full message. **On dis-mission**, ask about an always-deny rule/this-is-spam (re-assign actions, see below). Correspondingly,
+- [ ] "tentative chats" (formerly option 3): Instead of the serial prompting the user to open a chat (without providing any overview about the pending chat attempts), open "tentative chats" in the browse-able chat list. These tentative chats, defined by their not-yet-answered state, have an "X" button to easily dismiss the chat from the chat list again and move the contained message(s) back into the "New incoming Emails". And they also have an "X" button somewhere within the not-yet-answered chat, for quick dismissing of the chat after reading the full message. **On dis-mission**, ask about an always-deny rule/this-is-spam (re-assign actions, see below). Correspondingly,
 
 - [ ] **on first answering** a tentative chat, as well as on answering a message from the "New Emails" (former contact requests), ask the user about adding an allow-rule for the contact (and also adjust any SIEVE filter accordingly.)
 
@@ -47,7 +47,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
       * fix the origin status in deltachat. (https://github.com/deltachat/deltachat-android/issues/240)
   * "is email (not chat)"
     * Then:
-       * move it back to the "(...) Unapproved Emails"
+       * move it back to the "(...) New incoming Emails"
        * on the server: move it into INBOX with not-seen status and `Chat-Version: false` to delegate it to classic MUA. Also remove  "mr.thread" from `References`?
        * only show it as an icon in the chat that belongs to the message, or
   * "belongs to another chat" 
@@ -67,8 +67,8 @@ Use-cases to **Handle only chats:**
 The IMAP account is shared with parallel classic email clients (MUAs) WITHOUT disturbing each other.
 
 * Chat Approval Mode: "Default -- Your email usage automatically approves chat contacts." 
-  * optionally disable 1) "browse-able Unapproved Emails" (once the user understands it, has its complete, limited list of chats partners, and has no need to look for new chat requests anymore. (Since all emails are handled in the MUA.)
-  * optionally enable 2.1) Prompt/open tentative chat for **email-chat compliant messages**, to not have to manually browse for new chat requests in the Unapproved Emails (feasible with low-spam email accounts).
+  * optionally disable 1) "browse-able New (incoming) Emails" (once the user understands it, has its complete, limited list of chats partners, and has no need to look for new chat requests anymore. (Since all emails are handled in the MUA.)
+  * optionally enable 2.1) Prompt/open tentative chat for **email-chat compliant messages**, to not have to manually browse for new chat requests in the New (incoming) Emails (feasible with low-spam email accounts).
 
 * Chat Approval Mode: "Whitelisting -- Strictly manual addition of chat partners."
   * Reduce 4) max. chat message length to zero, to really only chat with whitelisted contacts.
@@ -82,7 +82,7 @@ Use-case to **Handle all messages, chat and email:**
 Deltachat is used as full MUA
 * Chat Approval Mode: "Blacklisting -- You may only block individual contacts, and see spam."
   * Enable 2.0) "open chat for **all** messages". Also allows for a sender specific blacklisting rules.
-  * Disable 1) "browse-able Unapproved Emails"
+  * Disable 1) "browse-able New (incoming) Emails"
   * Disable 4) max. chat message length (-1 or "unlimited")
 
 
