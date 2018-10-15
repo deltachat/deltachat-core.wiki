@@ -13,7 +13,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
 #### independent configuration options
 - [ ] 1) *Show number of Incoming (new) Emails in chat list* (formerly contact requests) on in the chat list screen by default (instead of in the menu).
 
-  (See mock-up: Here it is still called "Unnaproved Texts". While shown in the chat list it could be removed from the menu. Placing it in the header could take less space.)
+  (See mock-up: While shown in the chat list it could be removed from the menu. Placing it in the header could take less space.)
 
   ![](https://user-images.githubusercontent.com/2182535/44846521-dd012100-ac50-11e8-92d4-e253abcf72ba.png)
 
