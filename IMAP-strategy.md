@@ -21,13 +21,13 @@ Working even with IMAP servers that do not provide any of the optionally support
 ## Basic approaches
 
 Determine the "email-approved" contacts (to which the user has actively sent an email, 
-and to whom those have send emails) by checking non-exempt folders daily, and to only open incoming messages with a  *short body text* automatically in chats for these contacts.
+and to whom those have send emails) by checking non-exempt folders (aside the watched INBOX) for updates only once-a-day (in the early morning). And only open incoming messages automatically in chats for these contacts if the message body text is *short* (likely no email).
 
-At least in data saving mode, only fetch the message list, getting bodyless (subject only) messages, and only download very small message bodies, or if subjects start with `Chat:` or the symbolic `-[]`. (If message bodies can not be downloaded without attachments, email chat compliant messages should send attachments in separate messages, to allow downloading pictures etc. only on wifi or request.)
+At least in data saving mode, only fetch the message list, getting bodyless (subject only) messages, and only download the very small message bodies, or if subjects start with `Chat:` or the symbolic `-[]`. (If message bodies can not be downloaded without attachments, email chat compliant messages should send attachments in separate messages, to allow downloading pictures etc. only on wifi or request.)
 
-By default "download" all (INBOX) message updates seen on the server (incl. deletes), and "upload" all local changes (i.e. deletes) to the server. But (1) before deleting a message locally that was deleted from INBOX, check if the message has only been moved to the email chat folder by another client. And (2) have an option for clients to keep a local chat history "archived messages" (not downloading deletes, and ask about also deleting on server if to be deleted messages are still on the server).  
+By default "download" all (INBOX) message updates seen on the server (incl. deletes), and "upload" all local changes (i.e. deletes) to the server, to allow syncing multiple clients. But (1) to allow syncing if only one (INBOX) folder can be watched, before deleting a message locally that was deleted from INBOX, check if the message has only been moved to the email chat folder by another client. (2) To allow propagating a deletion to other clients, move messages (IDs) back ti the INBOX before deleting the message. And (3) have an option for clients to keep a local chat history "archived messages" (i.e. do not download deletes, and ask about also deleting on server if the to be deleted message is still present on the server).  
 
-Make use of server features when available, otherwise fall back to a behavior that works as best as possible.
+Make use of server features when available, but otherwise fall back to an alternative behavior that works as best as possible.
 
 ## Goals
 
