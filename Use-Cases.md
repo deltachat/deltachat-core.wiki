@@ -29,7 +29,7 @@ Current default usage mode: The user needs to follow the "contact requests" (Una
     * In already existing chats, silently show only an envelope icon, clickable to display the received (longer) email.
     * On the server, leave the longer messages in INBOX with "unseen" status,
     * and auto-move all shorter email messages from chat contacts into the chats folder, to avoid leaving NON-`In-reply-to` chat messages (MUA initiated chat messages) in the INBOX.
-    * (Chsnging this may also require adjusting any SIEVE filters accordingly.)
+    * (Changing this may also require adjusting any SIEVE filters accordingly.)
 
   => In conjuction with the general "re-assign" feature below, this allows separated handling of slower paced, elaborated E-Mail exchanges in MUAs, without prompting or disturbing chats -- while allowing chats to be aware of, and able to refer to, parallel emails.
 
