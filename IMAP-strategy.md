@@ -11,6 +11,8 @@ Spam protection for chat messages.
 
 Syncing of chat messages between multiple devices.
 
+Allow multiple chat and email clients sharing the same email (IMAP) account at the same time (parallel MUAs).
+
 Working even with IMAP servers that do not provide any of the _**optionally**_ supported features (backwards compatibility):
 
   * IMAP-idle/push notifications (PUSH)
