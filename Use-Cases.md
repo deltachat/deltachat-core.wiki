@@ -60,7 +60,7 @@ Current default usage mode: The user needs to follow the "contact requests" (New
 
 ### Example use-Cases and their configurations
 
-During the initial configuration deltachat should ask which of the three "Chat Approval Mode" modes should be used and wether a "Local Chat History" should be used, or at least allow to revise and modify the defaults. (Also see https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy#setup-first-start-after-installation for more IMAP specific details.)
+During the initial configuration deltachat should ask which of three "Chat Approval Mode" modes should be used, or at least allow to revise and modify the default. (Also see https://github.com/deltachat/deltachat-core/wiki/IMAP-strategy#setup-first-start-after-installation for more IMAP specific details.)
 
 Use-cases to **Handle only chats:**
 
